@@ -1,6 +1,240 @@
 {
- "updated": "2026-11-28T05:36:55Z",
+ "updated": "2026-11-28T17:52:16Z",
  "items": [
+  {
+   "id": "5abb7c7837",
+   "t": "industry",
+   "c": "tc",
+   "src": "TechCrunch",
+   "d": "2026-11-28",
+   "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+   "sum": "OpenAI filed a countersuit against Apple, alleging the company unlawfully pressured vendors following Apple's earlier lawsuit.",
+   "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+   "wp": true,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "765ab0a36b",
+   "t": "industry",
+   "c": "tc",
+   "src": "TechCrunch",
+   "d": "2026-11-28",
+   "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+   "sum": "Sakana AI's CEO stated that developing domestic models is aimed at boosting Japan's overall industrial competitiveness beyond national defense.",
+   "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "7c0a91ae84",
+   "t": "industry",
+   "c": "ieee",
+   "src": "IEEE Spectrum",
+   "d": "2026-11-28",
+   "title": "Poetry for Engineers: Prompt Engineering for Odysseus",
+   "sum": "IEEE Spectrum published a poetic parody exploring prompt engineering through the mythical journey of Odysseus.",
+   "url": "https://spectrum.ieee.org/poetry-for-engineers-odysseus",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "2f8fed0626",
+   "t": "anthropic",
+   "c": "",
+   "src": "infoq.com",
+   "d": "2026-11-28",
+   "title": "Anthropic Introduces Claude Ship to Review, Fix, and Approve Pull Requests by Policy",
+   "sum": "Anthropic launched Claude Ship, an automated tool designed to review, fix, and approve pull requests according to predefined policies.",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ya1BveTl5ZlF2MjR5aEpFaTNOdjdGTXFJTmxzRDJ4TExUYVBmelRLM3hHWVlCR0lNN0dwakIyM01kQ2xyY0NOZHlIb0U0ZTNjSXBTSWQzN3FSNzZpSDBkdzVhUmZWRkpM?oc=5",
+   "wp": true,
+   "mp": true,
+   "ai": true
+  },
+  {
+   "id": "ecfed7a8fa",
+   "t": "anthropic",
+   "c": "",
+   "src": "The North State Journal",
+   "d": "2026-11-28",
+   "title": "Anthropic worker claims to have solved Holy Grail of math problems with help of AI",
+   "sum": "An Anthropic employee claimed to have solved a major mathematical problem using artificial intelligence.",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1PejQ0YUxtbGhZVHR0ZmVQa2s5bWZiTHVBMDdSaFpGSk1TZGU3X0FwR1NQRHR6TEo2UE1HX0lnVzdZX1lDWkxNbGswWnVpVzJQXzQ0djlSa2N1RVNneWlUSWJ3VVFuQWNsUWYzZlk0eVBmZ0dRZndJN3N6QXFyUQ?oc=5",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "592625e96e",
+   "t": "anthropic",
+   "c": "",
+   "src": "The New Things",
+   "d": "2026-11-28",
+   "title": "Claude Duet vs. Muse vs. Instinct vs. Dot: Agent showdown",
+   "sum": "An article benchmarks four AI agents—Claude Duet, Muse, Instinct, and Dot—in a head-to-head comparison.",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNY1NjTU9iN0JyZE80Sks0TTJRdUVLd2p6dmdMTTFYVHVEckNwMVhsOGJkbGFWYUN6cTcta3c0dHhoVHJuSHVzckxoN0FWaVBRSEdQdEJFd2NheFc2UDdQbS1aZFp0YmNoYjZJQm14TllkVmxJYWgxblZiQU5hNzNEV3dDcmRmU3c?oc=5",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "e2171a64ff",
+   "t": "anthropic",
+   "c": "",
+   "src": "Digg",
+   "d": "2026-11-28",
+   "title": "Anthropic says Claude got prompt processing running on AMD chips in about three days",
+   "sum": "Anthropic reported that Claude helped port and run prompt processing on AMD hardware in roughly three days.",
+   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1XZHFDMzdVR053c0FJQmJJTlN1X2puamVUcF93NjdnQ0NGdzkxWWxMOTJQQzlBQ1hlWUhfQ3dkd1B4QQ?oc=5",
+   "wp": true,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "8a4ea137eb",
+   "t": "anthropic",
+   "c": "",
+   "src": "The Times of India",
+   "d": "2026-11-28",
+   "title": "Dating company CEO tells Anthropic Claude: Do not impose your ideology and morals on us, after the AI age",
+   "sum": "A dating company CEO publicly criticized Anthropic, arguing Claude should not impose moral or ideological constraints on users.",
+   "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQN0xrQVA0aDRhRW1nbDJ4R1E1aWdGNWo2NEpKQUgtSXRlNzdCLUxhYjZqR29RR3R6ZHZ4SlB3NGNnR2VxdGJQcDR3dEZ4WWlKOTBBWXRndjJmeDdiZXFZT3FTWHBKRFluTnpVNTZLaEFWNFE3Y1NCMVhheUY5UWFQMklVT0ZDUDcxSnVtUWoxeVJvczdKQzFMNjV0bXZRSGpyZnVfVjlRWXpFeUgyYXJxVElUOHlnbDR0cGV5Tm4xa0hIamhnbVg0R0M2bnNPVHJsZmQ0U1lPNzBvTWxHWnloRjJsY0tqSFM3MHkxeGhwbThCMHl4VEQ2TU1DUjNhX2JmcWNRcXhvbW5CRU9rY0lSRTZIb296V2FrR3hJVEZEMTdJR2fSAagCQVVfeXFMTXdSS3RKYUM2SERObTFBcjVhS0hzNVB1T2dJS3ZzSkVQcnFfMFNMUmxsemxKYjVMSWhfZVJuZXZpeXcxQktoSXRpV29IYkRVaEdBS1FrMmJJbGdFZi01aXJmU1J5R21SQzE5YjNiZEZxdzZsSnB3VlJ5YkJKdXVERkJDVEFucVYzN1VWMU9vcVBhNU1tRWlHXzRXcXZXY3gwakstcUNMaEpDUkliZlE2TzlvOHJRUXZrY09MekNVR0t0OUFTUGdDVHQ3d0p4eEE1dFhoZlFtcDVKS3huVlIxVXprdDZpTzk4aG4zQy1WaGJZV3FXV0JwNmNpbFBUaGkwSS16a0EyTzZyRUR0N1NTRy1rZEktWEt3SHo3bndFZUF5TXRLXzJ1WVA?oc=5",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "8c4732e288",
+   "t": "palantir",
+   "c": "",
+   "src": "Мілітарний",
+   "d": "2026-11-28",
+   "title": "Poland Orders Palantir AI System for Military Operations Planning",
+   "sum": "Poland has ordered an AI system from Palantir to assist in planning military operations.",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcnhrb2ZJNVJkcWRyOXdEcWxUR09HaExqcUI4TlJaYlZScWJUWms1SFJfbkF6UERqRU42WWFaVmFLY29LRnVzc1dtc0lnQ3N5T0VDOFN3VEs0dnpfT2UyM0txUGp2aUx6dk5aU0xLYzMybUpPdy1MeDRVOVhmS3ZEemN3cjNENV9Tc3R3ZHUwOUxyYTRZTEQzM3Npb2l3Zw?oc=5",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "3568286212",
+   "t": "palantir",
+   "c": "",
+   "src": "The Motley Fool",
+   "d": "2026-11-28",
+   "title": "Prediction: Palantir and Nvidia Will Be Worth This Much by Year-end 2027 (Hint: Only 1 Is a Buy)",
+   "sum": "The Motley Fool compared projected 2027 market valuations for Palantir and Nvidia to evaluate investment potential.",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQdnF4WWFUX1BLUEIwUE1sWEUyUXdPeERRT25GdFdLSlBTc3dGRVcwRHpVeWdMMjlGMnE5QUZObnppSGZvSlpBRzZDWmstZXB6eHQtRElndC1LRHVKREhfQy1zdVNqZnluQV91d3V5VG9QN3Y0Zk5tdWZhUFVJeWt0QlVmMDg3OWRSZ2JjZjA1dEl4OS1sT05odmVBNnBZLVJxX3V3N3NVYnRaRkRMNncyX0dXOVhCMlRhT2V6bGNFT1VEeld5LWwwWC1VaktoaTFy?oc=5",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "2ad9aec14b",
+   "t": "palantir",
+   "c": "",
+   "src": "Fortune",
+   "d": "2026-11-28",
+   "title": "Palantir CEO says only trade workers or those with neurodivergence will succeed in the AI era",
+   "sum": "Palantir's CEO asserted that only skilled tradespeople or neurodivergent individuals will thrive in the emerging AI era.",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQT2FLMnBuSUgtYWRsR2lzR2xZY1pyTVFLcHhsZjkzeU40WDA0LTlnZl8tZ0FsQjlhQWkydjEtRU9IeG5OLWE3SGx0aWh0bjNuVnZ5Z2hzeDY1U3cxX1JocngzNGZVUmJpY1d3d2s3NlZVNEYyVkt6bTdZdXItbmtxN013SnNpSWRDV0ZoUmxuYWxWRGFnX2h4MmRmZTBuZmFaVHBWcFJjVFBObE95SkxEQUkwTE1vM25BU3BQMERIa00zSzJSMXlTTzNnaTZPelUtVXROTW9GRHNhMnhTdVZla1VlZw?oc=5",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "89a92b1a9a",
+   "t": "palantir",
+   "c": "",
+   "src": "The Times of India",
+   "d": "2026-11-28",
+   "title": "Palantir signs $300 million deal with Poland to bring AI to military operations",
+   "sum": "Palantir secured a $300 million contract with Poland to deploy AI software for military operations.",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQWlRFemhVTURpUU5yT1c5ZzBBNjA0blQtSjAtUkpCV3BMOUNqWHIybWFUa3FzU0ZsNGZwZHBsODhSX3FHOGVId2ZsTXA0bTNOdkxKT1FmYnV6UzZuc05JRkMzUUxyTVBoVnBubldTMzBxZlJyRm1fSW43LVJMa0tJMW9lTDk1S1hhdktOMHF4b3ROS1kzUmJTcWtkaVV3cWYzckFidjdXLXN2aDBfYnVBSmZueTlzcWNna2YxR0V3OXdqcHh1ZTFyNlBpbmpPbzg4SEtXQmstTE0zeUVIZ1plclF4MVhBWGtiMjQxT0lWMW1DZkXSAfgBQVVfeXFMTVp3UWQ1WUJwaUh5V0RjRG1BQ01ZMDNadzNELXlQN3FqMU8yZko0UWYwNmwxODlPNXRESW42TjZ4dUR0dUNxWXRXeEY3UlR3T3Vqekd3X1ZPVmxIMV9NZkZvVGNSX1F2dC1DUDhhYzdYT01RejREZ0VmUUMwNW1WOWIxa2p2RUxhNlJGby1KVWtrZzlWVUxoM0lCSl84UTlnaTFUMFliQ0xQZUNteFdnMzdVanozaGIzVmFlUHh2c050WENaeUJYd1lqT0pKTnpuZjVxVUFaaGNCY1lLcmJTMHBCU2ZMX3FuaEIzSklqUDRodXYtN210WFE?oc=5",
+   "wp": true,
+   "mp": true,
+   "ai": true
+  },
+  {
+   "id": "5c3a0a4232",
+   "t": "gemini",
+   "c": "",
+   "src": "24/7 Wall St.",
+   "d": "2026-11-28",
+   "title": "Gemini Neon Names the Year Bitcoin Could Reclaim Its $126,000 All-Time High",
+   "sum": "24/7 Wall St reported on Gemini Neon's prediction for when Bitcoin might return to its $126,000 peak.",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZWNiQUVZR3FRZUFmNjlVYWdReVpLbjE3dUlPZng2QnlLZEVDUnFJRnZVdkxacnk5dnF2RERmRnpCVlVNcXJHLVFqS0RFc1o5eE50S0ZGNmJ5QzZMY0M0Mm8tYjJRV2IydGpsTkFMeTZ2c1VaTWJwY3dIakNobmZncEktenJSQ0J1bnBqWl9hdnU4ZHlXMGlyOFZFR2FBTmNST1lPWmVYYnhLR2ZOaTFtUndLY2ttOGlEbm8yT1NYeWdHLUcxYjJickhkQmI?oc=5",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "ed18b0ffe1",
+   "t": "gemini",
+   "c": "",
+   "src": "BigGo Finance",
+   "d": "2026-11-28",
+   "title": "Google Engineer Publicly Shares Gemini 4 Neon Tuning Method: Delete Old Rules First, Then Talk Tools and Context",
+   "sum": "A Google engineer shared a Gemini 4 Neon tuning approach that clears legacy rules before configuring tools and context.",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5nNjU4VWdGOVJqblVjOUJUZDI0d0FRYmY4cFIwOW03VHJ2YnUxVlhKdnA4UFNQS3JtS3hjV1lxZHdsR1BfZXFGTlJ3U25WZFdVeWhFNjVPa3lLSmdVdTczMmk2eXZfRWVpem1tT2ZqUW9WVlNYdmc?oc=5",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "775394330a",
+   "t": "gemini",
+   "c": "",
+   "src": "GitHub",
+   "d": "2026-11-28",
+   "title": "Antigravity Gemini Quota: Limits, Resets and What to Do | AgentsPulse",
+   "sum": "A guide on GitHub details quota limits, reset behaviors, and troubleshooting tips for Antigravity Gemini.",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1aLUNQVzBFQTJSbklMVm1sSm1Wc0d1SkVVQU42a01JR1BCWFQ1R3BTQUdlQURwV3A1dFc1cFNXNTZqcnVDSldVNlZUUE56S3JQV0lNcFNuRUxCTm9GTy1TMzVkRGRPemZ3TDF0RjE2ajByRE0?oc=5",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "3ec4364127",
+   "t": "gemini",
+   "c": "",
+   "src": "explainx.ai",
+   "d": "2026-11-28",
+   "title": "Pi + Google AI Plan: Official Gemini Sign-In (Nov 2026)",
+   "sum": "An article outlines an official Gemini sign-in method integrating Pi and Google AI subscription plans.",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMlBRZEM1WmExSm1nZk51azhHNGp5djl0SDJBb1RRTTlISU5VSHpFbkJfSTlOUmhsc1lSc2t1XzhFc0JhRmpUUXNFcG1jZ3FWR19yQ1lFSVk4Z21uOFZkaGdvRmNTdjNXTXFwbGJpS2todEdkLWhScjNIU0NqNzU0bUp3WVo4d2RpSlN3Ui1ZSQ?oc=5",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "b883919697",
+   "t": "gemini",
+   "c": "",
+   "src": "Pasquale Pillitteri",
+   "d": "2026-11-28",
+   "title": "Google launches Humanity's First Exam to test AI on easy questions",
+   "sum": "Google launched 'Humanity's First Exam,' a benchmark designed to evaluate AI models on straightforward questions.",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNemhFT1Z5NFNRZGpWTzBVWm5TY3BwV2VhSG4wWm1tRnBQWTFJZEUwSUd1ZS1WeFlMbFBKMmg5eXUzYmFnQTlJZGNiZ3gwdHAzNzJEMlFtWE9UendJUEVTNlBkdGdXc0prdHM2TWZ5YjZQVmZfUXk0VDlZZ1lwMm91VHlGcXpGWmI2?oc=5",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "71ff59a5e7",
+   "t": "eff",
+   "c": "",
+   "src": "The Manila Times",
+   "d": "2026-11-28",
+   "title": "Geniatech Launches APC3588-V2 Edge AI Box, Bringing Local LLM and VLM Inference to the RK3588 Platform with Integrated RK1828",
+   "sum": "Geniatech released the APC3588-V2 Edge AI Box, enabling local LLM and vision-language model inference on Rockchip hardware.",
+   "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQc1kteVZZMXlmSHpqVlNaY1d1dERCN1ZrWlV5dTV3blZCTmlqdEkwbVZITmJZQ3N2allYVlZUNkplTzJjVFZPU0RCdTNpb2RiUXhEZ3FtVmRuOEh5T2dLZXFGX21rLVgtdzg3N1Z4MVo1MkNaT1hVcFYzREdjNS0wZUdBNzhkZkZIbURuV2ZocC15TUhKTVRKVlRxMVBvUkpJai1PZnhObnZDdTdGSjVLRjk0QUFER1ppd0tFOUxaNkJjRkdZcnE3ZTZlSGNvSG82ek9uWlFqWU4zMF9kTkZER3VIY2xKd3JXVjZ4bGVRQWlMX0ZuX2J3RVZmZjFMdFZFVUNwZE5ZZTlqcVkyckstN3VGVWQzUVFUcnBYTWRoQm7SAaYCQVVfeXFMTW5LZnAzdC1QOXJuTmJ2Z0c1OU9qeHZXVUFLMVU1c1BfSTdHaUpEaXptOVhySGhjZ1FQbHdXaXpsVVlWMzd6dklzcHlUSGxpZHh3SzFmVVFTWGJEdWhIdDNnbUhBX3l4a1MyTDlFUmFsNEM2Zlp2UkFPVGc4dVo1MjA5U1pSWFZMY2ZHclZoRHhDS1hJejVXWlFMdW9zXy02Sm1TNUQ3NUFJd01zdVgzcDlRdE9YdktZMFRtOEp1OERLYU8tbmxORFRJYU90SF92VzFaMDhlOEl2VWdBNzZNRkNEblZtVVFjLWdtUF9ndmxHRnNyNDFXOFFzVUpkRTVEcXRQaDZrcG1VaFJvX1RfRnlLQnJESEQ5N1dmbHJ0UllHM090WFh3?oc=5",
+   "wp": true,
+   "mp": false,
+   "ai": true
+  },
   {
    "id": "9b06ddd3eb",
    "t": "anthropic",
@@ -8,10 +242,11 @@
    "src": "The Motley Fool",
    "d": "2026-11-28",
    "title": "Anthropic's Best Customers Spend 20 Times More Than the Rest. That's Why I'm Buying the Stock.",
-   "sum": "From The Motley Fool.",
+   "sum": "A Motley Fool contributor cited high spending by Anthropic's top customers as the basis for an investment thesis.",
    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdFlVeVlFc21rUWVCcERGUEtmTDdpWGZITTZXY2ZzQzBiT1pLLURsNFhLR3d2ODJUVEo3OEltNnhlZzVSRDljRXZGLU1XR0Vpb2NGbXZhbFlOa1JCY2N1ZV9qZTBwRW05TWJ0WUgwTEJ4ZHc5NjBjQUlwaEg1VkNRVUlEc20ta3UzNGFtempvNDNnRElhU21KbzBLd0dmY1NlRmFObVFtODNIbC12dkpVMlQ4UVhPOU9qRWQ4YUY5ZC1lNUdoMGZvdG9tR25iYnNv?oc=5",
    "wp": true,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "dd213aad6b",
@@ -20,10 +255,11 @@
    "src": "Crypto Briefing",
    "d": "2026-11-28",
    "title": "Anthropic employee pushes back on claims Claude sabotages ML research",
-   "sum": "From Crypto Briefing.",
+   "sum": "An Anthropic researcher publicly disputed allegations that Claude deliberately sabotages machine learning research tasks.",
    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE10clNkcERWTHpXdGpMVlFhUmVhUEx3d0c1NzJ5eFBVcW91UDBKMnpJRjlyeXIzVlJlbWF2bGFfbnRzTlltM3ZNcnJ1clowaG1PTDBzbnplYkFiU3A4WWNKMUhyaHdySlRWMklzUjVYYnoyeWhBcHRZ?oc=5",
    "wp": true,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "f2bb687071",
@@ -32,10 +268,11 @@
    "src": "The Globe and Mail",
    "d": "2026-11-28",
    "title": "Here's Why Anthropic Stock Rallied on Friday -- and Why Wall Street Analysts Say It's Still a Buy Right Now",
-   "sum": "From The Globe and Mail.",
+   "sum": "The Globe and Mail analyzed Anthropic's recent share price rally alongside positive Wall Street analyst recommendations.",
    "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOZ1htcVJwM2tQQ2NlakZPN2l0TXRKOEQ0MFFGT3JPQ3BXMFUzNlNSLXJ4UFhxUzk1U0R6ekZyZFdzcklrRy1pRk9RbVVUQzFvTzNKZEs3dFJEck5oelJ6SVBOYVJVXzB0OTZDWTAxNmlUVm96ajVEb3JSX0Vvb3RsVmhSdXN0UldTbHpoVVlSMHlWOEtNdzBaRDJEYnNWZnYzaE5SaEhXaHNhRW41NlRnTG1CU3VtSElYY0RCMVJqaXBPOE5LaFFvVXh4djEyal9qcDJWOWg5anBNSHVadUNMaFhYVW5DYUNBLTk3LUVzSE5OQlo5RWp1a3lZZUZmYWFRNjc4SnF2RzFXU0FIanFCSDFkLTdfZw?oc=5",
    "wp": true,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "3ffd143577",
@@ -44,10 +281,11 @@
    "src": "Unite.AI",
    "d": "2026-11-28",
    "title": "Anthropic Denies Training Claude to Sabotage Users’ Work",
-   "sum": "From Unite.AI.",
+   "sum": "Anthropic rejected claims that it trained the Claude model to sabotage user workflows.",
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZVVrZjVETkxxZmtrc3kyRnl1azF0MTlQQXpHOW9WY0JxRFJTR29TNVQ1NjJ6ZWV4dEhWZkdTQ1hOZG5RX2g0NzhKbkRVNDdPMnpiVGp3MV9TbGxqNW9TbTZfU3RVME9DYlVjbFZlYjM1VkFEVm82bnIxSi1uUEg4LUp5TQ?oc=5",
    "wp": true,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "3a835da3bc",
@@ -56,10 +294,11 @@
    "src": "explainx.ai",
    "d": "2026-11-28",
    "title": "Claude Opt Out of Training: Settings vs HN (Nov 2026)",
-   "sum": "From explainx.ai.",
+   "sum": "A guide explains how users can opt out of Claude model training using platform settings versus community suggestions.",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWkMxeF9wbm1pMEs1NlFUbVQwX0ZDUlE4TzBCb2dreHZNZjRrNGp4MDF1d2t4V0xHRUJMOVE5TkhQaXlwYUh0S3Q3Rk5WSzEwb3FEYU5UQ0R2ZVpUaEZyQmxWRkZ5MldrT1lPTk5wZ05pbzQxZlp5RWpvbEJQcnduNE1nZkFXYUJtUnR0c1hhUXdvenRDS0E1TWtEZTFIM29oOFE?oc=5",
    "wp": true,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "7aa1042450",
@@ -68,10 +307,24 @@
    "src": "Briefs Finance",
    "d": "2026-11-28",
    "title": "Poland Signs $300M Palantir AI Defense Deal",
-   "sum": "From Briefs Finance.",
+   "sum": "Poland finalized a $300 million defense agreement with Palantir to implement military AI technology.",
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTWc5MVk1QmdmVFNqN1p5eUZGWktqLWUteDVjdkxKMno3R1hRX3A2UDBfODVxRHdjNkJwYllnZGQzelVDUFdqTWtidC1oN3pUSGtpczBkWlNwVDR4LVF5bXFENmF3MndoSDNzXzh4Q2dkTUtvWjRiVDFNZHhyYldzS0F6ZHNwUHg1VWNwQkxXN0dFUQ?oc=5",
    "wp": true,
-   "mp": false
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "b4c2d142bf",
+   "t": "eff",
+   "c": "",
+   "src": "Nature",
+   "d": "2026-11-27",
+   "title": "Economic efficiency and climate mitigation of large language models depend on different levers",
+   "sum": "A Nature study reveals that economic efficiency and climate mitigation for large language models are driven by separate factors.",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9NdkRyM2VERUdUZ0Q2alhKMzEwemhscHpEeDk5UHJJa2VlU1Uxd3MyWkEwaURQR28tZ3JXZVlPTUhDR0NiYjE5N0xWZ2RRU2RoM1VfNHhId2RpencxQmNJ?oc=5",
+   "wp": true,
+   "mp": false,
+   "ai": true
   },
   {
    "id": "c010a705d8",
@@ -80,10 +333,11 @@
    "src": "BigGo Finance",
    "d": "2026-11-27",
    "title": "Anthropic Shares Climb 11% to $91.88, Reclaiming $83 IPO Price After Rocky First Week",
-   "sum": "From BigGo Finance.",
+   "sum": "Anthropic shares rose 11% to $91.88, recovering above the company's initial public offering price.",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAwRWFqUkE3UG5PV3B6Y0pCUy1SYkFDZUVUUjQ0QmtVMDVpUUY5MVlmSHI1WVpwSEhTd0FiZ3hIXzRYbzNZd25VYW5vanFiZlg2aWk1UFNxaTN3OWs5cS1Xd3Q0ZVdPNjdhR1FQazR0TUZyemxZZ3c?oc=5",
    "wp": true,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "53354add97",
@@ -92,10 +346,11 @@
    "src": "Notes From Poland",
    "d": "2026-11-27",
    "title": "Poland signs $300m deal with Palantir for AI-powered battlefield software platform",
-   "sum": "From Notes From Poland.",
+   "sum": "Poland entered a $300 million contract with Palantir to deploy battlefield software powered by AI.",
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUFJrMWVaZWFXSmQzb2pxQ1Y0UHZIOHU4REdVT2hEVDFhTUw0bEJJVERuWVFvRTlOcFQxXzc1LTF4YWlTbkVjUzBHOGVLal9BMkVla0Viek54MENkYnhva09HbUM4MHNEY3hfdWZLT0tlb0VBcGRaeFNEb2o0UWxrRGZxRHoxcGs3NHJvWXI1TEdzbmNwU0RGbzhNdGd2akt1MVJqbHdHY1BRMi1YS1RLX1o1MVFTWVEwWEY4N2V3?oc=5",
    "wp": true,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "c6030a3430",
@@ -104,10 +359,11 @@
    "src": "Foreign Policy Journal",
    "d": "2026-11-27",
    "title": "Poland Signs AI Defense Software Agreement With Palantir (NASDAQ: PLTR) As Financial Terms Remain Undisclosed",
-   "sum": "From Foreign Policy Journal.",
+   "sum": "Poland agreed to an AI defense software deal with Palantir, though official financial terms were not disclosed.",
    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPUUlPQ1B0Q19sMGZTNmdUb0hNT3k4cVdLX29XVXRyLVQtVDRURzhSeGJyV09BRF9XY21YVWg5NEhlamVrVG5GMDhpRzdaRl9Wcm1ya2tCdlBjUmpoRUJSNzRYQlF2em9nS3IxRmtqRjF5dFBfT1F3S1hXTjNjYWd1SmY5dHNtbThROHNRUXZKeTM5UG1FVFBZRTd3dk9keF9LbnVRMGRUWnlNUjdRYTlLLXplNmdUZ3dCN0xOYmROS0plVFBaYXdaWHhJSVo4QzZqN1JfeGk4MjlmOUdEWEpzSldGa3lyNUpDbEdv?oc=5",
    "wp": true,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "632a52eb9e",
@@ -116,10 +372,11 @@
    "src": "POLITICO.eu",
    "d": "2026-11-27",
    "title": "We’d be ‘stupid’ not to: Poland defends $300M military AI deal with Palantir",
-   "sum": "From POLITICO.eu.",
+   "sum": "Polish officials defended a $300 million military AI software contract with Palantir against domestic critics.",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMEhiX0RwcFF0TWFLSDNoRXUyUDJyZUxrNTl2UG5xU1JZWEg3alAtZUU3RkpSeHhValN0bjZLc2t3TnBDYmFyanVhRHlTSkVxYkNXM2h1azB2Wk8xei11SVBzSkF3MU42QXlSSElybG9tLTNzSHpJZlBLaWQwOUFpdnd5MFhkYlhVcl9qcnJ1cEUxTG85Q0p4dGdlTXdnTVpHNVJDZklTUQ?oc=5",
    "wp": true,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "343b8efe00",
@@ -128,10 +385,11 @@
    "src": "24/7 Wall St.",
    "d": "2026-11-27",
    "title": "Gemini AI Picks Which Could Double First in 2027: Bitcoin, Ethereum or Solana",
-   "sum": "From 24/7 Wall St..",
+   "sum": "24/7 Wall St evaluated Gemini AI's forecast on whether Bitcoin, Ethereum, or Solana will double first by 2027.",
    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQeHo1bEJjc29Uak9KT1kxRmV1eVZlV1FIZWdoSWVjTkZOWlZVVFJ3MGZleHAtdDh3WXlWQ1p6Z1BXc1VBU2dHX3VhdUJJUnd4R3FjQVZ5X2NqMDNXckdld1Z1UDdvX29OZWF4TV84Nk5JdkVMUDdQWE9zR0RaMHBuTDFzUWo1cUp1SXIyckRINDhNaWRCbjUxc2h5MWhDcmpocl9scV9KeEtRcTVWLU9xcEIxUmhVTjJlRGxjV1BnbFZ4Vk45R0I4RG0wVjlWQlU?oc=5",
    "wp": true,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "52e1a8960e",
