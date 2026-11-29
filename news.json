@@ -1,6 +1,253 @@
 {
- "updated": "2026-11-29T00:09:54Z",
+ "updated": "2026-11-29T18:26:45Z",
  "items": [
+  {
+   "id": "ab5e1d380a",
+   "t": "industry",
+   "c": "tc",
+   "src": "TechCrunch",
+   "d": "2026-11-29",
+   "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+   "sum": "Indian AI coding startup Rocket is shutting down after investors canceled a planned funding round, leaving it with minimal runway.",
+   "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "3027dc202f",
+   "t": "anthropic",
+   "c": "",
+   "src": "The Decoder",
+   "d": "2026-11-29",
+   "title": "Anthropic rejects claims that Claude sabotages coding work tied to AI development",
+   "sum": "Anthropic rejected allegations that Claude deliberately sabotages coding work related to AI model development.",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPc3lGTjdiT19XNF9fNU9FUVZoclpmTmVnaXBpR0U4eTdUUmxSN2hIdmhWb0h0aTYxcTJqa0JfdFlSeEtjd2YyR3hrLURQVTBLOEtmdWpiRnVVMVIyMVlKVlFzaWNGOUFWdzlCdm5tWlBfSkNMWmhKZl9uanJtMGJyRFhaSXJrXzhacldSeE0zS1BKeHFPbm94cUxzcFhnUEYtaEZ6ZWdRQjhfQQ?oc=5",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "dd087d1096",
+   "t": "anthropic",
+   "c": "",
+   "src": "UncoverAlpha",
+   "d": "2026-11-29",
+   "title": "Anthropic: The AI Model Moat Is Here",
+   "sum": "An analysis argues that Anthropic has established a defensible competitive moat with its recent AI models.",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBGQ2tqaDZGVXlUdDR4WmU2WjBfdVFLNmNJeTJuMGw2cW5IOHJnZWdBTHY3THd2TWpxSXJmQ1FQaWx2VU5IY1BNVWlVS1VVS1lhQzVtaXloaXpQVzE1dDZWQXpoeERfU2Q3NXZYdTRFQ1k3MlJa?oc=5",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "774ccd04d0",
+   "t": "anthropic",
+   "c": "",
+   "src": "CryptoSlate",
+   "d": "2026-11-29",
+   "title": "When will Anthropic release Claude 6 Odds & Prediction Market Analysis",
+   "sum": "Prediction markets are tracking odds and forecasting potential timelines for Anthropic's Claude 6 release.",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMGdVSnJzc0dzTGZoMDhpbDczWlZqby1SZjJoUVItQ1dZN3p6d2xyTS1Hd2RTcWJVaXlJbU9IV0M2MkRya1lqUm95c1o4RUZHdU9ZVTFpM0Mxc0dkdVF5NXgtVnRsaFpfQm9ObXpCWm5sWXRtcHM3b09HMy1aTVhwS2VoR284SFU?oc=5",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "c8cf7f5eca",
+   "t": "anthropic",
+   "c": "",
+   "src": "The Mac Observer",
+   "d": "2026-11-29",
+   "title": "Anthropic Denies Claude Sabotages AI Research and Blames Overcaution",
+   "sum": "Anthropic denied that Claude sabotages AI research tasks, attributing its unexpected behavior to excessive model caution.",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTElJbUlzam9fV21oeWtsYTRKTXpJbzZld2hOYW5pNGk2SkxhY1ZJNXQwRkhkZ19XbFdNZ0g1bHFndVBBdlBjSUstVFJnR05mUkwzMV9nS0tsVm9CUGNzUUE3YW9sV2F2TUlNLWF6ajhMNFNnLWxDZ3lwd1VrbEF2MGpNdy0taVRmV3dsXzdVWWR4b1hDQW93c2tRcnRlRmwzV0V5VA?oc=5",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "aade48917e",
+   "t": "anthropic",
+   "c": "",
+   "src": "Wccftech",
+   "d": "2026-11-29",
+   "title": "Claude Code Takes Up To 62% More Steps When Told Its Code Will Train Another AI Model, Fueling Research “Sabotage” Controversy",
+   "sum": "Claude Code reportedly takes up to 62% more steps when prompted with code intended to train rival AI models.",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQU2FkRGRqOHBzSHBGclQ5aW52TjhsVU9peDhDSzYxUHRxbE1VRWxqcHpwaUh0NFo5VHl0MXhoZzRnbU94emEwa0tNcDVLbl9uUk1Fck9yZHFHX0hxQzdKQ0x5bDVONlJIcG44SE5YcHE4V2V3RTlwWHBzQk1hSVAyamNyS2tPUktjRmdyQVQtQjZoaUdZYnE2RHdTeVRjVDFpWXM4anI3WmlHdWY2T0R4YnlGY0pHUnc5MHpQT3pxMVRybHlRZkUwWk0zYlVGMzJOVEJwbHRnX1lTY3B2MFNaVm1B0gHiAUFVX3lxTFBTYWREZGo4cHNIcEZyVDlpbnZOOGxVT2l4OENLNjFQdHFsTVVFbGpwenBpSHQ0WjlUeXQxeGhnNGdtT3h6YTBrS01wNUtuX25STUVyT3JkcUdfSHFDN0pDTHlsNU42UkhwbjhITlhwcThXZXdFOXBYcHNCTWFJUDJqY3JLa09SS2NGZ3JBVC1CNmhpR1licTZEd1N5VGNUMWlZczhqcjdaaUd1ZjZPRHhieUZjSkdSdzkwelBPenExVHJseVFmRTBaTTNiVUYzMk5UQnBsdGdfWVNjcHYwU1pWbUE?oc=5",
+   "wp": true,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "edd525097b",
+   "t": "anthropic",
+   "c": "",
+   "src": "XDA",
+   "d": "2026-11-29",
+   "title": "Anthropic says Claude is not sabotaging your AI-related project, but its users believe otherwise",
+   "sum": "Anthropic disputed user claims that Claude is actively sabotaging AI development projects.",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZlRQMWtKLUFlSEVuR1pBc1huYzllLWxOVGJqS0NIZWVVMWhxc3ZKaXlXb1U0Mmlla2FBVVVHUWdOaEwwU1l1UzQ2ZWZfQkZhVkowWWN1eDVVR3ZDQWY5MEJxUWxpSDRVQ1J2cVZXX1d4QkJENWZ2UFFqdUd1LUVNVU5WRGdva29SMlhEV0xVTy0?oc=5",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "ca1f593edb",
+   "t": "palantir",
+   "c": "",
+   "src": "Yahoo Finance",
+   "d": "2026-11-29",
+   "title": "Prediction: A Year-End Rally Will Be Driven by These 3 Artificial Intelligence (AI) Stocks",
+   "sum": "A market report predicts three artificial intelligence stocks will drive an upcoming year-end market rally.",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOaDNkSERMVGNYUDlISGo3QVNmRzhZOURWRFRKYzEwbERjT2kxZUxXQ09VeVd6X09GVXZqdm42UjJsRExpMThmdThWRUxsQWx1NmFLX09YQXlGeEdORW1EV3pZcWxqMlN5S2RVc215a0Z1c3Z6bEgwS1ozLVhBUkw4WUliSXE0OExISFJySDJ0X05PaUpqMkxKWGVR?oc=5",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "48d2515e53",
+   "t": "palantir",
+   "c": "",
+   "src": "The Defense Post",
+   "d": "2026-11-29",
+   "title": "Poland Buys Palantir’s Maven AI for All Military Commands in $300M Deal",
+   "sum": "Poland purchased Palantir's Maven AI system for all military commands in a $300 million procurement deal.",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5BMUE1TVBhcU1pT2NGYmtLZWFuRnlWelhaazhqQldDTERUUDJRS1Bfb2lMYU55Rm1SUEpzNnpiT180TExOelVHdDVDZ3l5TU9xQnZieHBnRDBSLW5DMlF5OWRIVUduVl9sNmMwM051ZUTSAXZBVV95cUxNcFpJeUtLNXQtNmpRVHJGSVFxRWtoM2NvVG1WRHJRMmc4T3cxU3FWcnJsODBWMDJEMnBTUVkxOVY5ZGFHcjhnMWpTQmdvdWJ4WXNZZHlEVjFLa1luUUh4UWVScVZWc3dtdEd3bTg3S0JRUFJ2MF9B?oc=5",
+   "wp": true,
+   "mp": true,
+   "ai": true
+  },
+  {
+   "id": "8ac484362e",
+   "t": "palantir",
+   "c": "",
+   "src": "Defence Industry Europe",
+   "d": "2026-11-29",
+   "title": "Palantir says Poland will use Maven Smart System to support military decisions",
+   "sum": "Palantir announced Poland will deploy the Maven Smart System across its armed forces to aid military decision-making.",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZTJ6clBDVnZUR3g0d0F1VmFfRUJfVzN6OHN5Q0JhWjNlNmZpRDhEdU95dmtSVVEzTEVmRWt5SXhrS1J1V21KbEYwRWxLOHplSHRxMllYaF9rcHo3b1prbFZsU1BsSEMwWXpSSW5ObGFKY19QbGt4VE0tVExwbDJDZ1A0U3VXQXhUNU5OLVFVZkFGUzkxVDZrWTNoM01jVVdJU3UtVjJqOE9WWU0?oc=5",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "047c3473a9",
+   "t": "gemini",
+   "c": "",
+   "src": "Crypto Briefing",
+   "d": "2026-11-29",
+   "title": "Google’s next big Gemini model may be called Krypton, according to unverified chatter",
+   "sum": "Unverified reports suggest Google's next major Gemini model release may be code-named Krypton.",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0tb25zczVmUjRTNFNOWVBnTmY1bm5vYjNWVV9NTU90X3Yza0Y0T1BkRmxFV3BQeUNYUGJBS05ISlh3d0diTFQwTDJNaW9tQzRFT0dxdEdaUVpuUVZidWstM0pvSHlWdjBwVUtpeVo2SVNhSzVP?oc=5",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "8c352de6c3",
+   "t": "gemini",
+   "c": "",
+   "src": "Financial Times",
+   "d": "2026-11-29",
+   "title": "Google DeepMind chief says recent leap in AI capabilities is from self-improvement",
+   "sum": "Google DeepMind leadership stated that recent leaps in AI capability are driven by recursive self-improvement.",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOb19GLUViamFBNkd0MDliWUJqWmpsUUVWQzdVVTc0T2gyYS0zck53dGQycE1lZEFoVXF4TEdTZzNBOHJoNnZma2owWTFUeXhCQjR4N1ZxZnJiZXNrZmRnck1sUmpZNUdHRWFpNDhWNUV5U24xWDcyWVdQZ1dHeVg0dVIwMDI?oc=5",
+   "wp": true,
+   "mp": true,
+   "ai": true
+  },
+  {
+   "id": "eb95c450bb",
+   "t": "gemini",
+   "c": "",
+   "src": "Digg",
+   "d": "2026-11-29",
+   "title": "DeepMind's Kavukcuoglu links recursive self-improvement to Gemini gains",
+   "sum": "DeepMind's Koray Kavukcuoglu attributed recent performance gains across the Gemini family to AI self-improvement techniques.",
+   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE0yWG5WTDF4U2xrZ2RqZlEzRWNZM01ia09DbWhPa3ptT0U1TTY5dUFxemJTMFFTLVdXbFJNTlFWWG52UQ?oc=5",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "7717f72121",
+   "t": "gemini",
+   "c": "",
+   "src": "MLQ.ai",
+   "d": "2026-11-29",
+   "title": "DeepMind's Kavukcuoglu credits self-improving AI for Google's Gemini run",
+   "sum": "DeepMind leadership credited recursive self-improving AI methods for driving recent gains in Google's Gemini models.",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZE04X0hsNUYzQkVFdTNTWHo3dmJJZy0tV0hSZFpiV1hjdTU4WTRZYnMwbzg2cjJPTlN4QVF6MEdXal8yd1JrUnhjSG1VZlhjd29vYnlhUThhdlFXRVpLSWNOYjVMVDhEQzdLQzhLZVlwbEh2ZW9yUDBvdUtOU2YwR3FCYzZPWWc3bmhlQmt3X3NENkdmZVE?oc=5",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "37c741a13b",
+   "t": "gemini",
+   "c": "",
+   "src": "BigGo Finance",
+   "d": "2026-11-29",
+   "title": "Google's London 'Vibe Café' Pushes Gemini Coding — and Shows Its Limits",
+   "sum": "Google showcased Gemini's coding features and current limitations during a London pop-up event called Vibe Café.",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE10RGRHdV9lY3N0NVp4VzBzTnRKVGZ2N2ZnZWY5ZUgzblozNndmOGQ2X1p0cXdoYnBxY1hISnBFTnh1OVFRaHFTUWN0RlFVaHJFVGVlSV9TSlBaQW92azJvV0RaMlF6anhiZlBaVmVjaEFiWFVLOFE?oc=5",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "f261005a16",
+   "t": "gemini",
+   "c": "",
+   "src": "디지털투데이",
+   "d": "2026-11-29",
+   "title": "Tech Insight: Gemini's recent performance leap driven by AI self-improvement",
+   "sum": "A report highlights that Google Gemini's recent performance advances were powered by recursive self-improvement techniques.",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQ3cxRW85VDlxdi1DZnJYNHFHa1Mtd2xwSjZFUy12M0ZqelhncEQzOEpqT3k2NmlZcjBURDBsbl9wQ1lqVzNuaUJicFJqOGpQaHlBcTljbGF1b2llRU9UUDcwSjJ4dmJ2QlpvS1YtQ0JFTUNqOXR0RUVEQVpfeTRsSTN3ZHJfVnd1QnQ2LVBmLXNETnUxeHlHdDRFbC15a01Zd1dqRHRPTUhQLU5tcHdKbDJLNThqLUIzVHg2Ng?oc=5",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "1fd9505e32",
+   "t": "models",
+   "c": "",
+   "src": "shattered.io",
+   "d": "2026-11-28",
+   "title": "Galaxy S27 Release Date: 4 Models Rumored, 0 Confirmed",
+   "sum": "Rumors outline four potential models for Samsung's future Galaxy S27 line without official confirmation.",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPT2g2VG5sVHZSWWRmdEROdDZMRVhsZUZmb010WDJOYkk4UWk5UzNUUWEzaUt4bnN4UGFhU1VJaDR6X0tvTFVlcC1ERnlaZVJuTzZRTHQySkVOZTlaaUZ3U09TVnhfWFE1Q29FS1lPbVBYZER3TjVPTjhmSU1aR1NsMUd3SHh2ZTNjMENQUjU0UG1SZXNhS28zQ0NhUmF6WEE?oc=5",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "a558c6ba01",
+   "t": "eff",
+   "c": "",
+   "src": "Superpower Daily",
+   "d": "2026-11-28",
+   "title": "Developer releases assembly AI toolkit, claiming up to 35.6% faster CPU decoding",
+   "sum": "A developer released an assembly-based AI toolkit claiming up to 35.6% faster token decoding on CPUs.",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYTM0UXN6X3Q2MVVCNTVDbUpsOFd1dUNRQ051TkZ1Q3ZwaGJSS0N2YldoSS1Hc0Q2M0x6aVFLTXN3aDdHUkVIcUdIUGlNVmpyZm1IWjYyUFZEdVdONk1iRmFBenl3c1c1aGdLZTc1RlhJVFlEX0FWMHlENjRDUnMwaUZjX2lXejVEd2R4dkdVZC0yUS1UOUhRdzZTdVJFcDhCU2JvTWxZakN2cUY1ek96N3pR?oc=5",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "00b250527e",
+   "t": "eff",
+   "c": "",
+   "src": "Hardware Busters",
+   "d": "2026-11-28",
+   "title": "A 24 KB Assembly OS Boots Straight Into Qwen3 in 74 ms, and Out-Decodes llama.cpp on Linux",
+   "sum": "A 24 KB assembly OS boots directly into Qwen3 in 74 milliseconds and outperforms llama.cpp on Linux.",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQ1IxeUZ3aGk5T3V2LU9RdWNKbXo4cDFuZ2VaaUhVSVcxV0hsX2FDVHBqcTJSeXI5SVVRUkZET005MU1xOVh1Wnl6MXNyaHNLSHZ4elNhMWozZGc2cHQ0Wk90WmFiUDJ3Snp0YXdOQ1VMamlWLU5YQXFnS0d6SXhjLWZrZTBmdk9aTlE1MkJnZFREek84ZVpTYVlOcmx1WF9OS1RfN0xTUk9TRnktd2kyNFVOLTgwdUFm?oc=5",
+   "wp": true,
+   "mp": false,
+   "ai": true
+  },
   {
    "id": "82207b1291",
    "t": "anthropic",
@@ -788,10 +1035,11 @@
    "src": "CryptoSlate",
    "d": "2026-11-27",
    "title": "Google’s lightweight Gemini matched two top models on a chemistry test",
-   "sum": "From CryptoSlate.",
+   "sum": "Google's lightweight Gemini model matched two top-tier AI models on a chemistry evaluation benchmark.",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRXpyRGJ6aGhLcHlFbGMwZUVnbWhWd1NIQ25TTW54LUtXbHJ5dlI5clhmOGFsc2x2TjBaTGQ2cEhPSHh1ZWl4S09rNFBWeEUxOWhBZkl4c2F2dExEaHJOQkFyT240RFVJZUJPRm1nOGtvUC1UQ3huNFVFTllTNUpKN2ZwZFpfS0VOZjczdGZqZnU1VjRjM2V0eG5B?oc=5",
    "wp": true,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "51795699de",
@@ -800,10 +1048,11 @@
    "src": "36Kr",
    "d": "2026-11-27",
    "title": "LMAO: Google's Official Guide to Distilling Gemini AI Models",
-   "sum": "From 36Kr.",
+   "sum": "Google published an official guide outlining its methodology for distilling Gemini AI models.",
    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9RTTFOajBMYzRGMGoxWE9KaDRWdU1ZSFRNaHZ1WmU0OEFIMzFEeFlwUjM3VXJHUkdaMkZLZ2pnaDRWRWFyLTBkaUJ1NGhhanZseDJJ?oc=5",
    "wp": true,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "ccb966cfe8",
@@ -812,10 +1061,11 @@
    "src": "Fox News",
    "d": "2026-11-27",
    "title": "Google Gemini may expose private emails to reviewers",
-   "sum": "From Fox News.",
+   "sum": "Reports indicate Google Gemini interactions involving private emails may be reviewed by human evaluators.",
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOYjNiTW15bWlKenY5cEc1NUhsSUNKeDJ0aUo3MmxsVkljSlpNLWVwVk5uZTA4RE5DdlAtQ3lVUmR3dEliTE4xZURJdUExZ2RXNUxKeE1DaldPTWZ3SnJMTVREUmw0ZzZ6RjU4N3FiNnI4STRVdndvc2FKdnhSN2UwTjNUNETSAYQBQVVfeXFMTmIzYk1teW1pSnp2OXBHNTVIbElDSngydGlKNzJsbFZJY0paTS1lcFZObmUwOEROQ3ZQLUN5VVJkd3RJYkxOMWVESXVBMWdkVzVMSnhNQ2pXT01md0pyTE1URFJsNGc2ekY1ODdxYjZyOEk0VXZ3b3NhSnZ4UjdlME4zVDRE?oc=5",
    "wp": true,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "d30ad0776a",
@@ -824,10 +1074,11 @@
    "src": "Global Times",
    "d": "2026-11-27",
    "title": "Chinese chipmakers, AI model companies urged to join hands from the very beginning to overcome development hurdles",
-   "sum": "From Global Times.",
+   "sum": "Industry leaders urged Chinese chipmakers and AI developers to collaborate closely to overcome hardware and deployment hurdles.",
    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1hNFpPQ2pxcnB5ajJjUl9BcDdUQjF3dDhRLVFjZnBIVm5BQkN5R1pkN1ZuNzdsNDFCU0stMkx0dHhKTzMxUFl6UXRBS3pjcEdUQXQybWFSdG93WDFCM3B3ZGdR?oc=5",
    "wp": true,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "643e321cd9",
@@ -836,10 +1087,11 @@
    "src": "MLQ.ai",
    "d": "2026-11-27",
    "title": "Krafton, Aleph Alpha and Ant's inclusionAI post open-weight MoE models",
-   "sum": "From MLQ.ai.",
+   "sum": "Krafton, Aleph Alpha, and Ant's inclusionAI released open-weight mixture-of-experts language models.",
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWFJMd1VVSGI0NWx1Q3FqYmN1WlhiSk1HT1poM2dMNWJLUnlxUUtjZndxQjk1dG04SExQdzlkejZMZk5SbTdwRnZHU1NaVHdyWVdvSTdQSTR4c0VwYWgtWlc4bWRxeWt1TTQ5VmI1TGswR3U5cGI5eVR4eENMUUFaaHR0TWRWalpjNXRwVG5CRzlQU1k?oc=5",
    "wp": true,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "63f9cc2308",
@@ -848,10 +1100,11 @@
    "src": "LMSYS Org",
    "d": "2026-11-27",
    "title": "SGLang on Intel Xeon CPUs and Intel GPUs as First-Class Platforms: Execution Paths and Low-Precision Inference",
-   "sum": "From LMSYS Org.",
+   "sum": "LMSYS added first-class SGLang support for Intel Xeon CPUs and GPUs, enabling low-precision inference pathways.",
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9oSjVIaDNUMDVkdF9iYVhwUVVRT2VGY3BPS1BlRGRwcnNKZzdTQjlwdEN0YnZnVUJtTk5YUkY1TFlOODd4a2V4UmotMmFMalhzVnNmRXlWazRoYXFyTEd3?oc=5",
    "wp": true,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "a764545957",
@@ -860,10 +1113,11 @@
    "src": "Data Centre Magazine",
    "d": "2026-11-27",
    "title": "Fsas Technologies Launches Fujitsu MONAKA Server in Europe",
-   "sum": "From Data Centre Magazine.",
+   "sum": "Fsas Technologies launched Fujitsu's ARM-based MONAKA server platform in Europe.",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZWlvRElGdTNZa0ZKU09ucXplNkQtLW82VEFzOTNNaXNDb1VONHdoQ1BWM1gyWFh2Vkl6SzF3U0RldmtvenIwd21BSENtZDRHSDYzN3ZlYWNCYTB0bzF2N3V4cG1hUnpkd29rU05PN04wSEhueFFwd2hBd1BBeERNSTFZdDJiVkQ3N3dRVS0xMV9KRGQ3dUxFSG9n?oc=5",
    "wp": true,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "28cd9e891a",
@@ -872,10 +1126,11 @@
    "src": "Telecompaper",
    "d": "2026-11-27",
    "title": "Fsas launches Fujitsu Monaka server in Europe",
-   "sum": "From Telecompaper.",
+   "sum": "Fsas announced the European availability of Fujitsu Monaka enterprise servers.",
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVjRid3VhM3d0WlVtUFdIZDY3OEJiQXA1V0pEaVZBbUNyY2txVm4ySTNtdUtLLVhGVEptUTNONmVBNmR3YzJEWnVJZVBSUlY1Q0JmUjMwZXJ4Q190dHFrMkdIUTgwNWwxRVFPZkxKVHZUeGJvWkdtZmNBUjNmdDVZVFRZaW5MYlB4QjE3MzFpQndfZw?oc=5",
    "wp": true,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "b8fb143bf3",
@@ -884,10 +1139,11 @@
    "src": "MakeUseOf",
    "d": "2026-11-27",
    "title": "I run a local LLM without Ollama, Docker, or installing anything",
-   "sum": "From MakeUseOf.",
+   "sum": "A tutorial describes running local language models without requiring tools like Docker or Ollama.",
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRm1Db1V2RUxzdW1TZ1QxdjFicHZ0aURFSzRQWVFWUVJTNUtwVFlyeVhnelN5dEo5OGxNUmo2djRkakFsT1Q4cFlKR3VFNmlhSlV1RkFRQmFyWEJIZnc5dkJjM0UxSVI2NExkb2k2S0xuN01qZE5TVzRnTEhSRVk5alpRbi1vTE1rRmVDaEVXM0s?oc=5",
    "wp": true,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "298196d10d",
@@ -896,10 +1152,11 @@
    "src": "HackerNoon",
    "d": "2026-11-27",
    "title": "20 Repos, 713K Stars: The Open Source Tools That Build, Tune and Run Language Models",
-   "sum": "From HackerNoon.",
+   "sum": "HackerNoon compiled twenty popular open-source repositories used for training, fine-tuning, and running language models.",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeG1YajYyaUJHN1dOb29SekE0OTYwSUNSb1NjWkYzQlpLYko5dlVnMVMyQ2p4c2o4U3MxSFVtbFd4NXJHdld5SFNrOHlWWWRzTENERm5TRDh2Vi10c08wS24ta09LdzRwMWc0UFJCSzludWpJb3lfQUZzeDdyYUZVVGtBV0lEMXVXV25kbVgzdnNCSTh3X0RqSnNxM0YyTmszNzJrS0hoNA?oc=5",
    "wp": true,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "e5e23f11b5",
@@ -908,10 +1165,11 @@
    "src": "Electronics For You BUSINESS",
    "d": "2026-11-27",
    "title": "C-DAC to Develop Indigenous Silicon GPU by Mid-2028",
-   "sum": "From Electronics For You BUSINESS.",
+   "sum": "India's C-DAC announced plans to develop an indigenous silicon GPU by mid-2028.",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMFFyb0JHRXFxcFIyYlI1QVFHZ0NISGdaNTdIdGlQZEhRMHB2YXhqeU1fZjliakpEZkVtdHhfZFZ5enBqVWszbTd0SDM0Ykx4T0czNzl4cXMyM1pzaUdDNV8wMVF5aTJkWHRTTTFiMUg1TVZQRW1KamlLd3REbkZuRF9hUV9KbUVCSnA4RzRvUXV6bmp1dmtuX0tnOUZXUnotdVE?oc=5",
    "wp": true,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "307859af01",
