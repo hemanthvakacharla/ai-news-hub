@@ -1,6 +1,266 @@
 {
- "updated": "2026-12-05T01:28:24Z",
+ "updated": "2026-12-05T18:31:17Z",
  "items": [
+  {
+   "id": "8925283b2a",
+   "t": "eff",
+   "c": "tc",
+   "src": "TechCrunch",
+   "d": "2026-12-05",
+   "title": "Jensen Huang does not recall",
+   "sum": "Nvidia CEO Jensen Huang repeatedly answered \"I do not recall\" and \"I don't know\" during closed-door congressional testimony.",
+   "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "b60826091a",
+   "t": "eff",
+   "c": "tc",
+   "src": "TechCrunch",
+   "d": "2026-12-05",
+   "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+   "sum": "Nvidia cited leadership issues and \"tone at the top\" in an SEC filing explaining the delay of its quarterly financial report.",
+   "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "611915d060",
+   "t": "anthropic",
+   "c": "",
+   "src": "Crypto Briefing",
+   "d": "2026-12-05",
+   "title": "Anthropic's Claude models found a theoretical attack on NIST's post-quantum cryptography standards",
+   "sum": "Anthropic's Claude models discovered a theoretical attack targeting NIST's post-quantum cryptography standards.",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPM0IwRjRDRm5KRnhDaDQ0WWp5RFBfbWEtcHM4bmdUUVU5R2dPWDlhdlIwUlA3MXNaZTBwYk5WaEFDS0dJbS1PTFktMEZoMDFvMkc5S0RQdlhRSHoxbzJINlFSMWhoMlBURldFNFVUOThsVGxBS1l1bXYzdk90bmJtT0F3dw?oc=5",
+   "wp": true,
+   "mp": true,
+   "ai": true
+  },
+  {
+   "id": "933141f20c",
+   "t": "anthropic",
+   "c": "",
+   "src": "Vox",
+   "d": "2026-12-05",
+   "title": "Anthropic wants to teach Claude morality. Religious scholars have doubts.",
+   "sum": "Religious scholars expressed skepticism regarding Anthropic's efforts to instruct its Claude AI models in morality.",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPN1k4dHVhSE9BSk5aakVhdzFTUUNUOGl5Y0VYamR5UjExSzREcHpObG9adzkzU09kOUdhLWE0eHJFeGE3b0stLTFZY2xlRlBfWUxFbHFlWDJWejh4TWxiaVI5Z01hY3J5Ukp0R0M0Y0UxaWFHbXdIYjhIeFVzNG1NN2ZhMTRQQQ?oc=5",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "f4caec205e",
+   "t": "anthropic",
+   "c": "",
+   "src": "The New Stack",
+   "d": "2026-12-05",
+   "title": "Your coffee breaks could be driving up your Claude API bill — Anthropic explains why",
+   "sum": "Anthropic explained how developer usage patterns, such as taking coffee breaks, can inadvertently increase Claude API expenses.",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1JU0VmeXNPR3dGNHpKTXZaWU53NWpER1UyYm42TzFVUzM3enI4eVBjaldLMkc2UHUxbGlfYVhoODB3N1JaaldWREFEYkVSWVJiX3paUDlKUV92c0ZCb0E?oc=5",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "5c949410cf",
+   "t": "anthropic",
+   "c": "",
+   "src": "The Defiant",
+   "d": "2026-12-05",
+   "title": "AWS Brings Anthropic’s Claude Into Customer Data Centers",
+   "sum": "Amazon Web Services is enabling customers to deploy Anthropic's Claude AI models within their own on-premises data centers.",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUWI3MnYzWjQxaEYyZE53aEVRZjIxWXp5dXhzODNVcE90VTBCckdRejhObGdXX1ZjM01WQlM4R3N0VUxqcHBDMUVUbmh3Rm4wQWM1ZERSb3RlNy1lS2NHZUJ6aDczdDNHRG50cVAzemhBZmJkdDNBN2Rwem9yQXRrMnY5NW0waGJOQ2M3TUlNVnVBYWRX?oc=5",
+   "wp": true,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "41267b74c6",
+   "t": "palantir",
+   "c": "",
+   "src": "Yahoo Finance",
+   "d": "2026-12-05",
+   "title": "Palantir Technologies (PLTR) Was Targeted By Foreign Espionage",
+   "sum": "Palantir Technologies was reportedly targeted by foreign espionage operations.",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQ1FnaXNMVGdKMW9yWFp3aDRxd2YtelFQRUtiUXBNcXY0c1JrSHVpMkpSeHBHQUE1S2ROZTk2VGhtazRQVE5hcE9OQUxjQVlEVlZiUmZjdTJlR1MwYk1BaFZFSzg1bzd0OGtSelhFQldDWWxUZElNZ2RZS3RiSUZGQVczQmpzc1gzeVg4cHJaRjJEbWlNcHZiWnViV3FmWTQ1NGJOVmptY2hELW8?oc=5",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "b8bde54075",
+   "t": "palantir",
+   "c": "",
+   "src": "Digital Health News",
+   "d": "2026-12-05",
+   "title": "Palantir Technologies, FIS Sign Five-Year Partnership to Advance AI in Pharmaceutical Manufacturing",
+   "sum": "Palantir Technologies and FIS formed a five-year partnership aimed at deploying artificial intelligence across pharmaceutical manufacturing.",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQWDJtcnEtWlZIbF9zcEhfNl9SMDFIS21rQ3liWVp3M2JnR3dOVXdiLTY2eVZoN3JHdFFLWjlsWC1ySUd0TTZwaEpDRnlVYVdHcC1IWGI0WTR4UW1BTERyZkpaclh3OGptTHNQYXV1V2RHVlkxbERqZWxCeUhPbHNhN0xqM0tHVi1HQnpMWlkyUlc5YXBhM041bmw0RVNGcXJ0VGVTX3h0MnlsTDlIVll3d3VyclM1MUk1TkFEanVLeld3WWVQWWxOcGtzRXg?oc=5",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "2625b83985",
+   "t": "gemini",
+   "c": "",
+   "src": "The Decoder",
+   "d": "2026-12-05",
+   "title": "Chinese AI developers target Google's Gemini 4 for distillation after Anthropic and OpenAI lock down their models",
+   "sum": "Chinese AI developers are distilling Google's Gemini 4 after OpenAI and Anthropic restricted access to their models.",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNb080MW9oUWFqcHRJM2tJMTA2Q2dLSUprUnk2UXVoMnFZUWpidXRKUERPNk1sOHp2WEk2WVRBNVBhNXVZcXdEVldqeldtUmNmcGhQbC1fV1UyMnVyUEF6ZVNBQ1pNa2J0bTNzOEtvZXlhUjl1WmpGWF9vMERFcXk0bzJlX2hVaWlzRzNreGRhdzhaTVBpa24tbjZic1k4enhFdDhJYktRR0NKQlBzVGxCTjJCTjk5cFJZVkVHcmFwb1B5dnVjbjRkZEZsLVZpb1Q5dFhJ?oc=5",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "e70f773491",
+   "t": "gemini",
+   "c": "",
+   "src": "Crypto Briefing",
+   "d": "2026-12-05",
+   "title": "Google’s VS Code extension reportedly lists Gemini 4 Cobalt and Krypton as Pro models",
+   "sum": "Google's VS Code extension reportedly references Gemini 4 Cobalt and Krypton as upcoming Pro-tier models.",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5fWnpJQUZ6WHNoSFl5eGo1VGtqcWhLbXk2cmlZMk44MnV3YVdub2RydDlLZGVRQVBHdEl1SVVmUWMyNEpob0paTC1KdVVOSWxhX3ZsTkxpcXVGUWRXcVRxQTBmcldGXzJPYmtHblZEOFAzQWRXZlFMaA?oc=5",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "fa4433c96d",
+   "t": "gemini",
+   "c": "",
+   "src": "OrcaRouter",
+   "d": "2026-12-05",
+   "title": "Gemini Omni Pro: What Google's Flow Agent Leak Shows",
+   "sum": "A leak detailing Google's Flow Agent offers insights into the capabilities of Gemini Omni Pro.",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE00emhaVHdfb2trdWpnLVV6MEpqbEFmY1pnQzlIMlVnU21WZG1VMFRlLVV5MW1waS0zNUtfNzhlT1o1czJFYmNVZTdKOFZ5VG9tOVowOHo5cUR0U1NEUU5YUENBQU1MTUs2VHVGSmtQZw?oc=5",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "575832b6cb",
+   "t": "gemini",
+   "c": "",
+   "src": "Wccftech",
+   "d": "2026-12-05",
+   "title": "Epic Games CEO Tim Sweeney Calls Google’s Gemini Neon “Wildly Intelligent” After Using It On Advanced Mathematics, Admitting That It Outpaced His Own Ability…",
+   "sum": "Epic Games CEO Tim Sweeney praised Google's Gemini Neon as \"wildly intelligent\" after observing its performance on advanced mathematics.",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPaU1ENWcxb1lxWjd4TV9kaXVmU01wNWFBdzJpTU1wSkRzcE9GQUNHTkNFUnE1dUg0YktlM0NiUEdSanhaZG92MlJJR0l1anhzZ3MtVFFwb1pvVmVQenVRTF9ESkpqWTc1TGF4dnpORzhhRXFFNkttanR2Y0VRSVc1SktrdC1rRERKNmt6X9IBkgFBVV95cUxPY2NmMkQ4ZzZtb21CUG9SZzFuejlMMndaS0RtSERjSW1EZ1Y3SjVFWUZlWm8tUmdQWTc2a3JzNUZnOXQtWTloVDJDdkVJOXpCenlqTjNVR0hFbmhJNk9nQmxwTmZCUXNXLTZKNmM4bXBFZTJvVkpZVndHTWh3dkdOaDJ1WHUteUpndG45YThoMHhDUQ?oc=5",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "41987f2187",
+   "t": "gemini",
+   "c": "",
+   "src": "BigGo Finance",
+   "d": "2026-12-05",
+   "title": "Google's Gemini Steals 14% of Claude's Coding Calls in Two Weeks; $200 Monthly Plan Now Offers Better Value",
+   "sum": "Google's Gemini captured 14% of Claude's coding API calls over two weeks amid competing $200 monthly subscription tiers.",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8tU0ZpamVmSUkxRGR4TkhldUh0azhzM1duRUJQSF9WbmdlUGVSelRDWngwZURUaldBOXhDQjdJd0dmWHNPbm1vR2xleEV0VEhYOEsweDB4TUN4czBCczkySUJaOTlfc2tpWnhEeFNGZ21iaGotUUE?oc=5",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "95bb5ed65b",
+   "t": "gemini",
+   "c": "",
+   "src": "Technology Org",
+   "d": "2026-12-05",
+   "title": "Google Pillowfort Builds AI Games From Sketches",
+   "sum": "Google's Pillowfort system can generate playable games directly from user sketches.",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPem9GWEJTQUhVX2ZRMllncFZ4TlBDSU1OU0VaY1d4Ym5obTFkNmFTcW51d2VkR2hTTFR0VE5ZZjR2ZFRQYlNHRXV6VmxncmZpOHdKNm94djVtYmptMXVWZnZLVzBQVGUwMV9fZjdNbnZKbHY5MzAwX2QtRVNfb3RBekF6WkJLREpaN0prVlRlUEtTV1g5M0lHck1PdXVkLWxiSVdKbDVrTWVvQQ?oc=5",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "ab187d7346",
+   "t": "models",
+   "c": "",
+   "src": "App Developer Magazine",
+   "d": "2026-12-05",
+   "title": "Qwen Releases Qwen4-35B-A3B",
+   "sum": "The Qwen team has officially released the Qwen4-35B-A3B model.",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1haC16ZWFOVVRJZHJYSmpSTTZYd1dNbjc4V3ItVXVPekJCTVlVSGI5cGhoN25aa01NVnNueVUyTm5SakpTalJFX2xzZWxTLUhkWERZWE1kc3dRS0xYZU95a3dnNEwxb2ZTR1AxX0R3?oc=5",
+   "wp": true,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "6ff6fa4976",
+   "t": "models",
+   "c": "",
+   "src": "Howl.Link",
+   "d": "2026-12-05",
+   "title": "EU-Hosted LLM API with Zero Data Retention, Now on LLM Gateway",
+   "sum": "LLM Gateway introduced an EU-hosted large language model API featuring a zero-data-retention policy.",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBWVkVuTDVkRERlTHhWTW1SLXIyX0pkdjkwdFdzc0R3aFM2dXdieTZGNEZGR2MybHA5cUlV?oc=5",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "06cd02f32f",
+   "t": "eff",
+   "c": "",
+   "src": "Hostinger",
+   "d": "2026-12-05",
+   "title": "10 best GPU cloud providers for AI and machine learning",
+   "sum": "Hostinger compiled a list reviewing ten cloud GPU providers suited for artificial intelligence and machine learning workloads.",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE16dG1jYlVzaXByS3FwNk1JU19kWEJnbVFLQ2Q0ZnVmcUpiWF9YMHB5eFFIN08tQ3hYb0FIVU9PLUhmNWtMTzFLSEM1eHdxMzMwOHVweDRmeC1BSVNVSGV5SHpSMjlOTmRhUnI0eDQtbHdlQQ?oc=5",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "241a4b832f",
+   "t": "eff",
+   "c": "",
+   "src": "Pasquale Pillitteri",
+   "d": "2026-12-05",
+   "title": "SGLang 1.0 Is Out, DeepSeek V4 Flash Runs on a 16 GB GPU",
+   "sum": "SGLang 1.0 has launched, enabling DeepSeek V4 Flash to run inference on a single 16 GB GPU.",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYjdQV0tEY3ljMnAwNWRMdXhpYjUzMm1KNVZBSHFENHc0LWxHMzl4a2ZGMkp3N3dYMWpwdjFncWpub0pZV2xUSTdnUXBCWGM4NDVXV0hGY1ZlSnE0aEdpMnEtYXc2YnlBdHRBcThVcTc1aVo2bzR0VU50VU5RTFNWenZBcGhIc2gw?oc=5",
+   "wp": true,
+   "mp": true,
+   "ai": true
+  },
+  {
+   "id": "6af432ca8e",
+   "t": "eff",
+   "c": "",
+   "src": "Superpower Daily",
+   "d": "2026-12-05",
+   "title": "From One GPU to Thousands: Engineering Distributed AI Systems",
+   "sum": "A new guide details engineering principles required to scale distributed AI systems from single GPUs to large clusters.",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTEpIWGRNTTVDLUliT0JmeGY0ZnFmWEhYdW1ROERKLUNkVUFudEg3UVN4UEY2ZFlYYmVPdE5oWjE1b1p2djJiY29ja1hBVV9DZlVNbWZaWEZPOE1QSVdXck5pam5MMW5CZ3RIc3RGLUVYcDdkQ1JtS1NZVFZQdXRvU0N6QnRTcmdUM1YwQUlpSlFab0xrLVlKd1lQc3UyZ1Q3T2tOUUZyT3BnRVg4WWpwSmNxdHdmbmVRdzVyc0tQcl95eXhUM3BtREdhc0I?oc=5",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "d177a72e18",
+   "t": "eff",
+   "c": "",
+   "src": "TechGig",
+   "d": "2026-12-05",
+   "title": "CNCF's Jonathan Bryce argues Kubernetes scheduling and caching optimize GPU workloads",
+   "sum": "CNCF's Jonathan Bryce stated that Kubernetes caching and scheduling mechanisms can effectively optimize GPU workloads.",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNQXZCNTFuc1BfTkI4bHVhSDVzRjJjbnowRHplTllRbDZUNlhJZ25yM2I2a28tMC1iSnhLYy1vSkEtWldNQVltWjExNElYYmRIZGZwZzVPTGJXR3JMUG5GLXRYamZTVEN1aUw2X0lmazd0aFJuX0dQYlBwSzVDNExBeUVRT0pBc3FteFpBaGJKbVozLU5GVHJQdy1uclp3YmNqUk5jZXpFaFVKWUNmZld2dzI0dmt1bUhjUlV6bFc4STB2QWFpRGxKYnhXQ2ZfOFk5enVoY3Nxb9IB3AFBVV95cUxOYzVTa2pNZE9TbnRGTU5zaDRXSDU0b0xlSmJ3SXpOVElWUTEwenVGM00wU3JwZHNORW9YR3VBN25od3dqaWNma1ZqUklKMkNUS1F3ejRweFBqSDdjeUluZkZZTjY5UGZBbGNfN1NEamRSS3Y2cWpMXzVZSUtpUTFiUzN6MUl0NUFJSWFwLWNyNzhpWWZRLTE0QlVYQnd2aXNGdnlBRkdXeUtnaU1BcWh3WEFOT1lSdVp4NFM3WGZxdEo5OEctRVB5bkxoMTUxQWg5cTExQ0x2WXNhZGFI?oc=5",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
   {
    "id": "dde2fffd59",
    "t": "industry",
@@ -294,10 +554,11 @@
    "src": "24/7 Wall St.",
    "d": "2026-12-04",
    "title": "Everyone Sees Anthropic’s $104B Loss—I Buy Because Almost Nobody Reads What’s Actually Inside",
-   "sum": "From 24/7 Wall St..",
+   "sum": "A financial analysis examines the details behind Anthropic's reported $104 billion loss.",
    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQT2R2QWhwZmY0SG1kTk5vcU5zdTR4dV9xYS1pWEdFcFlmY0xMVmtoY1NtamJ1SUhmZV9NMjB6YUtGYjBxYVVHMHh3MHlRbVBIY0pTaFZicXFIOHJtTGtjellGMXQ1SFp5YVdHcjBfM2lGd0NlTG9NSjNXZ1lRYktEN2hiUzZXTU5TbW9haFMtTTBJTm1lYnVNeGpZVTZmcHJJekRBOGNBRWoxODRNN3RzYVBwMlJMMUNXaWtWMHdoakQzRWJZcXo0T19FQTJjczA?oc=5",
    "wp": true,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "f10f2b5aa7",
@@ -306,10 +567,11 @@
    "src": "StreetInsider",
    "d": "2026-12-04",
    "title": "Palantir stock slips amid AI revenue concerns and insider sales",
-   "sum": "From StreetInsider.",
+   "sum": "Palantir's stock declined following concerns over AI revenue growth and reported insider share sales.",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPc2pMR0lNZUUyZHdERE9uZnJxQjNfN2lHYmV1c0IxRUYwRjBfR3dhaUlhY2dvempZMmpDZk9SUUxLTmRENFp5dDJGYk1yRE5yRGExdTZMdHN0WDdYVUx1SnpXb1drSy10QU9uSkNYN2lWQWJFa2VZTHMxX3NFVFY4eTlGZDRkZnRpUnVwM2dWSXVxRkpnWV91SGlaU2drMzJxNkVxSEdEZ3h2UDBUUGx1RllxdWx3TVJH?oc=5",
    "wp": true,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "e10a8afa01",
@@ -318,10 +580,11 @@
    "src": "Manufacturing Chemist",
    "d": "2026-12-04",
    "title": "AI in pharma round-up: Palantir, Tecan and Novalix advance industrial applications",
-   "sum": "From Manufacturing Chemist.",
+   "sum": "Palantir, Tecan, and Novalix announced advancements in industrial AI applications for the pharmaceutical sector.",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTU9BdENETHRta0pkT3FGRGpqdGlvck56aUdPa3ZHdnRvYXV4UEtSWU5fU3R5U2ZhT2gyUmNFdUlfdDhVVmo3TzdlRU9OR1RUVnZYTDF6ZGljc3RuNjFDTWs5bjdDVXlTTmVGdjhHbF9SX2xlMTZRcnEzcHFIWGJxNmpvSkNHUzVvZmFFcWlndw?oc=5",
    "wp": true,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "a831480859",
@@ -330,10 +593,11 @@
    "src": "9to5Google",
    "d": "2026-12-04",
    "title": "Gemini 4 Neon now available for AI Mode in Google Search",
-   "sum": "From 9to5Google.",
+   "sum": "Google made Gemini 4 Neon available for use within Google Search's AI Mode.",
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNX08wV3pacm9CS2JiSkpObzY1NGFkRTFMVUU4SE9DMmROa09GNVA4TDlrRHJNcFVCRUhlUTNxYk9QaTZOT3RhZHRSa05oUUEwZGFLOEkyRGY1SGFLM214X2Z3RnA1OWs0NlhWM1hLY1FIVklZVWYzZ3pOaDc3SVpQaXp3MnVmeXhRcVJqQnlZVllQMm5oX1E?oc=5",
    "wp": true,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "2fc52a9cc2",
@@ -342,10 +606,11 @@
    "src": "Google Cloud",
    "d": "2026-12-04",
    "title": "AI training and KV Cache inference on GKE with Managed Lustre",
-   "sum": "From Google Cloud.",
+   "sum": "Google Cloud documented techniques for AI training and KV cache inference on GKE using Managed Lustre storage.",
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVEwxa1hxdkN1aEl4UjRUcEZnRmphZWppQW13Wkl1SWFXRVNZNTdlY21OSWV4WkswNjRWU1pkcExjZEQ0RkxkT1VwZ2JaUjlQR0xaLUlnMnZZZnhjTEhvODhOTnV3cFh5MTRqUVhvRTRFSGxkVVRKQzBnb3owbUw1ckxUbkZXMkZybEF0ck1PbHVnLXVjVDhYd0FzSklsNWtyNGoyUXBBLWpRSVFYdElCanlxdTNyb2MwMjM4a1Vzbw?oc=5",
    "wp": true,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "9fe738a5dc",
@@ -354,10 +619,11 @@
    "src": "NVIDIA Developer",
    "d": "2026-12-04",
    "title": "How NVIDIA NIM Tuning Delivers 2x Throughput for Open Models",
-   "sum": "From NVIDIA Developer.",
+   "sum": "NVIDIA detailed how NIM tuning can achieve up to double the inference throughput for open-source AI models.",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNN001ZUo0N2JzT0EwdUNvdWtYa1JZTG5aM2ZtdjhxZ2tiVGtNNkRWa0cyOTVqWHltaTVwUEFJeFpUa2xIVzVXSEc3OWJoUnY3ZW4zR2RDd3I1UDVjZEZaZ2xuQXo1dlZjQTR0amlCc3hPNXc2NGJpY2NCRGtydXdfUm9jcFpOLVEzVzdvenBMU3NlRHhXTlRRREhudw?oc=5",
    "wp": true,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "7fd4c1dd55",
@@ -366,10 +632,11 @@
    "src": "Fujitsu Global",
    "d": "2026-12-04",
    "title": "Fujitsu accelerates transformer-based LLMs up to 10x with new AI architecture and model conversion technology",
-   "sum": "From Fujitsu Global.",
+   "sum": "Fujitsu introduced a new AI architecture and model conversion technology that reportedly accelerates transformer LLMs by up to 10x.",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ieDlRcU1jV3J2VnV0clFCNlNkd01ocktMeGFFNG1ZRDh6eHVjT0ZpbWtFS05hbGx3ZTFoTk1uQzlScDNwUmx5Vkp0REkxeTVjUkhhemFheGRkeUxNNlE1WDVndnc?oc=5",
    "wp": true,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "3b99477186",
@@ -378,10 +645,11 @@
    "src": "BigGo Finance",
    "d": "2026-12-04",
    "title": "Japan's Fujitsu Cuts AI Inference Costs to Single Digits, Replacing 10 GPU Servers With One",
-   "sum": "From BigGo Finance.",
+   "sum": "Fujitsu claims its inference technology dramatically cuts costs by consolidating workloads from ten GPU servers onto a single server.",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBGWEVsc0VqTkZINkRIX21LS2lCcVY5dXEyaXJ3RU94cHVyanh1SjZkbWg4Wm8weV9qWUltS1FkMVJUbHNhZUNFR2VuUlpkT3JzZVNJT2RtQ0U4VmJJcFJ4dGZvNnV0ZWFkeEw5cHhVM1E5aTYxU2c?oc=5",
    "wp": true,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "4769243138",
@@ -390,10 +658,11 @@
    "src": "explainx.ai",
    "d": "2026-12-04",
    "title": "NVIDIA TFU Explained: DCGM Metric for MFU",
-   "sum": "From explainx.ai.",
+   "sum": "Explainx.ai explained NVIDIA's TFU, a DCGM-based metric designed to measure Model Flops Utilization.",
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNS0J3bm5WbkhKT2tpSndobzR4aDF3Z1RnZGRJNXhRTEYydnNuMFI3bjExSnJRRUJUdGdkNjY3UTVydTFMWXB6ekpaSlpGRVIwTl9tZENNX0Vwb0VReHkwY2xhZnRqQ2x3akwxTmNpaUNfRDNXVUNqbmNRb3VabDN6d05CR3BESDkwYUZPdA?oc=5",
    "wp": true,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "f61bddf4a3",
@@ -1280,6 +1549,19 @@
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPM3J4cE8zUEpZbnlzQjdDekRyRGx2ZmFEU2ZmcXJ5OEFmUFRYZzJNQ1J3ZWp2c0d1TFppMTY5SjFBcXI2TWRSOTVqVVpVTU9rMWxKT3JBRkZDcUhyaUtvdmh6S1Q2NFNHV1FmYXdCZUlncjd2Vkt4RXg5N2M5YmhzZEJfVVkyZ2FSU1E4S05xMjl4WmQyT1BVQjRTM282d2tsZXZyTVNXTUk5cEdSbVktbFl3UQ?oc=5",
    "wp": true,
    "mp": false
+  },
+  {
+   "id": "9c65820108",
+   "t": "papers",
+   "c": "",
+   "src": "HF Papers",
+   "d": "2026-12-02",
+   "title": "Copanion: Towards a Trustworthy Autonomous Research Agent",
+   "sum": "Researchers introduced Copanion, an autonomous research agent designed to address stagnation and improve trustworthiness in scientific discovery.",
+   "url": "https://huggingface.co/papers/2612.04936",
+   "wp": false,
+   "mp": false,
+   "ai": true
   },
   {
    "id": "d43ce859d2",
