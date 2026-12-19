@@ -1,6 +1,188 @@
 {
- "updated": "2026-12-19T15:23:55Z",
+ "updated": "2026-12-19T21:47:44Z",
  "items": [
+  {
+   "id": "ec58ed4a7e",
+   "t": "impl",
+   "c": "tc",
+   "src": "TechCrunch",
+   "d": "2026-12-19",
+   "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+   "sum": "An FAA whistleblower reported that the rapid deployment of the SMART AI system is causing confusion and frustration among air traffic controllers.",
+   "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "a064e79973",
+   "t": "anthropic",
+   "c": "tc",
+   "src": "TechCrunch",
+   "d": "2026-12-19",
+   "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+   "sum": "Anthropic faces debate over whether restricting Claude's use in AI research is driven by safety concerns or competitive motives.",
+   "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "f50e9f8fa1",
+   "t": "anthropic",
+   "c": "",
+   "src": "Business Insider",
+   "d": "2026-12-19",
+   "title": "A new tech backlash is erupting over Anthropic’s latest Claude safeguards: 'Very bad decision'",
+   "sum": "Technologists and researchers are pushing back against Anthropic’s decision to restrict Claude from assisting with certain AI research tasks.",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNzdBSzRhRnZySV9tODROTFFYWm5BZHAzR2FfZU1wNlJoZm1uV3RRd1ZWcEw0TF9wYVBPT2hjbGl0WDJlSXo1RGpMaUFGcm1fblEyLVptWGFKUmU1Y2ppZHBjbnFnaWlzdHBUWlhrMUhVNWx4MGI3bkdnT0NWWEdLc0FEWFJFZnN4YWxDZU5ZcEZIcEVqZ0FHLUNPT0tUdkduY2ZVN25yNS1jUmdlT2c?oc=5",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "208ccac3af",
+   "t": "anthropic",
+   "c": "",
+   "src": "The Information",
+   "d": "2026-12-19",
+   "title": "Anthropic Hobbles Claude’s Research Skills, Frustrating Researchers",
+   "sum": "Anthropic has restricted Claude’s capabilities in AI research, drawing frustration from researchers who rely on the tool.",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQVhxSV9ObDFEa3F5My1Wa0NZYmdXa3FUZHJKRWtZY3lWWFp2YlJKUHhWc3dCakJyZ0ZGaVhkT05QMG5MUjA4azYxRHF5ZC1oR0lHTGl4d0NBY2FBV0FRUzRMelJ6Qzh1LUFFVUtPQlJvcGkyQVBtbkVjUGkyZjdvY3VXeGdhMGhSUlkzUEl0TDFlMGRNQ05fTUdhVkJ0d3Z5WTRRWnVDZUZXUQ?oc=5",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "580a3ae258",
+   "t": "anthropic",
+   "c": "",
+   "src": "Seeking Alpha",
+   "d": "2026-12-19",
+   "title": "Anthropic boosting safeguards for using Claude in AI research",
+   "sum": "Anthropic is implementing stronger safeguards to restrict how its Claude models are used in artificial intelligence research.",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMHNWYXJhR3EwaXhxSWQwRmdaZkJHclE2cGZVLUIwbXpnRGsyU0JDT1VOWkhYVnlULUFCX0FOMVZHdk91NFFHODVnYkRqd2FrM2g0V3hteDVYMDRnVnJxd0xBRTBETkpjLXlKT1BOYTI1ci05elhzYU5IWmY2UW1HYkx5QzZWS28zdVFxOWJYOGtfalpNNHBB?oc=5",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "078356a624",
+   "t": "anthropic",
+   "c": "",
+   "src": "Oncodaily",
+   "d": "2026-12-19",
+   "title": "Anthropic Launches Claude Conjectures With $100 Million in Grants to Advance AI-Driven Scientific Discovery",
+   "sum": "Anthropic announced Claude Conjectures alongside $100 million in grants to support AI-driven scientific discovery.",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9JMFpHcEVXRVZXdzZmcUtNYllvcXQwM1I3ckUwdUMzbWxQcmhNVktHRFR3eFFZMEF3czhaQjJnQW12ckd4TUs3dkl4Wl9DN0F0bFBDdlpHQUlxeE8t?oc=5",
+   "wp": true,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "99d5d244df",
+   "t": "palantir",
+   "c": "",
+   "src": "Phys.org",
+   "d": "2026-12-19",
+   "title": "AI amplifies injustice already embedded in policing, study argues",
+   "sum": "A recent study argues that artificial intelligence tools deployed in policing reinforce and amplify existing systemic injustices.",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUXB2Mnk1OThlUTNvVFpZWEU1a0NzUVY1Z0NqLXpmVVR0bHBldWhaMHByVVVXbkpnd3dtR09EMlQ2U1RsX0tRZUxvMDdPQVJXVkRhc0tOc0p2Q0didEFaNjRUTGg5eTBwdHZJUFpCeFZsN25DVWNhUjZwZFRTQlpkTA?oc=5",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "fd605f313b",
+   "t": "palantir",
+   "c": "",
+   "src": "Simply Wall St",
+   "d": "2026-12-19",
+   "title": "Nvidia Stock Shock Puts IBM And Palantir In The AI Spotlight",
+   "sum": "Stock market movements involving Nvidia have shifted investor focus toward enterprise AI software companies IBM and Palantir.",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQYWZsZzg0TUloRE1uZ2QzcXdEMVY4d3NqLW84c1NhaFl5Y2R1NVItaDcwQnhtWXBDQjNPODdoOXE3NUx0YlFwNE00ZHRXM0J1QnNsbm94LTZtcEJGN2V4c29oUk93blJKUWFEX3BfR1FpY3dsYnRXMVlRTjhuZTNnUFdpR2ZZeERtN1llcWFmRjhKVEJrT2RCX3lpVzhVMDJsRGQ4M1dnc0V1SjBrUXRiLUU5c2tKTktKcURDR0JGYVZEY3hlZlJuTlpRTdIB0AFBVV95cUxNYTFwM2dHY1R0QWt0MkxHdFJ4RjgzbDNxVnA4a09NTWxHc1BZT1o0MnB1Z2VjUUJYVVd5bVVzakhwSWpfTjVvVUI1a1Y3c0pxX1dSVDNwLU8wRlpsdTFJUno4VkJYNTEzeDNDREc2VEZETGd3ZjVnQUtZN29QdFdYWnZYVTVqMUZPTlRGNEJFV0JVMzVaLUY3d0FLOG1ydjB5bHJkTUtjcTJVdkFGbHJCNklOeEpKYncxT3ZVZnRfRkZidFoydDd1b2JrS1JxZk5Y?oc=5",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "4f350f80f0",
+   "t": "gemini",
+   "c": "",
+   "src": "Crypto Briefing",
+   "d": "2026-12-19",
+   "title": "Google’s Gemini Titanium cybersecurity model tops key benchmarks",
+   "sum": "Google introduced Gemini Titanium, a specialized cybersecurity AI model that reportedly leads key industry benchmarks.",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNa1YwamhxckpiWk55TnBhVnhBN2Uwc3pjYVE2YjhfakdITGEyRFlodEVPMElocDBNWVVNR3BLcUJYZXJPb25fdTVvQmpMZG1NY3Q0OGtrRFhuUDdweDAyc2xWWTdkT0NiRE9YWElUaGhCdlhNbHhFem80dzYteXFGYnR3bFRRclVu?oc=5",
+   "wp": true,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "2fe4f1d066",
+   "t": "gemini",
+   "c": "",
+   "src": "Engadget",
+   "d": "2026-12-19",
+   "title": "Google Released Gemini Decision 2 — Here's What's New And Better Than Before",
+   "sum": "Google has released Gemini Decision 2, updating its decision-focused model series.",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTXFhMGVjZ0V1ajVQQTBBYUtEU09zS2FjRUpZUm5YYzN1T1RiQm4wVHpydzBEckVuM0ZRRk9SUmM4cEs3VXJnaVRzUGxsVnQzalJKblJrMzcwM21FekxzWXM2cEJmdUtOUVFaMUtHcnJIQ3BFSVlwY1Z4VVB4YWNaODlDaWUzcndkbENfYw?oc=5",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "9a3418719a",
+   "t": "gemini",
+   "c": "",
+   "src": "Tesla North",
+   "d": "2026-12-19",
+   "title": "Grok Build Adds Google’s Gemini Helium Coding Model",
+   "sum": "Grok Build has integrated Google’s Gemini Helium model for automated coding tasks.",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1IS3Z1WUVkRHlXWVdwT1FXM0N3WUZ1aW9ic0ZWbnpSZ2ZWemdZZkdyR0xxVURNU2FaN0ljSXhuTW12cEVwUzMtb1picEdpWnpVcVpkR3dHZExyQ25BaGwyY2dkNzU3RlBiOFFMb1dCWXg5NEllOFE?oc=5",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "37c533e4d0",
+   "t": "gemini",
+   "c": "",
+   "src": "App Developer Magazine",
+   "d": "2026-12-19",
+   "title": "Gemini Live Duplex 1 Launches",
+   "sum": "Google launched Gemini Live Duplex 1 to expand its interactive voice and conversational AI capabilities.",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5NWk1OSHpEVTFyTkJmOG00OU5McjdsRExRN3BXc2MwRjJSYUV6QTBTczhRSkVYd3FDalBMUFgxYVhPZDRGejM3Qi1ndFh3a2hfUXVGSy1ZMHU3VXRQcmJMcE1QZ0R5VTZfSWpqTUdrNTY?oc=5",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "b68036c436",
+   "t": "models",
+   "c": "",
+   "src": "Social News XYZ",
+   "d": "2026-12-19",
+   "title": "Anthropic to block LLM pretraining research in its next Opus model",
+   "sum": "Anthropic plans to prohibit users from conducting LLM pretraining research using its upcoming Claude Opus model.",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVmNnU3hIeWs0TnBuRnZ3RU9hNG5SOVkzdGJrWHUwcWYyNm5PTjdQa2RMdTdxYXBtMFhCZXdxZnpqcGRHd04wQXFkLVZmRTM5V2Q3TUx5cEhnT1NJVFhfM2tCRjFPYy1nSmR4b05EbE0zOUozRlc5U01CZXp5WFI4T0I2WUFRU3VOVHQybmlBUnhmdzY5QXVKSnRuOU5IeDh0Rmt2bnY4dHfSAagBQVVfeXFMTlZjZ1N4SHlrNE5wbkZ2d0VPYTRuUjlZM3Ria1h1MHFmMjZuT043UGtkTHU3cWFwbTBYQmV3cWZ6anBkR3dOMEFxZC1WZkUzOVdkN01MeXBIZ09TSVRYXzNrQkYxT2MtZ0pkeG9ORGxNMzlKM0ZXOVNNQmV6eVhSOE9CNllBUVN1TlR0Mm5pQVJ4Znc2OUF1Skp0bjlOSHg4dEZrdm52OHR3?oc=5",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "44b7bd5123",
+   "t": "eff",
+   "c": "",
+   "src": "explainx.ai",
+   "d": "2026-12-19",
+   "title": "QVAC Grid: C++ Engine Claims 2.6x Over SGLang",
+   "sum": "The QVAC Grid C++ engine reports a 2.6x performance improvement over SGLang for AI inference workloads.",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTy02MUpDSkRtRElia1RFNUlVaGZSNTBfdTNTdlpzbWxxMDM3RlB2TFFiUDhsb0d1eHo5VDRHUXd6ZmpYYm1tOGxtSDU4TGc5RjVDdkZfa3BGME1DY3hRb3lCbnplUDU2NUZvOU1xaXUtak93NjFSTDgzV3YtQmFaaVNaUWg3cWl0dllJbkNJdnRZX2FOeWFPSUFIcFRTcEtoMWU1dkJFbjVWQmxPSU1BUHJMZ19PWEZsZTVUR1RB?oc=5",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
   {
    "id": "1f38fae9d1",
    "t": "industry",
@@ -8,10 +190,11 @@
    "src": "IEEE Spectrum",
    "d": "2026-12-19",
    "title": "California Compels Big Tech to Label Media to Reveal Deepfakes",
-   "sum": "Generative AI has led to a global blight of deepfake media. In 2025, deepfake video impersonation scams on social media cost consumers and businesses an estimated US $1.73 billion ,…",
+   "sum": "California has enacted requirements mandating that major tech platforms label deepfake media to help users identify synthetic content.",
    "url": "https://spectrum.ieee.org/california-deepfake-law",
    "wp": true,
-   "mp": true
+   "mp": true,
+   "ai": true
   },
   {
    "id": "4cf71af6f7",
@@ -20,10 +203,11 @@
    "src": "Reuters",
    "d": "2026-12-19",
    "title": "Anthropic expands Claude safeguards on AI research",
-   "sum": "From Reuters.",
+   "sum": "Reuters reports that Anthropic is expanding safeguards to restrict the use of Claude in artificial intelligence research.",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYjFsOWpZZmhyZEVFSTVtWnRpWVZfWXNXLTRpLXktd2c5cUUweC0xOEhiSEFqTWZydzAyaS1mRzZmUXJZNDg4a3VtMmJMQmFEeUpLRmdJOUlXYzZkeVRUZWdoMWtRYVVPdkh1QVRqODZvNUJiY0llOWtmX3BCUnBtQkdkNTkzM29YMmlocUNoNzd0S0dYWUwxLURNYkFsb3hjdzZSWjNFWFZhMTA?oc=5",
    "wp": true,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "d223431946",
@@ -32,10 +216,11 @@
    "src": "The Decoder",
    "d": "2026-12-19",
    "title": "Anthropic to block Claude users from AI pretraining research while exempting its own labs",
-   "sum": "From The Decoder.",
+   "sum": "Anthropic will restrict external users from using Claude for LLM pretraining research while keeping the capability internally.",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdEF1cmQ2cFlxSlQ4QWdoLUlwNlNtY3MxTzBqSTVCVm4zSlZkQnhCckh5RVJYWDkzVEZwZGtfeUNqcldaODlZN2xUTnlaUDd5aFA0MlN5MXBILWVVVGQ0ODZPQ1c5SzNvOTY1NEE4R2I3dUdSb0FMRnhIUlJEdEVWZmplcU9yTEljTHRPdnNVMW1hUmpJMk5aZk9lekhBdGZjZlhMMEJ2RU5sOUdQN0gxRV9ac1Y?oc=5",
    "wp": true,
-   "mp": false
+   "mp": true,
+   "ai": true
   },
   {
    "id": "83fc28f744",
@@ -44,10 +229,11 @@
    "src": "Endpoints News",
    "d": "2026-12-19",
    "title": "Anthropic launches Claude Conjectures; Biopharma’s winners and losers; and more",
-   "sum": "From Endpoints News.",
+   "sum": "Anthropic launched the Claude Conjectures grant initiative while biopharma markets reacted to evolving AI developments.",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdnlWcEdncm9xWUVhd3BhOHZEdEg0bm8zOEFlQWVXLVBoX25Eb3BtLXoyT0o2ZTJtRXAtMHc1OUVsdnJ0THhDeDVYVjl5d1prRDA1RkttQkFvNTlNUGJGMUN0dnB4eG9vRHJodGZNUnowamJ5WW9SZElteE4yelhtbndjd21id3hBWFZ6OHYzTDRPQWdhT3dqOE1Ed3d3ZVFxakE?oc=5",
    "wp": true,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "53ee84cdf2",
@@ -56,10 +242,11 @@
    "src": "Howl.link",
    "d": "2026-12-19",
    "title": "Anthropic To Restrict Claude From Assisting With Advanced AI Research – News Mobile",
-   "sum": "From Howl.link.",
+   "sum": "Reports indicate Anthropic will restrict Claude from assisting users with advanced artificial intelligence research.",
    "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBiWllwQi1hb3htdnd1UFlvcEtiT1E1TDEyaTBDNDV4N2pZZ1FXTDRUU2hnWEFvdmp5UGdF?oc=5",
    "wp": true,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "45d5722ea0",
@@ -68,10 +255,11 @@
    "src": "Yahoo Tech",
    "d": "2026-12-19",
    "title": "Anthropic Is Paying Scientists $100 Million to Put Claude’s Theories to the Test",
-   "sum": "From Yahoo Tech.",
+   "sum": "Anthropic is committing $100 million in grant funding to researchers testing scientific hypotheses generated by Claude.",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNb2t2WGVWSU8wZzRNX0x5clVzcUVlNDFnQXdqNGZ5emx5RTdUbkhWZjhJYmU0T0RpbkI1bWI0c1JOZjRPeHhPS28xa3FBUUIzQ0lOa0Vja2d4MzREN0lEdmgtOVUwZkdWZVNvM3pvVXBnNWNYUHJKMi1zWEFIU25zSm5ZZ3BZNDBTRjVmdHUzVkc5Y016SksxcGJhekE?oc=5",
    "wp": true,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "9f291dc863",
@@ -80,10 +268,11 @@
    "src": "The Motley Fool",
    "d": "2026-12-19",
    "title": "Palantir Billionaire Peter Thiel Has 62% of His Portfolio Split Between a Mega-Cap AI Stock and an AI Index Fund",
-   "sum": "From The Motley Fool.",
+   "sum": "Peter Thiel holds 62 percent of his investment portfolio across a mega-cap AI stock and an AI index fund.",
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOOGFoSFdLSXF5N3B1MDNadFhRWXhmVWRYYU9IckdXV1c4c3FBSDFaTGRIem9UeUt4QWg5RTZyOHlWYmJGbEZzbHMtTzdRTndnRWlUQXI2a0VDX3ZkVzZjNmhPQnl6V0Q0WTdnMDRRdEVoc0tCOFhOWHV5ckw3XzV0X3JUSURjNlJqcklFSmtkVEVoQWpERDJJb2RlVHFqRnVD?oc=5",
    "wp": true,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "db18f3d3e9",
@@ -92,10 +281,11 @@
    "src": "Yahoo Finance",
    "d": "2026-12-19",
    "title": "Palantir Technologies (PLTR) Alumni Built AI Firm Acquired To Scale Federal Projects",
-   "sum": "From Yahoo Finance.",
+   "sum": "An AI company established by former Palantir employees was acquired to expand federal technology contracts.",
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUlRaWEc3QXc2QlZHc0s0OFBfVVVIT09yTWRxYUE2S0pEbTdmVWVlN3I4ZmhpbzRtS29pQ3pJNmlVZUd5dG9CVjFjQmVJU1hScHdUT2V6V0VMVU56LUxBMWxXQnZWQ3B6cHJxOEVIVGdYeEZTektEd3BFWWVod0djcWgxSnRhSlg3eVM1Q0hFWnZKaVdkaTdHX2tZMGF3TlFmaEJzWnNR?oc=5",
    "wp": true,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "b30f4397fa",
@@ -104,10 +294,11 @@
    "src": "Seeking Alpha",
    "d": "2026-12-19",
    "title": "Palantir: It's Lonely At The Top (NASDAQ:PLTR)",
-   "sum": "From Seeking Alpha.",
+   "sum": "An analysis examines Palantir's competitive positioning and valuation amid broader growth in the enterprise AI market.",
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBpT18ySXVKZ0tqTHpWNW5JZ1IwUGQ5TWVZMkFNbUdyakhVbFoxdGxuSWZBaTllVzRLaVdUZUxESVRUNXdNbFpBSHFhcVlESW1pUFVDZXFFdUVjbV8zbU94dVpycGJSelg0Q1pkdTU2UXpmUkt0cGlDbmVCaw?oc=5",
    "wp": true,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "9138ad0d9f",
@@ -116,10 +307,11 @@
    "src": "news.lavx.hu",
    "d": "2026-12-19",
    "title": "Anthropic blocks LLM pretraining research in Claude and slows AI R&D gains",
-   "sum": "From news.lavx.hu.",
+   "sum": "Anthropic is restricting LLM pretraining research within Claude, drawing attention to potential impacts on AI R&D velocity.",
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOLVl5SkJLUkQxd2VoaTcwUGxmX1pod29DUFc0ZEZOa2pqZUJkUFR6WmVRSU5tSWN1WDY4MGFCa09WSV9JSWtVX3Z4eUFLc2xEaDNBYmFWRm4wdmFCODRRSjJlVC1FYkZVdkJpejdWZW9nQU5GSEl4aE9VNjBpdkwyc1NOZU14S2FSWlZMazVqeVY3cmVIZUxnZ1FITU1meVZ4YjNSYkRB?oc=5",
    "wp": true,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "7078067f06",
@@ -128,10 +320,11 @@
    "src": "BigGo Finance",
    "d": "2026-12-19",
    "title": "Anthropic Tightens Claude's Safety Boundaries: Next-Generation Opus to Block LLM Pre-Training Research",
-   "sum": "From BigGo Finance.",
+   "sum": "Anthropic announced that its next-generation Claude Opus model will enforce safeguards preventing users from conducting LLM pre-training research.",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9jcmRmTGhmT0pJcVlETkJOYzNsS1BoS3NBQUJ4VkloR3FXSXpXODlqeEduT3pmYW1RUWZZeUJleXlvaS13alZ1UkZCTDlwNk5Gdm0xNzY0OHpUN2FLX1N0QXgtcHNOMklSYzd5eHlQQU1jWUZiWXc?oc=5",
    "wp": true,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "55132041ac",
@@ -140,10 +333,11 @@
    "src": "OfficeChai",
    "d": "2026-12-19",
    "title": "Anthropic’s Future AI Models Will Block LLM Pretraining Research For All Users",
-   "sum": "From OfficeChai.",
+   "sum": "Anthropic plans to prevent all users from using future AI models to assist with LLM pretraining research.",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQk8tbHNnZFdYbVV3Q3VaVVlDczZRbVptOUdEVXFVZlFucDQweUVsdFJsUThNNW5YLUphbWVVWFJYYWRZc05ZQks3U3dsTlU3R29Bai14UlB6ZG1pc1FpR1RDTEYxZXJkdXp2dllLNjJZWjVXbV9XeENQVlY2T3hmX2RRM1ZPc2FfNmpDUlh2UjU0RFFYSjlBMW5HSldkUTJ2Y0FxNF9qTQ?oc=5",
    "wp": true,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "c451a0bd70",
@@ -152,10 +346,11 @@
    "src": "Dealroom",
    "d": "2026-12-19",
    "title": "35-watt LLM inference and $110bn in unaddressed racks: Axelera AI scales digital in-memory compute from edge to data centre",
-   "sum": "From Dealroom.",
+   "sum": "Axelera AI introduced digital in-memory compute hardware aiming to deliver 35-watt LLM inference across edge and data center systems.",
    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQWlZ3ODlqTWhKMjRHQ1Y5eVMyUTZ6TTRIRkxGN0FSenlFWldZaGdWOXZQLUhyS1NDb3d1aHEzZ2NGdjMxQzdiZXAzOEEtZVE3VVJpWko5M1BQbXgzZEV5RmxiUlU5MW13dXNhTEo0UGVadWxZazFRS0ljbFBEUnVUSmo2c3Q0MHgxanFQMUx4NVR6TzR1UmpXcTY5ejkyMXRkZ01nb2FKU2hhWkdkOVJPNUlHSXJTcUNJLXNaWEpoc08xTjJsWkpGd3M3V3FYTzJzTXV0dHJvVG9WZlN3MURRckVHUDFHM01hMURz?oc=5",
    "wp": true,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "74e5f65b4b",
@@ -268,10 +463,11 @@
    "src": "vLLM Blog",
    "d": "2026-12-18",
    "title": "Toward Zero-Mismatch RL on Any Mix of NVIDIA GPUs",
-   "sum": "We map Tensor Core (8 GPUs, 7 SM archs) and SFU (8 SM archs) bitwise parity, evaluate GB200 ↔ H200 and H20-3e ↔ H200 on 552B DeepSeek-V4.1-Flash, and test 6.33× lossless delta payload…",
+   "sum": "The vLLM team analyzed bitwise parity and data transfer techniques to enable zero-mismatch reinforcement learning across diverse Nvidia GPU architectures.",
    "url": "https://vllm.ai/blog/2026-12-18-toward-zero-mismatch-rl-any-mix-nvidia-gpus",
    "wp": true,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "f19f6192c2",
@@ -280,10 +476,11 @@
    "src": "Constellation Research",
    "d": "2026-12-18",
    "title": "Google launches Gemini Helium, steps up AI model cadence",
-   "sum": "From Constellation Research.",
+   "sum": "Google introduced Gemini Helium, accelerating its cadence of domain-specific and lightweight AI model releases.",
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdFZ3czRTdUVfSDNuSnlQSGJIbWZpbVZBV25aRk94S01lM19TdS1fNy1BV090aUItNmZCeE9RTHFyRk9tOHJKTW9INGJWVHYyZk1DeDcxYkZsckdVLVdXaklIR1FBaXZqUGFncUtVUm5RdDdtZUZ1eGxZZk9VRmZTVkN1TEVTWTM3bjlQQkp3TF9NelZsNDF6bUNLaTE3QQ?oc=5",
    "wp": true,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "baca668601",
@@ -292,10 +489,11 @@
    "src": "openPR.com",
    "d": "2026-12-18",
    "title": "Applied Compute Ranked First Among Best Low-Latency LLM",
-   "sum": "From openPR.com.",
+   "sum": "Applied Compute achieved the top ranking in a benchmark evaluating low-latency large language model serving.",
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNU0YyS1kzVnQzUEhjdVkxR2dtWkJJT1dTR2o2dHdhZ0FWazI2elE5SFlibDJPVGlielRHVjNWeHV2LTQybGJQb0FHT0l3clZUaGhPS0FiSm1hODJiYzFVZnd3dXpobjZwQ0JIUU5pT2VNQ3l6aUJ4ZW04b1hGdnF3ZHgtamt4ZGRVakhMclZIc25mNXFiZlE?oc=5",
    "wp": true,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "2cdcfbd5f1",
