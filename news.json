@@ -1,6 +1,227 @@
 {
- "updated": "2026-12-20T15:34:15Z",
+ "updated": "2026-12-20T22:01:46Z",
  "items": [
+  {
+   "id": "a7de0e012d",
+   "t": "industry",
+   "c": "tc",
+   "src": "TechCrunch",
+   "d": "2026-12-20",
+   "title": "‘Dune’ director says ‘there’s no AI in the film’",
+   "sum": "The director of Dune stated that no AI was used in the film, expressing concern over AI replacing human creativity.",
+   "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "b58f6db9e0",
+   "t": "eff",
+   "c": "tc",
+   "src": "TechCrunch",
+   "d": "2026-12-20",
+   "title": "US Senate passes new chip export controls",
+   "sum": "The US Senate passed new semiconductor export controls, sending the legislation toward consideration in the House.",
+   "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+   "wp": true,
+   "mp": true,
+   "ai": true
+  },
+  {
+   "id": "a0b59f8d6d",
+   "t": "industry",
+   "c": "tc",
+   "src": "TechCrunch",
+   "d": "2026-12-20",
+   "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+   "sum": "Timothée Chalamet closed his Saturday Night Live hosting appearance with a plea for guardrails in the AI industry.",
+   "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "727ee63628",
+   "t": "industry",
+   "c": "tc",
+   "src": "TechCrunch",
+   "d": "2026-12-20",
+   "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+   "sum": "Andreessen Horowitz partner Martin Casado is developing a persistent world inspired by Westworld and integrating Grokbot into his home.",
+   "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "53c928b43b",
+   "t": "anthropic",
+   "c": "",
+   "src": "CNBC",
+   "d": "2026-12-20",
+   "title": "Anthropic to block Claude from being used to pretrain new AI models",
+   "sum": "Anthropic updated its terms to block developers from using Claude to pretrain new artificial intelligence models.",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5FLWxFX1paa0gxRnU5RGNtT1hvMUJhc29sdnItU3k0OUNuZFNVUElZVWNZV0lobWhQQW0yY1Rwc2h2Z2JKV212d21ac2lrTHE0c0ZiUk1rQXVXTVhRNmlvdEhZaFphWGPSAWxBVV95cUxNOEJIWXg3RkR5TkVQREkxc3BQWFliTzEwVFpUZ1lMZkEzdlBVWks1UkkyY1R5TUJGcUFKejJIUlBMUlpwRXhNRTR4QVBTTmJTSWdVa2JMdTc3d01SbHI0Wk8xM1BfMnVlcUowRXM?oc=5",
+   "wp": true,
+   "mp": true,
+   "ai": true
+  },
+  {
+   "id": "73af09354d",
+   "t": "anthropic",
+   "c": "",
+   "src": "Axios",
+   "d": "2026-12-20",
+   "title": "Anthropic's critics say it's trying to keep the next AI breakthrough for itself",
+   "sum": "Critics argue that Anthropic's new training restrictions are an attempt to monopolize future breakthroughs in AI.",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5IS2E3LWp5aDJzMFJMOUhlZm9FMHJVRGpmS3NmYTNtQUcybDB2QVZ2LURabnJSMlVrT1RlczFJODVFQ3Y0WDJhTnBTZ0R0Z2p5OUxVczBSRUw4eENCMnhYR0lhNEFPM2NjV29XRjRPaTdUalQ2OW9pMko3Mk1PZw?oc=5",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "1f87a9362c",
+   "t": "anthropic",
+   "c": "",
+   "src": "Digital Trends",
+   "d": "2026-12-20",
+   "title": "Anthropic is limiting Claude for research, and Nvidia and Elon Musk aren’t happy",
+   "sum": "Nvidia and Elon Musk voiced criticism after Anthropic restricted using Claude's outputs for AI model research and training.",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcUdWUjZpczUxMFE2T1ktZ2dORTlGQzkwMlNodE42WHYwdTBZemc4ZjM4S1N4X2tPWTFVZXVTa2lpaHlsVFlYdmp0WGNNUkdPZUtrcTgyUWdlUFE0VE53Y3NDeFM3ZDgzNl92S2RYSlAxY0hha3pjYWNTZ0dIS2dhcWdMenBuLVR5Z1o5YVV1NWx0LTNjcDJfLXZmMnEyeUNHRmJQaU5LYVludlJIdWRLOUFWSTlsNllMZ1RB?oc=5",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "bbe88432fd",
+   "t": "anthropic",
+   "c": "",
+   "src": "The Tech Buzz",
+   "d": "2026-12-20",
+   "title": "Anthropic Blocks Claude From AI Model Training Use",
+   "sum": "Anthropic has prohibited users from leveraging Claude to train or develop competing artificial intelligence models.",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOemtmWGJ2dmtvbWhKbXhnZGpyWmxuVTZpYjR2YkRUVE1ybUk1ZnZBSHk5dWU3ZVJnSnZheFo5SFlfTWxKel8yZkNLZTZSYWdaaG5MME1SdEVhMzlxcTVWY19mR3o5aUhPX2V2bHNfeVpfMmJ1cXdYXzlrcGJwMU53ZWdFbW5QLXJjcGNj?oc=5",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "fa286f482a",
+   "t": "anthropic",
+   "c": "",
+   "src": "Emergent",
+   "d": "2026-12-20",
+   "title": "Anthropic Study Finds Claude Agent Teams Repeat Org Failures",
+   "sum": "An Anthropic study revealed that collaborative teams of Claude agents tend to replicate traditional human organizational dysfunctions.",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9uSTFGSDIwMUphT2xMbnZYOEVvV1dMYV81RGIzSnlYMGFDdWlxa2QtUkJRUDBwRFZPdGZDUFlsdDlsNDNPZHVaSTlFWUZfM2RnbVhyZk1GVG5IclBEMlNRVDdJUzB4SWwwal9jaVpTYUU3eHNieE5TYm9oM3dvdUk?oc=5",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "5509326101",
+   "t": "palantir",
+   "c": "",
+   "src": "Coinpaper",
+   "d": "2026-12-20",
+   "title": "Palantir CEO Alex Karp Warns Europe Is Falling Behind in AI",
+   "sum": "Palantir CEO Alex Karp warned that Europe is falling behind the US and China in artificial intelligence development.",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPakJ5S2ZnUjVkVExZREZhdTZnMEZfZV9pS2ZNZUpqMHZlR3BqQWdFRmF2ellPLW5hVG1yZ0huNHVoSDQ5aXVkQmJJcVJrZkFXcGNkeFZ6ZFdIOU5xTy1tVDZtSWdOT3NHRmItQWRGMkhVeWd6SFhVQTY0Y3didVRycl96YktfMWhOOVUtem52Q2k?oc=5",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "909d31271a",
+   "t": "palantir",
+   "c": "",
+   "src": "Benzinga",
+   "d": "2026-12-20",
+   "title": "Tesla, Broadcom, Palantir: The 2027 Tech Bets Analysts Expect To Scale",
+   "sum": "Market analysts identified Tesla, Broadcom, and Palantir as critical technology companies positioned to scale substantially through 2027.",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbWJFalpJcWFITEJfd1M1MXVlWUtjTmZ1VnhURGJFcEMwN3Z6dldLVjNKdVcxcDVEMC1mYlV0RW9RdUdQV1FKbkRrdndXZ1hLNHFKSWQ1QWRkUHVWSDlGemtnN1JBZV9SWWN2VjFhQ2ZST2Q2V0twY0s1cVp1eHo5YUVzUUZyZ1E4dDc5SzFTSzI0VlIxRTd4TmFIUUYwZ0R2bzkwdDRCYVR6QndfODBFbWtHbkxtTTZGWDdsbA?oc=5",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "7bb1e2eb65",
+   "t": "palantir",
+   "c": "",
+   "src": "AFP.com",
+   "d": "2026-12-20",
+   "title": "US AI giants join top arms makers amid record sales: SIPRI",
+   "sum": "A SIPRI report found that major US artificial intelligence firms are increasingly joining top global weapons manufacturers.",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5Rb3RnMzcybkpCTlVuMXItT0hBS2RVOW9Ed0FpUk1zN20zX0ZocFgwOWJkTXlZT2RZUU1EVzcyOFZkWmYzRWFGdThOcw?oc=5",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "304db3ca49",
+   "t": "palantir",
+   "c": "",
+   "src": "The News International",
+   "d": "2026-12-20",
+   "title": "Palantir’s Alex Karp declares 2026 the ‘Year of Sovereignty’",
+   "sum": "Palantir CEO Alex Karp designated 2026 as the \"Year of Sovereignty\" regarding technological and defense independence.",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNm8wSl9VZ2FsemlfbTFnaVZUTWdhQzdQMHV1akxpUmk4UXh4VlQ4elpmTFZZR0hiN3RKZzg5SVltc3lwODBXNGVJcjV6clFuVGxnODg3SU83Umg4NlFVNmtMUktqdF91S3RWQ2d4ZXRzeVZGaHgwSnZ1VURfeEV6elNxUTZ6b201VTdRaHdZOHZSMmlUeldaREMwUGljR3Vm0gGcAUFVX3lxTE5RajFldVV5MVpneEhDdElaOHFfeEVDWTRXTE00WGI2NnpzV0JNSXhxbjlETElHMWh5ZEUzenIxRDd1U0s0X1cwdkdJOHdrLXFTaVZISnVzYzZaeG04bDFRVGRNTlFMbnZEdUx1amlLWVJXbUN0MzRianhrRklyeUVNSW5IUENCOFpxYjZKS01BaWpLWVdzNHpDTGt2OA?oc=5",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "aa8e1566a4",
+   "t": "gemini",
+   "c": "",
+   "src": "Latest news from Azerbaijan",
+   "d": "2026-12-20",
+   "title": "Google Gemini explained: New features, pricing and how to use it",
+   "sum": "An overview outlines the core capabilities, pricing structure, and updated features of Google's Gemini models.",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQN05oWHF1Mnk5NWVWSEZzOFl3dTBlVzdfeG9oNnlRMTRNajByWm5yZU1qSkgxN1dJc0REWmdCaUxGTmdUMUhUQ0pjSHQyYXBpVEZId2dnTndBenpRUHVVTGdOOHREWlpIU2RsR3lRblJWMmJhZVh1Y1RVZFdSOXJYazBBeUQyZGJFRW1r?oc=5",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "f6080a1809",
+   "t": "eff",
+   "c": "",
+   "src": "Tom's Hardware",
+   "d": "2026-12-20",
+   "title": "Researchers develop energy-efficient LLM that cuts energy use 96% and uses only 2.5 watts to produce 100 words per second — approach ditches matrix…",
+   "sum": "Researchers designed an energy-efficient LLM architecture that ditches matrix multiplication, cutting power by 96% to 2.5 watts.",
+   "url": "https://news.google.com/rss/articles/CBMiiANBVV95cUxQVE8tcEVFT2N3a1pZSllZQm1YeTRiYWdFMzZ3Wml4RnpqTmFnd0VHNUpTQWZiMkZXRE1qRXVRUHl0azM0VUVmLXNrWkdXcGxBaGxZN0otNlJVS0JRak1BNGo3M0Z1b2NITUEwZENkMS1nZWRoWnR5M1ZfUmdLMEJRVkVZOGZyZ1hBT084X2JaSktoNUE2bHNUT2p3aGxDX3dCeWN5WFctSGo3aXlWTE1PNlhiLU9BT0c3d2NueDZ5Y1hpSVBfeTBwbDg2MVU4ald2RWZFMlI4MjY2M3BCNXByN19NRVRaSjlQSlBuY1JTTTlmbkFlM2NsZ25oSGZEM3paNGlLWi1McXZCVmpzblFkSWp4YmxfV0ozVlE4Zm1pNDA2UnROM19IdXpFazJvWjFvcVdnYjVRSUc5SkJWQlJ0dXIxY3FTOUp0WEZIVUMxMFBNdUpNdTlNZllfdzc0Ml9rMlhsSTBERDFlckpwS3p1TElNckFhcG5pcVptTDRTR2Rrbm9BMWpZMA?oc=5",
+   "wp": true,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "14ab062751",
+   "t": "eff",
+   "c": "",
+   "src": "news.lavx.hu",
+   "d": "2026-12-20",
+   "title": "UC Santa Cruz LLM cuts inference energy 96% on neuromorphic chips",
+   "sum": "UC Santa Cruz researchers demonstrated an LLM running on neuromorphic hardware that reduces inference energy consumption by 96%.",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQanQ0YU9pWTBFYzY5enVYR0tRakt0SkFBdWNUZWVBWkgyVkFQMDBaTTVydG1JV1RucXJobk01Ty1hdERxUmhxN1ZaLVJ5cjNWdmJ0TzZ2eXJhM29xRV9Oc0cxUW1oQnRpT0huOVczam5wUUU3NzF0MlZ0dTM1SXVlbk1fNVpYTThocGtvWHgySThFRTZyeE9QSg?oc=5",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "d954996f27",
+   "t": "eff",
+   "c": "",
+   "src": "news.lavx.hu",
+   "d": "2026-12-20",
+   "title": "MedGemma 2 E4B Gets 9 of 10 Tool Calls Right but Misses Pneumothorax",
+   "sum": "Evaluation of MedGemma 2 E4B demonstrated a 90% success rate on tool calling but failed to diagnose pneumothorax.",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcGhIMW9IaTU4NHJqUGZCNDVIY090UTNyYmhQcjg4MmUwSEhqenhfWXFCcXZCQjVvUHJKX2k0Q1JZelZZZjFXaTEzMFFoU3JuMXBLTDNyaHIxQ0RJTG9qZGVENVpaQVo3NEhRSEtPSmhBZHpGZEdDSEtCM0ZfLTItRU52bnpqeG1YWS1Kai1fVnJjXzZXOGhCUy0zRnJXdw?oc=5",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
   {
    "id": "689409eb86",
    "t": "anthropic",
@@ -140,6 +361,32 @@
    "title": "\"MIT + No Claude\" License Crosses 3,900 GitHub Stars As Projects Begin Banning Anthropic From Their Code",
    "sum": "A community-created license excluding Claude surpassed 3,900 GitHub stars as software repositories block Anthropic from using their code.",
    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPaF9sUWNYS0Q5MEZYNERIWVdpMkd4Vjc0WEpsckNHdkxTRlNmVVVmMHpHRXAzbWJqY1RPM3p1OXJ4TEVuOWM2Ql93S1pvVjViWGQ4azJFOVRYY1lUYWpQRVFXTzVtczlwa2ZPbkpnLVZaLUlnNjZJQUpjYTNlcjlYck1QQnRWVTV6SVUxMWhwWVJQRWZ1Mmd0bDJVaVR0bHdaSjdkZDJvbENMYUdTUnFqU21iQUJWb3VVMGtsQ2FkdU15NWdt?oc=5",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "bf3b4438bc",
+   "t": "models",
+   "c": "",
+   "src": "Emergent",
+   "d": "2026-12-19",
+   "title": "AMD Says Ryzen AI Max+ PRO 495 Runs DeepSeek V4.1 Flash",
+   "sum": "AMD reported that its Ryzen AI Max+ PRO 495 processor is capable of running DeepSeek V4.1 Flash locally.",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBTcWw1amoxTzBkYVItSHhCczFUMTQ4dm1NZkp0MnRlbFExN1pGOUpicC1OSEpkZmJGc2RJSGhuX3ZQaV9vZkF0azJ2X2dOTzIyZmJublhXU1ptT1VMYnc1YzlRRXNhYkxqZE9zUXd3?oc=5",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "fc7466dd57",
+   "t": "eff",
+   "c": "",
+   "src": "Emergent",
+   "d": "2026-12-19",
+   "title": "OpenAI Models Optimize Etched Inference Kernels in Hours",
+   "sum": "Etched reported that OpenAI models successfully optimized its specialized hardware inference kernels in a matter of hours.",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNR2xqbDVjNVdiTmtUQ2E2T0VXd2lxTHZ0MFpkbERZclI3RUpLU3dSdkhEdTk0V1ZnTnJjTW1IVkt5ZHBDUTZ2X3g3YXBzRkIydEZjVDZMN3M3QkpUdkxiM3NXSjRvamx1bTJZX0hzd08yTWNIaF9renA4ejIwbnhySnFoaV8?oc=5",
    "wp": false,
    "mp": false,
    "ai": true
@@ -2660,10 +2907,11 @@
    "src": "arXiv",
    "d": "2026-12-16",
    "title": "Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation",
-   "sum": "Autoregressive, few-step video diffusion models enable low-latency streaming by generating frames chunk by chunk, conditioned on a key-value (KV) cache of previous frames. Such causal…",
+   "sum": "Researchers proposed causal parallel decoding distillation to enable low-latency, few-step generation in autoregressive video diffusion models.",
    "url": "https://arxiv.org/abs/2612.27215v1",
    "wp": true,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "7683b495d9",
@@ -2672,10 +2920,11 @@
    "src": "arXiv",
    "d": "2026-12-16",
    "title": "Skydive Duo: Bridge, Don't Swallow -- A Differentiable Latent Harness for Frozen-LM Multimodality and Full-Duplex Speech",
-   "sum": "Bridging modalities matters. It determines how a large language model (LLM) perceives, reasons over, and acts upon continuous sensory streams without sacrificing post-trained intelligence.…",
+   "sum": "Skydive Duo introduces a differentiable latent harness to enable full-duplex speech and multimodal understanding without retraining frozen language models.",
    "url": "https://arxiv.org/abs/2612.27098v1",
    "wp": false,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "c2e372b8d6",
@@ -2684,10 +2933,11 @@
    "src": "arXiv",
    "d": "2026-12-16",
    "title": "ExpertFetch: An Autonomous Engine for Predictive Prefetching and Deterministic Caching in LLMs",
-   "sum": "Mixture-of-Experts (MoE) models reduce inference computation through sparse expert activation, but loading expert weights remains a performance bottleneck. Small expert footprints and…",
+   "sum": "ExpertFetch introduces predictive prefetching and deterministic caching to eliminate expert weight loading bottlenecks in sparse MoE inference.",
    "url": "https://arxiv.org/abs/2612.27039v1",
-   "wp": false,
-   "mp": false
+   "wp": true,
+   "mp": false,
+   "ai": true
   },
   {
    "id": "a7bb9ade76",
@@ -2696,10 +2946,11 @@
    "src": "arXiv",
    "d": "2026-12-16",
    "title": "Malicious Thoughts: Compiling Malware into Language Models without Training",
-   "sum": "Public model hubs such as Hugging Face are a common source of open-weight checkpoints, both from the original developers and from third parties offering fine-tuned or quantized variants.…",
+   "sum": "A research paper demonstrates a method to compile malware directly into open-weight language models without modifying weights via training.",
    "url": "https://arxiv.org/abs/2612.26854v1",
-   "wp": false,
-   "mp": false
+   "wp": true,
+   "mp": false,
+   "ai": true
   },
   {
    "id": "94f439e534",
@@ -2708,10 +2959,11 @@
    "src": "arXiv",
    "d": "2026-12-16",
    "title": "HSFL: Efficient and Privacy-Preserving Offloading for Split and Federated Learning in IoT Services",
-   "sum": "Distributed machine learning methods like Federated Learning (FL) and Split Learning (SL) meet the growing demands of processing large-scale datasets under privacy restrictions. Recently,…",
+   "sum": "HSFL proposes a privacy-preserving framework combining split and federated learning for efficient model offloading across IoT networks.",
    "url": "https://arxiv.org/abs/2612.26761v1",
    "wp": false,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "cfbcf66587",
@@ -2720,10 +2972,11 @@
    "src": "arXiv",
    "d": "2026-12-16",
    "title": "The Calibration Forward Is Part of the Artifact: Build Nondeterminism and Calibration-Execution Sensitivity in Weight-Only LLM Quantization",
-   "sum": "Weight-only post-training quantization (PTQ) is usually treated as a deterministic map from base model, calibration data, and hyperparameters to a quantized checkpoint. We show that the…",
+   "sum": "Researchers show that weight-only post-training quantization is sensitive to build nondeterminism and calibration-execution discrepancies.",
    "url": "https://arxiv.org/abs/2612.26652v1",
    "wp": false,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "c1476012b0",
@@ -2732,10 +2985,11 @@
    "src": "arXiv",
    "d": "2026-12-16",
    "title": "SinkLoop: Aligned Shallow-Prefill KV Reuse for Long-Context Recurrent-Depth Language ModelsZuowei Zhang, Xiaotian Li, Siyuan Li, Te Sun, Shipeng Luo, Chenghao…",
-   "sum": "Recurrent-depth (looped) language models reuse one block for $R$ loops, so every prefix token stores $R$ copies of its key-value (KV) cache and pays $R$ times the prefill compute, a cost…",
+   "sum": "SinkLoop introduces shallow-prefill KV cache reuse to reduce latency and memory overhead in recurrent-depth language models.",
    "url": "https://arxiv.org/abs/2612.26528v1",
    "wp": false,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "4402621190",
@@ -2744,10 +2998,11 @@
    "src": "Financial Times",
    "d": "2026-12-16",
    "title": "Bootleggers sell access to Anthropic’s Claude in China",
-   "sum": "From Financial Times.",
+   "sum": "Third-party vendors are circumventing restrictions to sell unauthorized access to Anthropic's Claude models inside China.",
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQcHh6cGVLUW9uNjFHaWpqMjlUSXFJZHAxQjJPTVZCdlIxbW9ZOGFoa21ja1dyMlhEaE1wUi1mYmlldVJpMG5XQS1tbDg4Y25yQWVNNDc2Ym5xMTFQbEFqX0JUSUg1RnA4Zm9MVUlwN2poamNPdllZY2hZY2VKOUIta2tTSXY?oc=5",
    "wp": true,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "718e4380d2",
@@ -2756,10 +3011,11 @@
    "src": "finance.biggo.com",
    "d": "2026-12-16",
    "title": "We Built Our Own AI Model, And It Let Us See The Future — With Ilan Twig, Navan Co-Founder & CTO",
-   "sum": "From finance.biggo.com.",
+   "sum": "Navan CTO Ilan Twig discussed building an internal AI model to forecast business and travel operations.",
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBjRk5oYWJmZUNzMV9vSHczUjRqdU1iUVpJT2xOY0ZpNG1FSkZWT1FYbXFxa2JLZ2pfR1VyUmI0Mjk5THhoOWsteW56bC1aNGU1emtRakdMQTY3bU5lRnZn?oc=5",
    "wp": false,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "d475ccd61a",
@@ -2989,10 +3245,11 @@
    "src": "SiliconANGLE",
    "d": "2026-12-16",
    "title": "Google launches Gemini Titanium cybersecurity model and two new Gemini Live voice models",
-   "sum": "From SiliconANGLE.",
+   "sum": "Google launched its Gemini Titanium cybersecurity model alongside two new low-latency Gemini Live voice agents.",
    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMXYtRDZnYUdWbnVCTVJmYXZzYkFja3V1b3l2UjdKMmlCZnJSZ1lLeEdJTk9GOElCMXFPRU95QnVvWFlLcjJUczRTM0t5QVRITllqTFY4cHFvMTlEb1lVNjhlTEc5c0VQS2lMemJxOEdFeURGQVB6ZlBSYlotUVk1RVNtajFuR0w3dkQyS2xIWTloVGxxVGZvWmNDUHpEbTd4eUhBc3RDR3lkRWpBVkxBMzc5VTA5eHlXbDVGdWpvRWpaTnM?oc=5",
-   "wp": false,
-   "mp": false
+   "wp": true,
+   "mp": false,
+   "ai": true
   },
   {
    "id": "14a956cea4",
@@ -3001,10 +3258,11 @@
    "src": "qz.com",
    "d": "2026-12-16",
    "title": "Google's Gemini Titanium shows how AI models hunt for security flaws",
-   "sum": "From qz.com.",
+   "sum": "Google's Gemini Titanium model demonstrates methods for using specialized AI to proactively discover and analyze software security flaws.",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1hemlfNV9ZVnBSaGM2djJ3azFqU2trZXNtODZkbEJvUkFzZzdTMGo0dkZPVG91VnhNS1dfYWZyS1NjUFdteUZtMWptZEc4Wk1BNDhzTlE3SndSVXhwaWUyaTNIZEx3aVdMeGpYUUxTVjZBSXhlRE5JaDNlM181V1E?oc=5",
    "wp": false,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "cf4bb5bd68",
