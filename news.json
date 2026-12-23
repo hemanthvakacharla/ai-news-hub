@@ -1,6 +1,149 @@
 {
- "updated": "2026-12-23T17:03:52Z",
+ "updated": "2026-12-23T23:37:02Z",
  "items": [
+  {
+   "id": "afb5de3acf",
+   "t": "industry",
+   "c": "tc",
+   "src": "TechCrunch",
+   "d": "2026-12-23",
+   "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+   "sum": "Sam Altman proposed creating a new federal agency to oversee AI safety as models begin outperforming humans in key areas.",
+   "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "cd2da7871e",
+   "t": "anthropic",
+   "c": "tc",
+   "src": "TechCrunch",
+   "d": "2026-12-23",
+   "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+   "sum": "Anthropic reportedly operates using tens of thousands of autonomous AI agents while human staff struggle to keep pace.",
+   "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "585fbeff8a",
+   "t": "anthropic",
+   "c": "",
+   "src": "The Boston Globe",
+   "d": "2026-12-23",
+   "title": "Anthropic gave Claude a new rule: Don’t kill all humans. Feel better now?",
+   "sum": "Anthropic introduced a new safety rule directing Claude not to kill humans.",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNOUNVSUxITnFVcTM4YkhOeThCV1lDaVJ1VDJNRnhhVnR3RS14VzF5MVJaalJjeTZEYThUaEV0a3NiSVlFQlRrel92VTlRY2NhU0lDVGh2YkMtdE5fY1NxZ25OQ2QzbnFEMW95QjVaYlZNTkltUzZzZ2xlbFNsWmpHVXJ5NEFMWkNvV0E?oc=5",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "807406c072",
+   "t": "anthropic",
+   "c": "",
+   "src": "CoinDesk",
+   "d": "2026-12-23",
+   "title": "BTC news: What Anthropic's Claude found when it examined bitcoin's quantum backup plan",
+   "sum": "Claude evaluated Bitcoin's quantum backup plan to assess potential security and cryptographic risks.",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPelZ0VmdDR2EzNUFDTGw4N1RuUzVqb2U1a2QzWDdLZnRCTzVkVzlpZXFRU3YzOWtwSmxMVE1aeEtPN3Y3cGYteU5qMDJDdWM4YlROV1VQdUp2emgyUi1YLVdSRjZtTFo5bjBsRmpLTUtOdW81d3czczN2V0VnWTBibmpObjJsV2R1NTh5NDhqZVFRN2pnbGtDR3B4dDBaTTlMVGt0a091cmNlOF9zbU1hT19veDRyaDMyVUh0emdYOGw?oc=5",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "45c580480a",
+   "t": "anthropic",
+   "c": "",
+   "src": "Mashable",
+   "d": "2026-12-23",
+   "title": "Claude can now save your passwords and sign in automatically. Be very careful about allowing that.",
+   "sum": "Claude can now store user passwords and automatically sign into third-party accounts.",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAyb0JFNXV5bWtUbkd2WGZqMEJfUTd2NllQb09SQmRRdkJTaWJfTGVQSWZ1MDJoWGNjVE5wNzFvX0lvQWJTSy1qUnYtaG9lYy1fYXhtSUxURDdkcWdUeXc?oc=5",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "09a3d28ce9",
+   "t": "anthropic",
+   "c": "",
+   "src": "Healthcare IT Today",
+   "d": "2026-12-23",
+   "title": "How athenahealth is Connecting Epic, Anthropic's Claude, and Payer Contracts Into One Ecosystem",
+   "sum": "Athenahealth is integrating Epic systems, Anthropic's Claude, and payer contracts into a unified healthcare platform.",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPbWpFcEI0WUdqbUpVS0ROTW5HbXJhLXhKTG1fdUNLaEFfUWJXaEprbExOZDRUd1YxSGFIZjdWWFZXWElQWGx4ZUdmV0RfSGZPX1ZmSGxya1M3U00yNnp6ZTVTVGNtcmJMMkQ5ZjJ4cFVhTkpvNTkwMXkySjZLRDdWV3dKcW44M3ZsbU0tZFBEWTFWbzNzMXhiYVY5clExVHZjd0Y4RUNUbXR3WHBWLWJYc0hHVGdVNVZOdmhrdUxhc3MtbVdLNjQzdE42WG9tTzhKOXpaZQ?oc=5",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "5b75acbfdd",
+   "t": "palantir",
+   "c": "",
+   "src": "Gadget Review",
+   "d": "2026-12-23",
+   "title": "Nurses Say Palantir’s Hospital AI Is Scheduling Them Into Danger",
+   "sum": "Nurses report that Palantir's AI-powered hospital shift scheduling software creates hazardous working conditions.",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZFNzekFtTS1DaVhJOWs5MnRoWTk1Wm8wY1IyMVY0WWZrWkM3NHoyS0h2YUp1ZDYyRHhibVFRZ0YtV29nOU4wU2x4ZDY2OUZzSE1GNjdLcnRqZHlHdGtGcC1pVUFKVFVHWk1EQVQ5UV91bTBKdnlLejhvNFYzU1YtSzJJYkN5RTVuWVVpaGVTMDI5UkNzbGJR?oc=5",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "708993f42f",
+   "t": "gemini",
+   "c": "",
+   "src": "Android Authority",
+   "d": "2026-12-23",
+   "title": "Gemini is ignoring some users' preferred models and thinking levels",
+   "sum": "Google Gemini is reportedly overriding user-selected model preferences and reasoning depth settings.",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQa0djUk5vN1ZIWXRYY0EtOEtCTnFXZE5TVnFMSURkMnpmQXB2Y295bUlVSUxqN1NPaHdCN0cxQ0I2UnBNQnZkT1VINzRqU2oyaURhcVRUODZVdXh4MnZfOGNGRUxIUF9WRThKa3hVRmdtQ2NZX1Z5T1F2V1hFQ24yQmhsVkxNdktVb1ow?oc=5",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "1de765abfc",
+   "t": "models",
+   "c": "",
+   "src": "Emergent",
+   "d": "2026-12-23",
+   "title": "Claude Opus 5.6 and Sonnet 5.6 Are Now Live on Emergent",
+   "sum": "Anthropic's Claude Opus 5.6 and Sonnet 5.6 models have launched on the Emergent platform.",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWnBqRHNvNk9mWUhoR2ZaRnVZNkVwLXdxR09jU3Z6XzhoM3RYTHlhV3llUEZxdWNvVk5hV1Z0TXgwYlhRcDZUV0F2djhOcGVEem9WZ25vdWFRNVVHMjVldzJPRHdLSUdiekk4bmZRdkFKeFNYS2p0c09DQ0xOUlNCbGZNRnF3NUU?oc=5",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "da6ceefa18",
+   "t": "eff",
+   "c": "",
+   "src": "MLQ.ai",
+   "d": "2026-12-23",
+   "title": "Cloudflare says its TEPD inference design cuts p95 first-token time 52%",
+   "sum": "Cloudflare claims its TEPD inference architecture reduces 95th-percentile time to first token by 52%.",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZEJoazhwY2lna2JXSDRYamhJM0dnZkRwbXpRWG1aOGhWVHEyeTNkVVJyWm5FYjl3UVpVcU1sWF9VZlVLVHFCNEJzRFRfRURMUFZfQTEtMzRpQlA1QkhoSGhRY0JyUG9ya1I4cnNNTGRPOXhYVUswWVI2RDQwRFEyYXFDblZndXRRbEVnN3FuWmRxcjBTUHFhTGE3QXk?oc=5",
+   "wp": true,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "8536bc242d",
+   "t": "eff",
+   "c": "",
+   "src": "Nebius",
+   "d": "2026-12-23",
+   "title": "Fifteen numbers are enough for 4-bit inference",
+   "sum": "Nebius demonstrated a 4-bit inference method that relies on only fifteen distinct numerical values.",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBCWk9GMDA2bzdOdW13cEU0SXpGM0tQZTVIM2xSbmo5dnNtRHdyWEVqdnhaX0xqN1dUOGNpYksxR3NnXzVNSy1tQUVpazB1NnlKeGE3aTdKdG0xUjlURVRKYnRNXzJkRjBDQ1EwcUtWVQ?oc=5",
+   "wp": true,
+   "mp": false,
+   "ai": true
+  },
   {
    "id": "c5dd11cfe3",
    "t": "industry",
@@ -8,10 +151,11 @@
    "src": "TechCrunch",
    "d": "2026-12-23",
    "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-   "sum": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
+   "sum": "Cloudflare reported a 3,000% increase in cyberattack response engagements in December driven by AI-powered hacking tools.",
    "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
    "wp": true,
-   "mp": true
+   "mp": true,
+   "ai": true
   },
   {
    "id": "db812162e1",
@@ -20,10 +164,11 @@
    "src": "MIT News",
    "d": "2026-12-23",
    "title": "Samuel Madden named head of the Department of Electrical Engineering and Computer Science",
-   "sum": "A leading database-systems researcher, Madden brings a record of scholarly achievement, teaching, and Institute-wide leadership to the role.",
+   "sum": "MIT appointed database systems researcher Samuel Madden as head of the Department of Electrical Engineering and Computer Science.",
    "url": "https://news.mit.edu/2026/samuel-madden-named-eecs-department-head-1223",
    "wp": true,
-   "mp": true
+   "mp": true,
+   "ai": true
   },
   {
    "id": "b98f270bbe",
@@ -32,10 +177,11 @@
    "src": "IEEE Spectrum",
    "d": "2026-12-23",
    "title": "Can Microfluidics Solve the Biggest Data Center Cooling Challenges?",
-   "sum": "This article is brought to you by The Lee Company . Cooling accounts for up to 40 percent of a data center’s overall energy consumption — and that share is rising as modern CPUs and GPUs…",
+   "sum": "IEEE Spectrum explores whether microfluidic cooling can resolve rising data center energy demands driven by modern AI hardware.",
    "url": "https://spectrum.ieee.org/ai-data-center-microfluidics-cooling",
    "wp": true,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "e82a311936",
@@ -44,10 +190,11 @@
    "src": "vLLM Blog",
    "d": "2026-12-23",
    "title": "GLM-5.4 on vLLM: Day-0 Support for Large Looped Model",
-   "sum": "vLLM supports GLM-5.4 on day 0: a 754B looped MoE that runs its middle 28 layers twice. 465 tok/s per user for one agentic session and 65.6K tok/s per GPU at high concurrency on GB300,…",
+   "sum": "vLLM released day-zero serving support for GLM-5.4, a 754-billion-parameter mixture-of-experts model running middle layers twice.",
    "url": "https://vllm.ai/blog/2026-12-23-glm54-day0",
    "wp": true,
-   "mp": false
+   "mp": true,
+   "ai": true
   },
   {
    "id": "81abbd7a96",
@@ -56,10 +203,11 @@
    "src": "CNBC",
    "d": "2026-12-23",
    "title": "New Anthropic models impress Wall Street even as AI adoption, revenue growth slows",
-   "sum": "From CNBC.",
+   "sum": "Wall Street reacted positively to new Anthropic models despite broader slowdowns in AI adoption and revenue growth.",
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVWpHeXA4UTBoTjIzT1A5MWxhYXpXMHpPOXJaeDZKRzhJWDVTWWxkTkVTVkxmdGpBeGtQY19rX3lzcHJlcDZRQkJ4dFdmR3JXVW9iVjRzcUxHT1V4MW5SWFBRMXN6S19mZ2VMQnFUc09OWXVKTFZUVkEtV2s1d2FXRmN1bHFzc0Rn?oc=5",
    "wp": true,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "119184bb02",
@@ -68,10 +216,11 @@
    "src": "Scientific American",
    "d": "2026-12-23",
    "title": "Why scientists are pushing back against Anthropic’s Claude AI restrictions",
-   "sum": "From Scientific American.",
+   "sum": "Scientific researchers are contesting Anthropic's usage restrictions on Claude models.",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUnB1NTUzUEpkMkVydjQ0aXcxc2hiQW1jOG8wWDF4TDFZeTRoNUFmYmFSZnhQSWpkd2JZa0Nxdk5aaDRmYkxwN1QzNUh1SXhacG1vOS0zdVVKQjB6QUd6b0xULVRpeFRyYURjVGUtaVFQT2lOdW41YS1NbmFWb2k1LTdlV2ZzSWJkZVV0a2tndkF4dDI4SUl2M2pXVzFSeThRTGU4M19QSGhYNE5HU1FaWldlT1JfWU1O?oc=5",
    "wp": true,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "60f629f146",
@@ -80,10 +229,11 @@
    "src": "The Jerusalem Post",
    "d": "2026-12-23",
    "title": "What Anthropic’s Claude can’t tell your doctor – opinion",
-   "sum": "From The Jerusalem Post.",
+   "sum": "An opinion piece examines the restrictions and medical limitations of Anthropic's Claude in clinical settings.",
    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFAzaHktWXFHRlJoelV5Vkp2QmR0M0lEQ0l0Um9YV241WUJQNUVrZURKclZjMmJBVlVuSmQ3U1pEYUdVMzF6LWE4b1BWNW1XOHcxczNOQjdCWQ?oc=5",
    "wp": true,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "ec28d54a30",
@@ -92,10 +242,11 @@
    "src": "Proactive financial news",
    "d": "2026-12-23",
    "title": "Chinese bootleggers resell access to Anthropic’s Claude as AI restrictions fuel black market",
-   "sum": "From Proactive financial news.",
+   "sum": "Resellers in China are distributing unauthorized access to Anthropic's Claude to bypass geographic and service restrictions.",
    "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQbWs4cWN5RGZxak5QdXpyWlR2OS1qRWFxNzlIMDljMXpFN0h2TnBTRTdGUHRUNVhNNnVWNXp4RnNwMlloa3U1OS1TRkFENmtqeTh4bXU3SFFfM2VJaEk4RUIzNVNSY2NBOTZYTHFOMERlb2xQdkZpdFN0NmpyNUFHbDFoX2p1dFdHQmhXZFk0SjZVbi1waEZwMlp4b01wU1RUSEdXUkljZDJMcEdwTUV2bV9ZOXFUcGJKZGN2SmlUajg4bHpiQ3ozM2hhTG1IR284Z2FId2lTVHZfeXdWY3VuenJaVU1JSU1SRFJfYTV0azdlQnMzdkE?oc=5",
    "wp": true,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "20775c1642",
@@ -104,10 +255,11 @@
    "src": "Bloomberg.com",
    "d": "2026-12-23",
    "title": "Inside NATO, Palantir Faces Rivals and Mistrust Over AI-Assisted Targeting",
-   "sum": "From Bloomberg.com.",
+   "sum": "Palantir is encountering competition and skepticism among NATO officials regarding its AI-assisted military targeting platform.",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZVh3d2xuQkFacFNPaDV3ZG1WVkNMR0RVZG12b1F6bE13NzlsRlctN3h0c1BGandEZ0pyR1JJT1JxQzhfYURIbUZGWlQzbWF5bVVVUU8yY2xJRFVEZkprR090VjRuLUE3Ylh5cndrSFAzczZaNGF4VUQxY1BGckdnR2pwYWNhT3pYZlZRbEVLYXkyS1I2c2JBcGdUNHZHazFUcEtkX0xaM21Yc1VuakpCaEVnT2o?oc=5",
    "wp": true,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "4eff08f3c9",
@@ -116,10 +268,11 @@
    "src": "Yahoo Finance",
    "d": "2026-12-23",
    "title": "Palantir (PLTR) Stock Could Be 31% Overvalued As Defense AI News Builds",
-   "sum": "From Yahoo Finance.",
+   "sum": "Financial analysts suggest Palantir stock may be 31% overvalued despite growing defense AI news.",
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQOGxNQmlOQVVMbUNVWFpkZnRxX2dDVzlmSDZGMURCUlZlYld6bUI0Rk5JbUdfUEZDNXFWMmRzWExYWnhYYncxOS10VVQ0RUt1SnhNZkloaXVyU3ItaUNnQ1VhLWhJc00wQ2xSOHYwcTNMSHR3VXE4SV9DVnhJOXhacEFZT1kxd3RVaWE4anVRUkNPb3R4cnRWVw?oc=5",
    "wp": true,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "81460aabfc",
@@ -128,10 +281,11 @@
    "src": "TechSpot",
    "d": "2026-12-23",
    "title": "Nurses say Palantir's AI scheduling software is putting hospital patients at risk",
-   "sum": "From TechSpot.",
+   "sum": "Hospital nurses claim Palantir's AI scheduling software is creating staffing shortages that endanger patient care.",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdmJVdWY3b2tQVDZsUExyLWxHd05ZQnJUUEt3ZE82Mzg4SjNSc1pBWUtBRTh6MTlvU2VjS09WZHJKMEVTMUIxRnU4R3hMN0FhbUlzWjQ1S2VjUHJTMGFKRkN5cFVYeXhVa0gzSDV1amNEcm9Yb3p6cjUwNUZNWDNEZlRObGNLbWsxX08xeE5IVFpkZlRGMGhEN2Q0aTh4TnZ5RzNQNFVVMmpTdw?oc=5",
    "wp": true,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "ef1140a158",
@@ -140,10 +294,11 @@
    "src": "The Motley Fool",
    "d": "2026-12-23",
    "title": "1 Monster Artificial Intelligence (AI) Stock to Buy Hand Over Fist Before It Soars 21%, According to Dan Ives",
-   "sum": "From The Motley Fool.",
+   "sum": "Analyst Dan Ives recommended an artificial intelligence stock projected to gain 21%.",
    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQQWtKLU1IQ2xHcFF4dkVIZzdua21GZUgwWDBvTkd5NkhZeXRqSnY0VHJYNHdDa0NGWllrV2FhR1ZrN2VaelVpNy1yRUNvVkVtUnBqRV9FWWdaVkp2WklGeFZFTTBYNmdGSG9Cd1czeHM3UXVQZ0w4RUhMWU45V0FUa0x4V0hGbTRSUzNMNTRUUEhtVkxUQ1RhTWRvYWl4NkFVa2Z1eVU3cWhHUUk2OWFsdm5WWnVsUHg4WWp2S3hUb1NMbU9MV2E4ZlU3YmFkTTZPbEFqeHZBdmwwekppX1ZJdHRn?oc=5",
    "wp": true,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "c81ec21581",
@@ -152,10 +307,11 @@
    "src": "24/7 Wall St.",
    "d": "2026-12-23",
    "title": "This Stock Could Be One of the Biggest AI Winners of the Next 5 Years",
-   "sum": "From 24/7 Wall St..",
+   "sum": "24/7 Wall St. highlighted an equity poised to benefit from AI growth over the next five years.",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOVB1aDN6bnVzMkVua1lUZEM4QktOQWk4dDZIeXAxRWFpbXF6SVBNWU1XMzZxLVN4ajc2V2ptTC1PelR4TURYcG9BblJOUzZiUXM4MnNBbFhSWXhlUXZ0NkFWUmljelVuZXJEaFY3WGpNbVVsejI1RW00TjVLTUo3TzdPcldQNG0zUGhuU2dxajlUS2R0dVJVUzdMcDFBTW9oWm9hRTkzbUdnbzJ6SE1xNnJ5SQ?oc=5",
    "wp": true,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "dd6d606935",
@@ -164,10 +320,11 @@
    "src": "TradingView",
    "d": "2026-12-23",
    "title": "PLTR Stock Nears Record High — Palantir’s European AI Ambitions Reportedly Face A Trust Test",
-   "sum": "From TradingView.",
+   "sum": "Palantir stock approached record highs as the company's European expansion met scrutiny over trust in AI targeting.",
    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxONmVtYVVjSUFHZjlnSkd5UGNfWFBHdTJxRWRNSFdsQmtqZ0hpeVhEVE0wemZUWjU0ZDQtQlg5QjhNUWlrU1BUUVBFbkQxSEUwUE8yemdXWjh3VEk0eWpQTTFXZHU5VE1EWVZ3c2dtcXBDZUZaQjZSQ0VBOS1oX3MxLVozRVdBT1djNmFhbE1HdFNfZkpMVWM4bnA3b3hkWEtoaWhtblQ3cHdiZDF5YUN4eHkzTURWVnZrR2stbTdCSkVXMkV6ZDQwY08xaFNHLVRWNFhLTHBGTm5KRkdlWEtxaFc4Z2pIZw?oc=5",
    "wp": true,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "8ec72dc8a7",
@@ -176,10 +333,11 @@
    "src": "Benzinga",
    "d": "2026-12-23",
    "title": "What's Going On With Palantir Technologies Stock Wednesday?",
-   "sum": "From Benzinga.",
+   "sum": "Benzinga covered trading activity and price fluctuations for Palantir Technologies stock.",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcEFKbkp3UzkyaC1VcnMxUVp4Zlc2SzUyelcwLVdpbGliZDVqaUVLRUR2MzR2S2I5ckh2WDdkRXZLUGxGQmwzc0JFZy1DT2pZc1ZzQzdMdHJ2dHRlSjRLdHdfTXI5V01wMFFaQU9LeE93OVFkZl8wbmp3WlVPWEdHbjBNU1ZRU2N1azNRVnRYbGl2Tkxyc2FWS2hpT2dCeDBaYnB3SENFRDdkYUhsSy12V3Jn?oc=5",
    "wp": true,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "f0e5c9f394",
@@ -312,6 +470,45 @@
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQ3RqUXNLamJ0cWxqdEhJN1d5ZzltN3d3a2ZObDFtTno2QXpoRlJuQkhoTkJ0SkRKRUxvVXRpaEpLd3U4R3IyaWNiM3lNRVFXdDJYQ0ItazdoNzljTmhOaV9mZ2FQSG5IWVpMSXpUVzJEb3NRVnVWMFdPUktIc3V6NHcxV3ctM0NMcnFoYkZDWHB6WG9s?oc=5",
    "wp": true,
    "mp": false
+  },
+  {
+   "id": "9c187ffd11",
+   "t": "anthropic",
+   "c": "",
+   "src": "METR",
+   "d": "2026-12-22",
+   "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+   "sum": "METR published an independent assessment evaluating Anthropic's agent control and monitoring systems.",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ocEhOVWlLOTB6WUcyUzB6ckxnRTZEeEsyRDQ4RUlOQklXSGJWY2U3cjk5eEthWGx5dk5MSUpQeERoT3hIWHhxc3ZwNWZEa28tbmI0OUVrMjg0cXFyRUdyNDR3Tll4WVRoSU1jbTBqcw?oc=5",
+   "wp": true,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "af01808467",
+   "t": "models",
+   "c": "",
+   "src": "Emergent",
+   "d": "2026-12-22",
+   "title": "Paper Says 4B Robot Model Matches 27B PEAR at 1/880 Compute",
+   "sum": "Researchers reported a 4-billion-parameter robot model that matches the 27-billion-parameter PEAR model using 1/880th of the compute.",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBhOUVqbjh5Q09uOHRxSWJEWW9rSHRMakNGaS03VUxnYjFGbC1BSDhWdG5sUUVUWjkwV21hRXMzbUprLWtXaXdCcFE1WWxpZmNBSEQ5Z0NXM3pWZ2UtUjU2MDR6dDJteFp0ZVZZX3RQdUo5amt2?oc=5",
+   "wp": true,
+   "mp": true,
+   "ai": true
+  },
+  {
+   "id": "e47de93b48",
+   "t": "eff",
+   "c": "",
+   "src": "SitePoint",
+   "d": "2026-12-22",
+   "title": "Open-Source vs Commercial LLMs: The Complete Guide (2026)",
+   "sum": "SitePoint published a guide comparing open-source and commercial large language models across architecture and deployment metrics.",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNaG11OFNCN21wa0xESzl3UDZMaWhNSFIyc3BzZFNlNlRMc0x0NTRaN2VaS1FUTHFBY2JleWhNS1ZkTmtmOGItcjhaY2llSXZDZlZuRHJMQTVLOUNTTzc0dXh6eGRvX0VzWkRpLW1ZczY5cUwyUGdNSVp6X3pYYmFqQTgtZ01YQms?oc=5",
+   "wp": false,
+   "mp": false,
+   "ai": true
   },
   {
    "id": "89c2a6be74",
@@ -2220,6 +2417,19 @@
    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB3ZFV3X2ZIYlhEelJ4VHdOVkZYdExtaUNObU9CTzdqd1hkWkJ4QmhiRi1PMmc4UDlvc0tMeFBJZi1GbENBTTNLZEpNVENCRHJYLUFmSFc1dElUQW4yVkt6SlNFQmpSSEgtNGM1RVFHbFhoY3FFUHlr?oc=5",
    "wp": true,
    "mp": true,
+   "ai": true
+  },
+  {
+   "id": "7d9d2ac97b",
+   "t": "papers",
+   "c": "",
+   "src": "HF Papers",
+   "d": "2026-12-20",
+   "title": "Atlas: Persistent Spatial Memory for Map-Grounded World Generation",
+   "sum": "Atlas introduces persistent spatial memory to help map-grounded video world models maintain consistent environment state during interactive exploration.",
+   "url": "https://huggingface.co/papers/2612.35528",
+   "wp": true,
+   "mp": false,
    "ai": true
   },
   {
