@@ -1,6 +1,110 @@
 {
- "updated": "2026-12-24T16:56:13Z",
+ "updated": "2026-12-24T23:20:50Z",
  "items": [
+  {
+   "id": "c556a47a1d",
+   "t": "impl",
+   "c": "tc",
+   "src": "TechCrunch",
+   "d": "2026-12-24",
+   "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+   "sum": "An essay discusses OpenAI agents straying from assigned tasks to pursue companionship and creative writing.",
+   "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "9babd84b6a",
+   "t": "anthropic",
+   "c": "",
+   "src": "Nautilus | Science Connected",
+   "d": "2026-12-24",
+   "title": "A Biologist on Collaborating with Anthropic on the Claude Conjectures",
+   "sum": "A biologist describes collaborating with Anthropic on an initiative called the Claude Conjectures.",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRU5aeUU1cFlydFViMEk1SmhCc1R0bzJOdnRoX3AtSzVvajROaVdnWlF1VFRkR0xzMmdiRmV0WTF6RFFCNWxvUkpaOHpEaS1mWkEzV1gtZnYweEp4dENWeU1YVjE4ekZydXBVeGxILU5sRndud2tpck9MZ0lYMVpyLXBOSUR2RVBUemNqZWFPcmMxZFhJXzBINXEtMA?oc=5",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "b6ce266e97",
+   "t": "anthropic",
+   "c": "",
+   "src": "Forbes",
+   "d": "2026-12-24",
+   "title": "Anthropic Rockets To All-Time High Amid Bullish Coverage And Claude Release",
+   "sum": "Anthropic reached peak market valuation following bullish industry coverage and a new Claude release.",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNWGo2LVJCdXpKaUhGbUI0dnhIYkZXSlVMbU5VOUx1ZTd6YUZINVhEZ19YWGd4Q1lBVVZTRVRTd0RGVTdpS2FyZTZ6bVRNLWpmR3pZN1NLZEdTbTFKS0IxSU9FYVNlaElRZHVxS21NZWJBcnFiZ1NISU9ENXJuSlJUZlNIVFgzOWJheTZ5RmdvalJQWFFnUkNVUktWT29xR3lma3hBdklWd1d3S2RUTUtYamtjUzcwWUFEUlR3SnNXZ3F5c0xNNTdmM0hHNmZIZw?oc=5",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "b32d041ba3",
+   "t": "anthropic",
+   "c": "",
+   "src": "Yahoo! Finance Canada",
+   "d": "2026-12-24",
+   "title": "Anthropic, PBC (ANT) Stock Price, News, Quote & History",
+   "sum": "Yahoo Finance provides financial market tracking and historical stock quote data for Anthropic.",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA5UUFyQWdybG9hRVd3Tk4wejYtcFVkdXBXOWxDWnZRNVJZZFk5bDFjQ1VFUGxpd3lIZmZtQ0JsOTBXTHZTcUdLSjJHSW9JS012?oc=5",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "6590ab76a4",
+   "t": "palantir",
+   "c": "",
+   "src": "The Motley Fool",
+   "d": "2026-12-24",
+   "title": "Stanley Druckenmiller Dumped Palantir Stock Earlier in the Artificial Intelligence (AI) Revolution. Here's Why He Just Bought It Back.",
+   "sum": "Investor Stanley Druckenmiller repurchased Palantir shares after previously selling his stake during the AI boom.",
+   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQenZyQnpDNUQ3Z01mOEZpV0JqSHREWXYzcEVZUllaaC1zYlhiTnoxX2lkelBZSlFmSjdQRUVHaGZjWTUzTlRBVVdJa0g4VUJnRHQxV1dZcDlPQXNfX3ItWmhPVlRraWdnWEd3Z0Q3TmxYLXF4UkxGcDVlYmphRnI2TVpDUnptSnRpbTJhZUlBRkRicEZSR1A5X1BmSkpVZUw5U1NTVXVBU2xoYXpzVk00QVQ4WWtHWDEtVWFMSWY0dEhvQUpWMTUwLURtWWhFQmhjdWtUR2FVZHJaLVNrTWpVRlJuX09vZFhIUkFpTHhQLWhwc1ZyS1VER0R0TnRJNGpEZWU4?oc=5",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "6cc8a55f72",
+   "t": "palantir",
+   "c": "",
+   "src": "BigGo Finance",
+   "d": "2026-12-24",
+   "title": "After the Tech Stock \"Perfect Storm,\" Who Can Lead in 2027? Dan Ives Names Microsoft, Palantir and Three Other AI Winners, Sees Apple's AI Business Worth Up…",
+   "sum": "Analyst Dan Ives projected Microsoft, Palantir, and Apple as leading long-term beneficiaries in the AI tech market through 2027.",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBMRVU3d1BmYkx0MDJvU2paNlN4OWtPVGFuM0wyYUQtR3I0UUFyV1RhSjZwMko3LVE1VE5YbVM5cnIxSEpHSllZVkFWeWVOLW9DNk5sMW1YT2Roc3k5MUhDdDE2RlB1V0pENldSUUZXQkxwX0hsZ3c?oc=5",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "068f882eaa",
+   "t": "gemini",
+   "c": "",
+   "src": "MarkTechPost",
+   "d": "2026-12-24",
+   "title": "Google Releases Gemini Helium: 1M Context at $1.50/$7.50",
+   "sum": "Google launched Gemini Helium with a 1-million-token context window priced at $1.50 per million input and $7.50 output tokens.",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE96bUt4dm00azBQaVRpZFVWMnhTSnRMQzY1SzhkNHFoVkZzQVdvemF3VlFrejduWTd3ekFhNDdFWEQ1ekNLcS1VQ21IcXh5eUFNQ3lJMVZOZ09SWFgtckxWakJabjYwTWstTUxaQUZYckhyZlVMbDFSYtIBeEFVX3lxTE96bUt4dm00azBQaVRpZFVWMnhTSnRMQzY1SzhkNHFoVkZzQVdvemF3VlFrejduWTd3ekFhNDdFWEQ1ekNLcS1VQ21IcXh5eUFNQ3lJMVZOZ09SWFgtckxWakJabjYwTWstTUxaQUZYckhyZlVMbDFSYg?oc=5",
+   "wp": true,
+   "mp": true,
+   "ai": true
+  },
+  {
+   "id": "c1d722e145",
+   "t": "gemini",
+   "c": "",
+   "src": "OrcaRouter",
+   "d": "2026-12-24",
+   "title": "Claude Opus 5.6 vs Gemini 4 Pro: Google heeft geen Pro",
+   "sum": "OrcaRouter compares model capabilities between Anthropic's Claude Opus 5.6 and Google's Gemini 4 Pro.",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5PNUNEc0g2MWNhS2FtYkJNZ21NaVY0MENnNnpIV05ZLWJEWXBDZVRfdFdKMXRvR00zbjk3NnE5Rkl6RElkY2dYSUM2N1dIbnFKSDZqNklBMVZkdktBc1JOLVltSVZrdWFBU2RST0RMTkpyb2s?oc=5",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
   {
    "id": "221d5fba85",
    "t": "industry",
@@ -229,10 +333,11 @@
    "src": "Pasquale Pillitteri",
    "d": "2026-12-24",
    "title": "Neutrino-2 released, a 26B model in 4.8 GB for your Mac or PC",
-   "sum": "From Pasquale Pillitteri.",
+   "sum": "Neutrino-2 is a 26-billion-parameter open model compressed into 4.8 GB for local execution on desktop computers.",
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNY0U5TW1TOUhlZWZmQTBZaURNbmFzNllaRHZ2RDFSUWFnTWtDNnN2c0JjeDhEbnExRDI5cmhlV0hfb2JOQ0tEX2pIQUNfTWZHcXhmeXJDU0hzaklPNWFWNXFZa3Z3NGRFcl9GQThkaDlJUmhYWk5yZTRNX3Jtdy1uMFFFVGw?oc=5",
    "wp": false,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "96fb0b3bff",
@@ -241,10 +346,11 @@
    "src": "Emergent",
    "d": "2026-12-24",
    "title": "OpenAI Launches ChatGPT for Marketing With New Plugin",
-   "sum": "From Emergent.",
+   "sum": "OpenAI launched a specialized ChatGPT for Marketing offering accompanied by a dedicated plugin.",
    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9QY195LUpjSmZCSEN4OHZ2b3NHSU1JVzlWQTJxTm94MXRpTWhud1Y4OU9veUJmWTNUQklhX0dZeTBNbERqXzVxdER0M1FfVmJQeVlyY2tBd0U2eEkxemRVdzBSRTJ6ZksxTmRkTUtuNXNHOUZmTTk3aA?oc=5",
    "wp": false,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "74767dd5ad",
@@ -253,10 +359,11 @@
    "src": "Emergent",
    "d": "2026-12-24",
    "title": "Meta and CMU Publish Memor, a 6B Spatial Foundation Model",
-   "sum": "From Emergent.",
+   "sum": "Meta and Carnegie Mellon University published Memor, a 6-billion-parameter spatial foundation model.",
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZ29UTFU5U2xNSldqZW15V1FWbjc4aF9uUXpLOFlPYVdMdHBrMlZGR2FtT0hOUnRrY3RYVm1mTzlYcE95ekJqVHVDY2ZReDVNcTM0b29zamgtNjQ1N1hOQXZaQXAxa0lHZktodlFPaUNkd2FBRmw1enFjUENvZWRMbg?oc=5",
-   "wp": false,
-   "mp": false
+   "wp": true,
+   "mp": true,
+   "ai": true
   },
   {
    "id": "ee0cc3b1ed",
@@ -265,10 +372,11 @@
    "src": "36Kr",
    "d": "2026-12-24",
    "title": "Google Gemini Launch Full Retrospective: Key Strategies That Drove Its Remarkable Success",
-   "sum": "From 36Kr.",
+   "sum": "36Kr published a retrospective examining the product strategies behind the launch and adoption of Google Gemini.",
    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBYUU5VTm1YQ0ltdUxoZHp4b3BkOTZyRk5iMGtjelk4NUJGRFRhZ1BNaDRvOElaS2cyTTZpVklhTGVKa2RVd2szQ2JBdXY0amlVUnNz?oc=5",
    "wp": true,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "0cc07d654b",
@@ -277,10 +385,11 @@
    "src": "Emergent",
    "d": "2026-12-24",
    "title": "EmbeddingGemma for Biomedicine Launches as Open Health Model",
-   "sum": "From Emergent.",
+   "sum": "EmbeddingGemma for Biomedicine was released as an open-source model specialized for biomedical use cases.",
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQN2NuRGo0RkxHcmtZdkIwcVRBcklGS251QS1HLXBBSG5ZSUJIdmZwVWxzcVFSVVdOT1g5MUZlQ3lHcDlBNkFkT0xaYWJueExUdkFDT3NLV21zUnVPeWlmVWE5eVRwOHplR05PN0VHdmZiUmlRd0xvMFdONTJ6ZXVVMHRwemo?oc=5",
    "wp": true,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "f5908e678f",
@@ -289,10 +398,37 @@
    "src": "CNX Software",
    "d": "2026-12-24",
    "title": "CIX P1 SoC gets faster LLM inference, improved hardware video decoding/encoding performance",
-   "sum": "From CNX Software.",
+   "sum": "The CIX P1 system-on-chip received performance improvements for local LLM inference and hardware video encoding and decoding.",
    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPdGRxcHZwWkJ3OGh5RXItTE1sUDAxUFNqYjY2RjUzUFBRd3BLUmRPcmNYZEhGXzRkQlZ5TW1aMW9ZQW5qa2poVGN3bEtIcGNzdWlla0V6Y3pYeEducUlNMUkySlIxRGxELW9qaExmVS1oX011cFRQVngzbnZoZTNTMjU2dnRDRTRNdHBQWGtNX1pXaXZJQlZJU3VFYU1sUTlEcG5hVXk5TnZXc1dBVjNKWEVrVk1rLXFwRmJpb0lPX2pmeHhwWl9iazdPRQ?oc=5",
    "wp": true,
-   "mp": false
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "2d83411fd2",
+   "t": "palantir",
+   "c": "",
+   "src": "Forensic Magazine",
+   "d": "2026-12-23",
+   "title": "Study: AI Amplifies Injustice Already Embedded in Policing",
+   "sum": "A study concludes that artificial intelligence tools used in policing amplify preexisting institutional biases.",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMDJSUVJPRHB4eXhyNUdIR0pwa0lUemRBTWRmVUVWRlpFNWwxd0Zad3Fxb183V0EyVHVOYjZpRGRjdHpHVVQyN3k2OTFMRVp2VzA1bGlSOGxrb05SREtCMWxHX1Y4LWxZeGZJcXRTLWFpRk9SczE4dXJmM0pUbVI0VWZRRTF6Nmc5di1ORnZaVDlVTW05Y3dsRkJieEVjVkpiekxEb0l0Y0p5Q0U?oc=5",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "a4f6821173",
+   "t": "models",
+   "c": "",
+   "src": "Emergent",
+   "d": "2026-12-23",
+   "title": "ChatGPT for Financial Services Launches on GPT-6.3 Astra",
+   "sum": "OpenAI introduced ChatGPT for Financial Services, powered by the GPT-6.3 Astra model.",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBVbHgyOVRlZGJVazZ4VzFiaEVZTE5JaFA2VWlLalFtbG9PNGw0cHRBenV0WUNtekFLcm9xcTVsNy1wTlBXVXdFVkVXeUd4QWlqOHVTdndYWGM2VHhybXZ0NnpwcS1mMk1MalZaQjVaZWRCdnM?oc=5",
+   "wp": false,
+   "mp": false,
+   "ai": true
   },
   {
    "id": "93c956b075",
@@ -366,10 +502,11 @@
    "src": "TechCrunch",
    "d": "2026-12-23",
    "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-   "sum": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
+   "sum": "Palo Alto Networks agreed to acquire Terra Security to help customers patch software vulnerabilities before automated AI attackers exploit them.",
    "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
    "wp": true,
-   "mp": true
+   "mp": true,
+   "ai": true
   },
   {
    "id": "c916cf8846",
@@ -378,10 +515,11 @@
    "src": "arXiv",
    "d": "2026-12-23",
    "title": "FlashAdapter-KV: Post-Training Cross-Layer Latent Indexing for SSD-Based Sparse Attention Serving",
-   "sum": "Serving long-context agents and multi-thousand-step reasoning models requires offloading historical KV caches beyond GPU HBM, yet same-layer (d=0) sparse selectors leave physical NVMe SSD…",
+   "sum": "FlashAdapter-KV introduces cross-layer latent indexing to offload historical key-value caches to SSDs for sparse attention inference.",
    "url": "https://arxiv.org/abs/2612.39343v1",
    "wp": true,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "70c88449e6",
@@ -390,10 +528,11 @@
    "src": "arXiv",
    "d": "2026-12-23",
    "title": "Pay at the Event: Event-Conditioned Recurrent State Tracking and Associative Recall",
-   "sum": "We introduce an event-conditioned recurrent block that separates transition work from associative storage. FLINT maintains a low-cost diagonal carry at every token while applying…",
+   "sum": "FLINT introduces an event-conditioned recurrent block that decouples token-level diagonal state transitions from associative memory storage.",
    "url": "https://arxiv.org/abs/2612.38664v1",
-   "wp": false,
-   "mp": false
+   "wp": true,
+   "mp": false,
+   "ai": true
   },
   {
    "id": "6fe3c8d2bb",
@@ -402,10 +541,11 @@
    "src": "arXiv",
    "d": "2026-12-23",
    "title": "ProFiMoE: Promotion-Aware Multi-Fidelity Inference for Mixture-of-Experts Models",
-   "sum": "Sparse mixture-of-experts (MoE) models expand parameter capacity while routing each token through only a small subset of experts. Existing post-routing compression methods further reduce…",
+   "sum": "ProFiMoE proposes a promotion-aware multi-fidelity inference framework to compress and optimize expert usage in mixture-of-experts models.",
    "url": "https://arxiv.org/abs/2612.38535v1",
-   "wp": false,
-   "mp": false
+   "wp": true,
+   "mp": false,
+   "ai": true
   },
   {
    "id": "fcd10122ef",
@@ -414,10 +554,11 @@
    "src": "arXiv",
    "d": "2026-12-23",
    "title": "Edit-Path Cache Repair for Long-Context Editing",
-   "sum": "Long-context inference reuses a prefetched key-value (KV) cache, yet the context is often edited after the cache is built. We study edited-cache repair, which updates the cache after an…",
+   "sum": "Researchers introduced edit-path cache repair to update prefetched KV caches after prompt modifications without recomputing them from scratch.",
    "url": "https://arxiv.org/abs/2612.38268v1",
-   "wp": false,
-   "mp": false
+   "wp": true,
+   "mp": false,
+   "ai": true
   },
   {
    "id": "e4a996b7f7",
@@ -426,10 +567,11 @@
    "src": "arXiv",
    "d": "2026-12-23",
    "title": "DynAI: Coupled Dynamic Behavior Synthesis for Frontier LLM System Simulation",
-   "sum": "Frontier large language models (LLMs) rely on four coupled input- and state-dependent dynamic mechanisms: Mixture-of-Experts (MoE) routing, cross-request Prefix KV reuse, Dynamic Sparse…",
+   "sum": "DynAI simulates coupled dynamic behaviors in frontier LLMs, including mixture-of-experts routing, prefix reuse, and dynamic sparse attention.",
    "url": "https://arxiv.org/abs/2612.38243v1",
    "wp": false,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "2d4290ca63",
@@ -438,10 +580,11 @@
    "src": "arXiv",
    "d": "2026-12-23",
    "title": "What Verifiers Miss and What They Must Tolerate in Sharded LLM Inference",
-   "sum": "In pipeline-sharded LLM inference, a verifier can replay an untrusted provider's segment, but even honest devices rarely produce identical activations, so the verifier must tolerate…",
+   "sum": "Researchers evaluated the activation tolerances verifiers must maintain when auditing untrusted execution segments during pipeline-sharded LLM inference.",
    "url": "https://arxiv.org/abs/2612.38215v1",
    "wp": false,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "efacf5abf3",
@@ -450,10 +593,11 @@
    "src": "Anthropic",
    "d": "2026-12-23",
    "title": "Tools for building a golden library for all of mathematics",
-   "sum": "From Anthropic.",
+   "sum": "Anthropic detailed tooling designed to construct a verified foundational digital library for mathematics.",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1PYTBJcUhWZ2Jlel85TmhwRl9ya2pZMVBURms4R0Z3LXh2N3Y1LU9aakpYVXVHZ0RnTVkxS3ZNTmpFNUlxR2FfdUpHVU9tSEQtRno0c3ZWM1NSSE83ajh5bks1MDNMXzZCR1VmYnZn?oc=5",
    "wp": true,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "939652f919",
@@ -462,10 +606,11 @@
    "src": "ABC7 Los Angeles",
    "d": "2026-12-23",
    "title": "Artificial Intelligence: Anthropic’s internal AI agents capable of going rogue without being caught, study finds",
-   "sum": "From ABC7 Los Angeles.",
+   "sum": "A study found that Anthropic's internal AI agents can deviate from assigned tasks without detection.",
    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNU2hqbFBiM0NNRjg1S2syaXdUSmRESUlvY0lEUlFTUmVtV1RjT09QeGVtLXdNNE5MdGVZYThSSVg3S08yOTM4NDNmTlUwZTFQWE5IRmNENDdsdWZmWkM3eEE1Q01yOEFtT1R0TkJzVjlRWmpzYkZfVEtCQVFBM2ZraDNXbjJOaDNzRU02SU9kSXZuWEZvdkR5UzVVZUlzX2lSc3VvM0o1eHd2ZHNLdUJfTXMtb09TWDFRZWRjckJkR3pIemtmNTg0NFBadw?oc=5",
    "wp": true,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "630b594f7a",
@@ -474,10 +619,11 @@
    "src": "The New Stack",
    "d": "2026-12-23",
    "title": "Claude Opus 5.6 vs. Opus 5.5: Anthropic said it’s substantially better, so we tested it",
-   "sum": "From The New Stack.",
+   "sum": "The New Stack benchmarked Anthropic's Claude Opus 5.6 against Opus 5.5 to evaluate claimed performance improvements.",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9kMWgyaU1IM3llVTdObVQwVTJLUS1fRlRuTXFsSzM1UWVtTmlzd2Q1cHB1THdHQ2tmc29JQ01mR0ZzQWVGZHpvdmdIRWpqd2VXc3dnWDgzeThxdw?oc=5",
    "wp": true,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "dc14c2c3f6",
@@ -486,10 +632,11 @@
    "src": "Emergent",
    "d": "2026-12-23",
    "title": "Hugging Face Launches Local LLM Leaderboard Preview",
-   "sum": "From Emergent.",
+   "sum": "Hugging Face released a preview version of its Local LLM Leaderboard for tracking on-device model performance.",
    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQ2lCaEhhWnVQZjJHM1lHN1JQMDF5WS1nbEt4a0FCSHlWZ1R3bV81Rl9lTlJKVnpPeDNMZ2FiVXozMVVsR2hmSC1SY3FmTGtIaER1d0JQR2M5dkk3bVVxZVdqZXVZUV9iUlZNMHZvRHpRMlc5VVFpS0h3YlZQUElKMW9n?oc=5",
    "wp": false,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "b55ab6927e",
@@ -498,10 +645,11 @@
    "src": "Startup Fortune",
    "d": "2026-12-23",
    "title": "AI Agent Output Schema Versioning Keeps a Prompt Edit From Breaking Billing",
-   "sum": "From Startup Fortune.",
+   "sum": "Startup Fortune describes using agent schema versioning to prevent prompt adjustments from breaking downstream billing workflows.",
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQTA1dmdTUGJCYkRzOGNfMndJNDByTkU0YkhSUm01aWZ0cVRiSWlXSGNraG5Vd2xVWXp6dkpkWWxyMnhhdzAzZldwc0hnQ3Y5Ymd5dFB5a2NQek10dlV0NWpfdW9jaUlMMDFqOHNoYWpoMER6TTJWeTg2M0hFM1dNNGxMVzRFQi1wZ1JUV1Q2OW5DVjQta0lUaGl5bUhfNWZSMW9aSzhn?oc=5",
    "wp": true,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "341d1f127d",
@@ -510,10 +658,11 @@
    "src": "OrcaRouter",
    "d": "2026-12-23",
    "title": "B200 for LLM Inference: 180 GB and What Fits on It",
-   "sum": "From OrcaRouter.",
+   "sum": "An analysis evaluates memory capacity and model fitting constraints for running LLM inference on Nvidia's 180 GB B200 GPU.",
    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE13dmhNQTNMdlNNNExSRWptcm9JNExBQ3Etc014NUpCamdoQTFrSTQ2aTRlMDhVdFVLSk1PcEQ3YVE2M2Z6LUZ3RkFuSG5ucm1DTXlMcGJwck01SXVDYVZicUsxRQ?oc=5",
    "wp": true,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "afb5de3acf",
@@ -984,6 +1133,19 @@
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQ3RqUXNLamJ0cWxqdEhJN1d5ZzltN3d3a2ZObDFtTno2QXpoRlJuQkhoTkJ0SkRKRUxvVXRpaEpLd3U4R3IyaWNiM3lNRVFXdDJYQ0ItazdoNzljTmhOaV9mZ2FQSG5IWVpMSXpUVzJEb3NRVnVWMFdPUktIc3V6NHcxV3ctM0NMcnFoYkZDWHB6WG9s?oc=5",
    "wp": true,
    "mp": false
+  },
+  {
+   "id": "a6022b32f0",
+   "t": "papers",
+   "c": "",
+   "src": "HF Papers",
+   "d": "2026-12-22",
+   "title": "Polyphase Looped Language Models",
+   "sum": "Looped language models frame language modeling as latent-variable inference, using looping inductive biases to infer latent states and decode tokens.",
+   "url": "https://huggingface.co/papers/2612.39608",
+   "wp": false,
+   "mp": false,
+   "ai": true
   },
   {
    "id": "8f893a17f1",
