@@ -1,6 +1,110 @@
 {
- "updated": "2026-12-25T16:59:34Z",
+ "updated": "2026-12-25T23:20:05Z",
  "items": [
+  {
+   "id": "ef7d6eacfc",
+   "t": "anthropic",
+   "c": "",
+   "src": "Wccftech",
+   "d": "2026-12-25",
+   "title": "Anthropic’s Claude Opus Accused Of Silently Removing Scientific Training Data Over Alleged Biosafety Concerns, Stanford Researcher Warns",
+   "sum": "A Stanford researcher warned that Anthropic's Claude Opus reportedly removed scientific training data without disclosure over alleged biosafety concerns.",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNSDI3aF95WkFRUUs3TTVITHh2QjFSOUdURFQtVU40TEhBS0JTcVRicTJoZWFSSXNzd3RseVVVV3AtMWRCZllkOFVVNjZOWWk1NU1MZTNzc2JweWhCakc3TEdPNnlWZHNZMFBPdDZMT1V1VThkcV94YnlEMWNoXzF4NVdxT3ZYOGY0WDRCaFNMTW5JclYtMFgzNGcydktOd0ZmZ0RrSjFoTW9SRTRjNXpPWkw2clhQWFlxX0NfU2NTS1ppMWc3bTB5akNJWjBPZWFfT1JybXNXTXVPZXpoMmkzSjBucFEzRWFLMkVrbtIB8gFBVV95cUxPbzJXOGx6QXhVOVJCalQyX0w5QTJGb0J2OUladFJOZFl4WlZUc3U1dU4ydU14WUZ2eU14bnlOQXk3X3Rlblo5ckVLNUt6TkE5dFlxWkRMemxkWW01Tko0QWREbGMxX1doTVVFUHNOS05TOXpSUTN2N2dKb1l4WVR1T2FsLU1qVFBaU0czVm5URTNZVEZUWl9Ga3B5ZWF5NklhNV82eWNJbENRWm5XTUt3aFhUVERwUHV0THdvb3RCRmV3T211Tkc2alp1blJJMDE1Ym0yd2JCOUlYLUxfTFRiV1lEbmJYZUJTQjBlZmpsdEFTdw?oc=5",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "45f3d9c251",
+   "t": "anthropic",
+   "c": "",
+   "src": "The Next Web",
+   "d": "2026-12-25",
+   "title": "Claude saved logins let it 'act as you' on websites while you're away",
+   "sum": "Saved logins enable Anthropic's Claude to autonomously navigate and interact with websites on behalf of absent users.",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdENDM29TQ2RtMXNGVFBlUmVYenM3aGh3UndLWXVzNUh3UUh6bW5ncmhnaFFRUTBYZGt4UXUzQ2JqR2gtYzMwdHJ2WWYyRWt1S1p5VEFMR3JuM1BQN3E2ZEtlQ1VwVE5KS0lnbUZXczhyUndRMWY5WE95SzNCdWFJcQ?oc=5",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "994b9c50f0",
+   "t": "anthropic",
+   "c": "",
+   "src": "Coinpaper",
+   "d": "2026-12-25",
+   "title": "OpenAI vs. Anthropic: Which AI Model Offers Better Value?",
+   "sum": "Coinpaper analyzes model capabilities and pricing to determine whether OpenAI or Anthropic delivers superior value.",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNT0VVRERYdEppdnFsQUZRU2s0VEpaTHlDNzZBWHJ5aXhzVzM0MkJ1c2U5enY0QVZQN3BQQkNnalA2UEZud0J6MDBrMFg1a1dKSG1lWm1QWXBPRW4wQjZyRXVtUlNyd2tJY0NvUEhuRWtNbkE1YzRVWWdfMUZUU1Y4NVYycHhvcW8wQnJZ?oc=5",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "fa005a7a68",
+   "t": "palantir",
+   "c": "",
+   "src": "FinanceBuzz",
+   "d": "2026-12-25",
+   "title": "Palantir Faces New Challenges as Its Commercial AI Business Booms",
+   "sum": "Palantir faces scaling and operational hurdles as demand for its enterprise commercial AI platforms rapidly expands.",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1PaU5UYS1yT0EwSHlTNWJ4RjJKN0FBZTh1T1pBSFZiZkhHdjRlS2NXdEljUHFqYVlVVU1pTjhXVWk0SHhkWk1TNGZjcWIwVHFYSVlXTjNubC1tdW5Eb1p2bTA5QXlNYkR2UDVaV09nSHZ5ODM2?oc=5",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "3d87d7c4b3",
+   "t": "palantir",
+   "c": "",
+   "src": "Foreign Policy Journal",
+   "d": "2026-12-25",
+   "title": "Palantir (NASDAQ: PLTR) Stock Trades At 121x Forward Earnings While ServiceNow (NYSE: NOW) Offers A Value Entry As AI Software Race Heats Up",
+   "sum": "Palantir trades at 121 times forward earnings while ServiceNow offers lower-valuation entry within the enterprise AI software sector.",
+   "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNMm8xUTNVT0M0dzB2Sm1HNy1JQXNoVzRNbVlCSnVlUjhjZ0FZNWYzN0RIX0VwTWtUcGRmWDJMMkVibW1JZmRuYmxrRmtKX0tQVnZJVmlCb21PSjJBVTdqN2ZpRzAwU3VtRFIxUnVoODVEbjg5STJYZVhCeWVyX3RDYl9GLW9VcFpENzY0UE9GTUJIeHZ0clRmQWxmU1hoSHdpVzNqOTJJS2M5U1N2ay03Unk4N0c2S2hDckJzUGZpc1JMaUE4T0VRaTJTeDVvMk56NEdPLVVDbzVYS01BSzM4VWJ4QTE1SjF2bUNqVlR2RUEyY1pTeHY0cFpheHZVbnZuQWpMb010UzAzVkFXNENtdQ?oc=5",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "1362bc42b4",
+   "t": "models",
+   "c": "",
+   "src": "Emergent",
+   "d": "2026-12-25",
+   "title": "Grok 4.8 Expected to Use 1.8T Looped Model, Musk Says",
+   "sum": "Elon Musk stated that Grok 4.8 is expected to feature a 1.8-trillion parameter looped model architecture.",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA1NnRkMzZXSGl5QjBiZS02RTJ6WGI3X2IzX0l4NXFBZG10Rkp3Vnc5a2RuTjRsSHZvU1hOTEdWaUswS0Y4aDF1RXFGSy0wd1A5VGpROWhUUW5yQk9EQkNlY0ROY0hDOE9mRVVKLQ?oc=5",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "f9443e7b77",
+   "t": "eff",
+   "c": "",
+   "src": "XenoSpectrum",
+   "d": "2026-12-25",
+   "title": "Intel Publishes First Performance Figures for D270 Inference GPU: 2,119 Tokens per Second on a Single Card",
+   "sum": "Intel published benchmark results for its D270 inference GPU, reporting throughput of 2,119 tokens per second on one card.",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5PTkREM1VzcW9ad1BmMTlBMkJxTHJhS0k3OWRGQ3dEdlFjMTh6WTBlbzRLZWlDZVBuVUF0OUlaUTVaMG5pVHpCY2t0clEtSXNic1hYeUNyb1k0b3JsSmZ4RTZ4dDd4VjlsU2tNUUx5SllJQQ?oc=5",
+   "wp": true,
+   "mp": true,
+   "ai": true
+  },
+  {
+   "id": "bb72dd9755",
+   "t": "eff",
+   "c": "",
+   "src": "XenoSpectrum",
+   "d": "2026-12-25",
+   "title": "macOS 27 Boots on Raspberry Pi 5 and Ampere-Based Thelio Astra, With AMD GPU Support",
+   "sum": "Developers successfully booted macOS 27 on Raspberry Pi 5 and Ampere-based Thelio Astra hardware featuring AMD GPU support.",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0zVWtteU5JMjhBcUhUZEVSaUcwWS1vMlNaNXcyaFdhZEphOVI5MkpuLWNkQ1p3TGZGWU9SUXFXU3JJMWhrV2pZY1JmZi13N2ZpbThTbFFxaU51cVhNTlQ2RDZHUXlUTjRVSS1PUw?oc=5",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
   {
    "id": "e6cccb92cb",
    "t": "anthropic",
@@ -197,6 +301,32 @@
    "ai": true
   },
   {
+   "id": "967c100e5e",
+   "t": "eff",
+   "c": "",
+   "src": "Digg",
+   "d": "2026-12-24",
+   "title": "Modal’s CEO gives the inference race 12 months to pick its giants",
+   "sum": "Modal's CEO expects the competitive AI inference infrastructure market to consolidate around leading providers within twelve months.",
+   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFAzcFd5UGxtRHRxOUtHT3dQdXF6WjlYWmdnSmN4ZDY2OG5ZeFZOU2dFNDFKMlJHa3o5S3Y0Y2lVUjdXamIw?oc=5",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "d493214d76",
+   "t": "eff",
+   "c": "",
+   "src": "XenoSpectrum",
+   "d": "2026-12-24",
+   "title": "SK hynix Builds AI Testbed in San Jose With NVIDIA and AMD GPUs to Find Optimal HBM Configurations",
+   "sum": "SK hynix established a Silicon Valley testbed using Nvidia and AMD GPUs to identify optimal high-bandwidth memory configurations.",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5pc0lRY0JIaFoyWHpiTW5xOGZkYUJLaWJjOEl6T0ZZSVFka1JYRmVaWVY1TzYzU3RLM0tob21Oa0Y1WHpMM2lfTV94LTRJV1FZZVRjTlZmeXh3eGkwb2RpYlhZWlpyMy1U?oc=5",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
+  {
    "id": "3c198e5517",
    "t": "papers",
    "c": "",
@@ -255,10 +385,11 @@
    "src": "arXiv",
    "d": "2026-12-24",
    "title": "Layer-wise Adaptive Gradient Compression with Generalized Error Estimation",
-   "sum": "Reducing gradient communication is critical for large-scale data-parallel training. While layer-wise adaptive compression schemes can outperform uniform layer-wise ones, they typically…",
+   "sum": "Researchers introduced layer-wise adaptive gradient compression with generalized error estimation to minimize communication bottlenecks in distributed training.",
    "url": "https://arxiv.org/abs/2612.40589v1",
    "wp": false,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "6143e9ac90",
@@ -267,10 +398,11 @@
    "src": "arXiv",
    "d": "2026-12-24",
    "title": "The 2KB Token: Attending Directly to a Shared Cross-Layer KV Cache",
-   "sum": "Long-context LLM inference is bottlenecked by the KV cache. On Qwen3-4B, storing one token's keys and values in bf16 takes 147 KB, so a 24 GB GPU runs out of memory at just four concurrent…",
+   "sum": "A cross-layer shared KV cache architecture significantly lowers memory overhead, enabling longer context windows during LLM inference.",
    "url": "https://arxiv.org/abs/2612.40502v1",
-   "wp": false,
-   "mp": false
+   "wp": true,
+   "mp": false,
+   "ai": true
   },
   {
    "id": "5a42f74fb6",
@@ -279,10 +411,11 @@
    "src": "arXiv",
    "d": "2026-12-24",
    "title": "Rivus: Out of HBM? Serving Infinite Remote CPU KV Cache at Local GPU Speed",
-   "sum": "We present Rivus, a distributed KV caching framework that serves remote CPU KV cache at near-GPU speed. Rivus achieves this through a sophisticated data plane with three key capabilities:…",
+   "sum": "Rivus provides a distributed caching architecture designed to serve remote CPU-based key-value caches at near-GPU memory speeds.",
    "url": "https://arxiv.org/abs/2612.40458v1",
    "wp": false,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "e450ccd743",
@@ -291,10 +424,11 @@
    "src": "arXiv",
    "d": "2026-12-24",
    "title": "SIEVE: Estimate-Aware Clustering in the Query-Induced Space for Sparse Attention",
-   "sum": "Sparse attention uses only a small part of the KV cache at each decoding step, while cluster-based indices rank and estimate groups of keys through their centroids. Existing methods…",
+   "sum": "SIEVE introduces estimate-aware clustering in query-induced space to optimize key selection for sparse attention during inference decoding.",
    "url": "https://arxiv.org/abs/2612.40324v1",
    "wp": false,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "5150d419ca",
@@ -303,10 +437,11 @@
    "src": "arXiv",
    "d": "2026-12-24",
    "title": "GLUQuant: Leveraging Expert Activation Geometry for 2-Bit Diffusion MoEs",
-   "sum": "Diffusion language models denoise a whole canvas of positions at once, and the largest open ones are mixture-of-experts, which puts almost all of their weight in the expert tensors. In…",
+   "sum": "GLUQuant leverages expert activation geometry to achieve 2-bit quantization for large diffusion mixture-of-experts language models.",
    "url": "https://arxiv.org/abs/2612.40315v1",
    "wp": false,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "cb029fe608",
@@ -315,10 +450,11 @@
    "src": "arXiv",
    "d": "2026-12-24",
    "title": "Godwit: Burning Model Weights for KV Cache During a Single Generation",
-   "sum": "A language model that holds its weights fixed has a hard horizon: once the weights $W$ and the growing key-value (KV) cache fill the device memory $M$, generation stops. We study Godwit…",
+   "sum": "Godwit dynamically evicts model weights to free device memory for expanding key-value caches during extended single-generation inference.",
    "url": "https://arxiv.org/abs/2612.40182v1",
    "wp": false,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "93f2719ed4",
@@ -327,10 +463,11 @@
    "src": "Notebookcheck",
    "d": "2026-12-24",
    "title": "Anthropic mandates 30-day data retention on Claude Opus 5.6, even for ZDR customers",
-   "sum": "From Notebookcheck.",
+   "sum": "Anthropic now enforces a 30-day data retention policy on Claude Opus 5.6, even for zero-data-retention customers.",
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNdUJJWnJ0MWtadm5XQUJKb2VGTk9ZUUF0Y2NpYl84U1lJVkI3WUhFNTVKSXA4QnIzcU5iQjBHY2lJNWs3STNIN0RNako4TGh1WUdHakY4dVZXb253RUV5LTNObjBOWXJXSkRuTDJ2NHpWMFhwMEU0N0w5S2dRbVMwQVpiX3pQYUhKcUNPVVdHYTVkMEFLYTRFVEFCUXN1Zm5hYWdwdkxTbFEtVk9aWnkwa0Z6WUtrWjllTGVETFozaU51QjhCVlE?oc=5",
    "wp": true,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "4c25bee3ff",
@@ -339,10 +476,11 @@
    "src": "BigGo Finance",
    "d": "2026-12-24",
    "title": "Palantir's Blistering Growth Meets a 135x Earnings Wall, Leaving 2027 Outlook Split",
-   "sum": "From BigGo Finance.",
+   "sum": "Palantir's high valuation multiple of 135 times earnings has created divergent analyst expectations for the company's 2027 performance.",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0zQ0d6aTFzMWlwVVpUSGdRNDRtaUdJSDNvSjFpWVFzZ0JfbVVGOTJfXzNDSGJDZ04wMXBtMC1OSUpZOEt4am8wT0VxZ24wdkx4cURfSW1wbzFCY2x3RmpRVm9HNFJOT2hpRGJQc3gtOTVIbnhZWXc?oc=5",
    "wp": true,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "ceac2cebc7",
@@ -351,10 +489,11 @@
    "src": "Emergent",
    "d": "2026-12-24",
    "title": "Google Gemini 4 Argon agents solve 19 of 20 NMR problems",
-   "sum": "From Emergent.",
+   "sum": "Google's Gemini 4 Argon autonomous agents successfully solved 19 of 20 complex nuclear magnetic resonance chemistry benchmark problems.",
    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE96dWNYS2pBZk15azZaYVpiLXhwUU93eDl1Zzl4c0FRQkJvY0VXQzM1Ykd1aktKSWotSHdFMlNEcHRGQzZ0RFQ2Q3QyVTM4NWtGYXYtdDNkNll6U2UxYmI4S1hqVjNMdmd6NlNQNHBwUVd3UHBNaEM3ZTI3RFk?oc=5",
    "wp": true,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "1fcbc255b6",
@@ -363,10 +502,11 @@
    "src": "OrcaRouter",
    "d": "2026-12-24",
    "title": "Gemini 4 Neon 2 Leak: Two Sightings, Still No Model Card",
-   "sum": "From OrcaRouter.",
+   "sum": "Leaks show two initial sightings of Google's unannounced Gemini 4 Neon 2 model, though official model cards remain unpublished.",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5OVnQ4R1JZbFhqTFc3N1dGLXFzNExUbFptcDN4VlJoVDZ2SWhwVGZMMTZfWXVFSlYyTkRZcjBfeWhwV3hxNkl6WXpZS2VKUTJOSHB1dERLTmhvdS1vUXItVQ?oc=5",
    "wp": true,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "c556a47a1d",
@@ -869,10 +1009,11 @@
    "src": "HF Papers",
    "d": "2026-12-23",
    "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
-   "sum": "Human civilization achieves major breakthroughs in science, engineering, and global commerce not through isolated individuals, but through lasting organizations whose clear roles, shared…",
+   "sum": "A research paper outlines organizational AGI, transitioning focus from single autonomous agents to cooperative, self-evolving agent networks.",
    "url": "https://huggingface.co/papers/2612.31967",
    "wp": true,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "36ac17ac43",
@@ -881,10 +1022,11 @@
    "src": "arXiv",
    "d": "2026-12-23",
    "title": "Keys Before Queries: Predicting Key Importance for Long-Context LLM Inference",
-   "sum": "Long-context language-model inference is increasingly limited by the bandwidth and capacity required for the key-value (KV) cache. Many sparse-attention methods rely on the current query…",
+   "sum": "A novel sparse-attention method predicts key importance before query computation to compress the key-value cache in long-context inference.",
    "url": "https://arxiv.org/abs/2612.40067v1",
    "wp": false,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "097dea1308",
@@ -893,10 +1035,11 @@
    "src": "Emergent",
    "d": "2026-12-23",
    "title": "Looping Can Improve LLM Self-Assessment, Paper Finds",
-   "sum": "From Emergent.",
+   "sum": "Researchers demonstrated that iterative looping mechanisms enhance self-assessment and error detection capabilities in large language models.",
    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQU3ZRR1RXdG8wbE5WT2p2SHo3alpPNlhXV21YaFJuTnhZRlFxa0FxN1lNS2pQUm1tRWJhUW9MNENuVmZVMWwxRVVkNjNBTjRGOUpuUy02R2dVUmpxbmIzeE9kUm4wVGNpMkdDSFpuUE91X2RRQ0NTNzVLc1lsOGhGTU5B?oc=5",
    "wp": false,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "2d83411fd2",
@@ -1503,10 +1646,11 @@
    "src": "Nokiapoweruser",
    "d": "2026-12-23",
    "title": "Gemini 4 Neon 2 Leak: Google Could Be Preparing One Last AI Surprise Before Christmas",
-   "sum": "From Nokiapoweruser.",
+   "sum": "Leaks suggest Google may launch an unannounced Gemini 4 Neon 2 model before late December.",
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFAwWHhIdlUxSmg4T2JiaFdtNmxHaTE1Z050WkJhV2UwRzVMUS1Yd0RmVDRQNUEtRW5XMmxsbVBXU2xYVktLV3MtRGRYNmlMT09KbmNwYTBXaVdKMVFFVXQ4SjlWbXdGS3V3TTE0N3IwbGliUQ?oc=5",
    "wp": true,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "786985cb65",
@@ -1515,10 +1659,11 @@
    "src": "Gadgets 360",
    "d": "2026-12-23",
    "title": "Google Gemini Helium AI Model Launched With Faster Coding, Lower Token Usage: Features, Availability",
-   "sum": "From Gadgets 360.",
+   "sum": "Google released Gemini Helium, a specialized model focused on accelerated code generation and reduced token consumption.",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWXlfend5QXRseUsyVkpUTFN2TXZzaU5MWHJnWEk3bDU4bEhMNWdfYkJtemZidnpGNFRnZ2Rhc09qeHRNMzVwMUVvUXZjSUhHX3FUTlFtMlZ6dUt5di0zS2dwcTVYUmNYbTFEa1VnN0RPUFp6NGlvOU1PZ1FudzVBNlh2aUpSV3VrQnhiWnl4dmJZb0JVM1BKbUJfaHAzSFloME1OVkY3a9IBrAFBVV95cUxQa2ZsWkM3R1dPbkFFQklqX2lKQmpHNW4tN3VaRk12cUR3Z2IwUzNQanlYcGpNemttLUdtSEk3MThubzZ2YmJDYzloZGpvWmZ3WU5KOTZ2Y0x2RzNnRG5QTmxfbHNtNGtHRERubGFnZlpHdVFCQkFzbEZvRHpab2JiaWFHS1dTRmVpY0c2YW15WUt1cndhaVlkclJ2X0l5UjRJdHZvUTlwV3BYd3ZB?oc=5",
    "wp": true,
-   "mp": false
+   "mp": true,
+   "ai": true
   },
   {
    "id": "1665e8a0cc",
@@ -1527,10 +1672,11 @@
    "src": "Dealroom",
    "d": "2026-12-23",
    "title": "How Google DeepMind is closing the loop on Gemini post-training, agents and science",
-   "sum": "From Dealroom.",
+   "sum": "Dealroom examines Google DeepMind's integration of Gemini post-training pipelines, autonomous agent architectures, and scientific research tools.",
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVWtfc2pUVno4TnFSZk5LZmxvaGVqQ2ZNVF95X19PUmc0Tklub1pnbFRLb3IyNHNYZ1hST1hxN2VBN1VkSFdadTl0ZllsS0dINUxLNzhOMXVHX2Q5Z3pubkw1M1lIUzVseC1iZTgzaDktc2pTN2NiVm1SNk9wWkFKcTQzMmpYRmtqbnZqQXRTdG96QVFtekdMa0VUcHFXUjFsM2lSNG15MUZ3RWpUcEVSX2JWN0JfU0k?oc=5",
    "wp": true,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "0bffbc60dc",
@@ -1539,10 +1685,11 @@
    "src": "Pasquale Pillitteri",
    "d": "2026-12-23",
    "title": "Google Gemini, the complete guide to models, plans and apps",
-   "sum": "From Pasquale Pillitteri.",
+   "sum": "A comprehensive guide outlines Google Gemini's model tiers, subscription packages, and application ecosystem.",
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZ0xsMm9CRk5Ba1ZnNHAxeXJiYkxKQ1l1dEVMMlFVcWQtY3pDS2dNYmZIMm1HRTc4N21BRnVTMlh5WXhUR2xlcFdPMjBOaUNfUV9xa0R4RzlqTGNsQW50Y1RJclBfU093WTE5eG5IQ01IVVJEeFJmQ3puRVA3LThyejNvb1dLZTZfcFJXLWp3?oc=5",
    "wp": true,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "8b72a99862",
@@ -1551,10 +1698,11 @@
    "src": "OrcaRouter",
    "d": "2026-12-23",
    "title": "A100 80GB for LLM Inference: 70B at 8-bit on One Card",
-   "sum": "From OrcaRouter.",
+   "sum": "OrcaRouter documents configurations for running 70-billion-parameter LLM inference in 8-bit precision on a single 80GB Nvidia A100 GPU.",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBBVE5LR216Y1BmaW54YzZVNlRuZF9PLWJkek5DeElaQ0RLdE1KZzRaM2pDbS1zeTNaeXh0Y0lzX2xBVHFEQWNNcEVSOVB4b2xfb3N3Tm5JNXBwTTR6c0h3a3ZJdVlqbFhnNEE?oc=5",
    "wp": true,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "b2a88fe04e",
@@ -1563,10 +1711,11 @@
    "src": "Cincinnati Enquirer",
    "d": "2026-12-23",
    "title": "Amlogic AI Developer Portal Launches: One Stop Access to Tools, Models and Documentation",
-   "sum": "From Cincinnati Enquirer.",
+   "sum": "Amlogic launched an AI developer portal offering consolidated access to documentation, model weights, and deployment software tools.",
    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNczZTcG9lZDJtN3ViQ1Fua3BZVV9mb2RJbFI5ZGZLTkdrVkt2VEU2NHNOSy1Vc2dfS0lGdVlrelhIZ0tDNko0NW10WUxJd1dHODVhb3gwVXhoZTF1YmdOQ2dUSHR0ODZYOUtjcy10ODFMNGduYWVBa01UR09ibVNwQ182Mm5taXlqalBwYnd5anZRdzV0QWFIQk5JYXBuanhOTjM2c0xwdF83UmtJa2lUR3JseGhubGpmUFF2cm44NFB5Q0F4VzB6S2RWLXlpX0FnWC14X1FPUFg?oc=5",
    "wp": true,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "ae9e1869da",
@@ -1575,10 +1724,11 @@
    "src": "AMD",
    "d": "2026-12-23",
    "title": "AMD PACE Agent: Deterministic Agentic AI Evaluation Across Platforms",
-   "sum": "From AMD.",
+   "sum": "AMD released PACE Agent, a benchmarking framework designed for deterministic evaluation of agentic AI systems across diverse hardware platforms.",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNa1hKVFpBVDlmNDZMWHNvQ3VYWTRYM2tSRDh0SkM4aWM4RE9hbF9MSGhCdzUtM05LczE1b0U3SExPZlpUdXFWeHhGWXYyM1ozX2FfeFl3MXc4amtwV0lUQVFhVTBWY0wtTW9UUUUzMkIxYXhfSzF6azUxb1NSZXBqNFV2SnRXQS1DanlJQXFSOA?oc=5",
    "wp": true,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "e286076a5a",
