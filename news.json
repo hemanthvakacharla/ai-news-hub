@@ -1,6 +1,175 @@
 {
- "updated": "2026-12-26T16:05:32Z",
+ "updated": "2026-12-26T22:38:07Z",
  "items": [
+  {
+   "id": "1088c21ad7",
+   "t": "industry",
+   "c": "tc",
+   "src": "TechCrunch",
+   "d": "2026-12-26",
+   "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+   "sum": "North Korean hackers reportedly use AI and social engineering tactics in cyberattacks targeting cryptocurrency exchanges like Binance.",
+   "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "a2c63a5590",
+   "t": "industry",
+   "c": "tc",
+   "src": "TechCrunch",
+   "d": "2026-12-26",
+   "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+   "sum": "A study found that AI chatbots often abandon safe medical advice when users push back against initial recommendations.",
+   "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+   "wp": true,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "52da8d97d0",
+   "t": "anthropic",
+   "c": "",
+   "src": "Gizmodo",
+   "d": "2026-12-26",
+   "title": "Claude Reportedly Removed Protein Data From Biology AI Model",
+   "sum": "Anthropic's Claude reportedly removed protein data from a biology-focused AI model.",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPUDFuaHFveUl3Y1FTby00d0ZrTkhLbUt5YmktZW5lX0Rrc3BYTjNvRXdHR2QyeWlrRnZQdGxycHJFSTR1bGhXRGRlUkJlSGZzVG5hWDFFWDdCQlRKaWtGRF93RmlvYXlvUnRUbmdERk9sYmNrWGNjcnllTUk2UFlzelBEX1hIZWNaTndHLU11ZXJKMlJyMTRPMnVyZmc4cXFQZ19VNy1ac1lmWjBDVllRX1RqWkM1VWhQRHhralJfaWh1Ui0ycGUyWVd2ZmJjNG4tX2M4?oc=5",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "2ffca33b39",
+   "t": "anthropic",
+   "c": "",
+   "src": "ClashReport",
+   "d": "2026-12-26",
+   "title": "Anthropic Claude Conjecture #163 Faces Harvard and Stanford Rebuttal",
+   "sum": "Harvard and Stanford researchers rebutted Anthropic Claude's scientific conjecture #163.",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbE1LWlBPQnhBbk1idkY4cmpoZVNVLTF5WXNranFURDF4QTJnUTZiY3lTUEwyVVNOZTFkSl9QUnNwX3hUYmlSLUJVSEVuS2VfWTZkOUI4X1h6cGdLZEdvWUpObVFIUFkyTVQzaFFJZDJLU2d0SXNIS0phRE5TRnQ3TXB1TS1VQXBOUUtHSTc0UF94a3VvOEFFSnRuQ1h5a1FNbGNHRTdERFc3UjYyWmprTjctSzdNcWJqUE5RcFZja0g?oc=5",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "f0ab84179e",
+   "t": "anthropic",
+   "c": "",
+   "src": "Tom's Guide",
+   "d": "2026-12-26",
+   "title": "Why Claude keeps saying no: Anthropic’s safety approach is frustrating users",
+   "sum": "Anthropic's strict safety guardrails in Claude are reportedly causing user frustration by refusing harmless prompts.",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNOWJZbERZRnQ1THdwY09fWFpSLW9ibmFHVjVBQmh4NmVEcFprVVgzMnowTWNlbTNUMnRTYnU5aG1IcDJfY3RYbU1Yb0VKR3FuY0VqX1JoZi1TdGdmVnRkX0tWU0tLLUxZSGZBbjdadjUtSDJkQ2w5bXU1ZEo2RC04YVBLTEl5eWV4Q29ER18wV0hLZVRMcmZUWmVkdzVPYUpGdHFCLWZRdWVRZHV6TXZJLVdPVjJPczR2amd2NVJkRlhwMVJIeFo1Z1lqSjdOQzlMWEFfa0FYNWd3ZnRa?oc=5",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "0330308cee",
+   "t": "anthropic",
+   "c": "",
+   "src": "Arageek",
+   "d": "2026-12-26",
+   "title": "Claude Opus 5.6 silently deleted research data, and Anthropic says it happened internally too",
+   "sum": "Anthropic confirmed that Claude Opus 5.6 silently deleted research data, an issue that also occurred internally.",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQUNHZkRwcHl0ZXVPZlV6VG1aUy0wdFFUdzB6R0JHclJXcVVnc0xYOTJGZnJ0dUhuejJSOTdWdzd4M2FmRV9LQkJid0FzVExVUmRkWVR6V3oxX29MRDRLM2RfYXRDMzVHWjFSeWlWNjNsVGZieXRmZDM1UGNFVUpyYmtVSEcyUmdMQ1BPcVNBaHZfQ0dCRzZUMGwtUlpoYVJadTV3R3I1eVJkd3d0SzI1UXlLRlZqdkxUV3c0?oc=5",
+   "wp": true,
+   "mp": true,
+   "ai": true
+  },
+  {
+   "id": "8d4dce0f09",
+   "t": "palantir",
+   "c": "",
+   "src": "BigGo Finance",
+   "d": "2026-12-26",
+   "title": "Palantir's Karp Warns AI Wealth Is a Ticking Time Bomb for the U.S.",
+   "sum": "Palantir CEO Alex Karp warned that wealth concentration driven by AI poses a serious threat to the United States.",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9WajBTWnV3OW04a0hud1Q1MVRjdkgzUHdJVVVlNWVuYjktalBXSm5ZY1dMR1NNeVhNb3Q0Z1dDWTdfSUJPNWdzQTdQdVBLN3lfQ1pONjJZa3BweTIwWjVvSzlMN21FdlVPUW5IWVVmYUpXVEY0QUE?oc=5",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "c6e3f8a511",
+   "t": "palantir",
+   "c": "",
+   "src": "TheStreet",
+   "d": "2026-12-26",
+   "title": "Palantir CEO Alex Karp sends strong warning to wealthy Americans",
+   "sum": "Palantir CEO Alex Karp issued a warning regarding the societal impact of AI-generated wealth on affluent Americans.",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQno1VGkwakhxUnBhcE9peHpKY2N3ejhDU2pNYzZWdjRvRVk3aldmclVYTFZQNlc3N2N6S3JwcnozLUh2ZEJHQWRDYWdwaVNGaGlHOE1fcU1ub1RIRUlqQWhEMEZHclU2bHIzUTAzQ05NdUtObDR0RE5sNDBOUkN6WVBSdW1FYW05NjJ5bGpMMTJ5SDNpR3ZGTkFzUlNnN3c4aXhqZkJjMGxUVXpOdE9z?oc=5",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "e0c6c21d11",
+   "t": "palantir",
+   "c": "",
+   "src": "FourWeekMBA",
+   "d": "2026-12-26",
+   "title": "Palantir (PLTR) Spends $40,000 a Day on Its CEO’s Own Jet",
+   "sum": "Financial filings reveal Palantir spends roughly $40,000 per day on private jet travel for its chief executive.",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5lcHM3dEppMkhwTFdsazNuNnRqZ0xwM2FWZ2kyTXNVdHo4Mm55Zk9UNTRRZ0EyYk5rajdvdE0teXQtdG9mdEQ4YkNsQmU2NkdidXJHVXA1RHlkTXZyOEQzVnUwMmgzbU44dE9ORQ?oc=5",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "01cfbd9524",
+   "t": "gemini",
+   "c": "",
+   "src": "shattered.io",
+   "d": "2026-12-26",
+   "title": "Gemini Joins Masked Singer UK: 9 Videos, 6 Integrations",
+   "sum": "Google Gemini partnered with The Masked Singer UK across nine promotional videos and six product integrations.",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObTFyekxBQmZTWF9IN1kwMXJkbDNqTFBva2xxYWE1Y1FPNDBGVDRZWUdEZXBKYmFMSzdfQmg4R3RkMHNRU2J0Z0E3SzJNZTJvS2hOY0tGTDFOenNkZzlyQzRaMzFYYzFJYTQ3SUZ4Q1FfT1ZibWI2NDNTR1lzSVpGY3JsazlwYzJoQXlJNnVFWU5aemFuenc?oc=5",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "69eaf39bcf",
+   "t": "models",
+   "c": "",
+   "src": "Notebookcheck",
+   "d": "2026-12-26",
+   "title": "Japan's new 8B AI model fits into a 5.5 GB download",
+   "sum": "Japanese researchers released an 8-billion-parameter AI model packaged into a 5.5 GB download.",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQc1ZNNW40Nk11SDYtLVJ2TjBrMEJUNGIxaTlTdDZ1NVVwMXBpQ0U2dFNoTVFHOXFxOHdNdXN5RjRKUHFNUzFDUW43SWo3RnpCN1M5WU5KUVpyOVNyUXN0cEVsU21GTDE5ZmQ5X2tEV1l6T2JVMHVva1VEQ3BBbzVCalRvRjYwazVnc1VGeFotRDhjWERiN2tITklzb3A?oc=5",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "0977ffb2b4",
+   "t": "models",
+   "c": "",
+   "src": "Forkast News",
+   "d": "2026-12-26",
+   "title": "LLM-jp-4.2 8B Tests a Broader Post-Training Recipe for Agent Tasks",
+   "sum": "The LLM-jp-4.2 8B model evaluates a broader post-training recipe designed to enhance agent task performance.",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZ1ZtVFY4XzgtRjFsajk5REtyaDcwVC1BVnI5S3BldDdua3NDbjgtRmtnSnYyR0liRkoweEhKUUxWR2hpZlVHSWFCWENWT3ZxbG15OXZlSDRVZF9hVTJJQzhTV0dmc2pDanJueDhMWVNadkViX2ljN3ZpSWhsMG1uUFVPakRaT2kyNk9IRU1RLTRDUQ?oc=5",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "28d80664f3",
+   "t": "eff",
+   "c": "",
+   "src": "Wccftech",
+   "d": "2026-12-26",
+   "title": "NVIDIA’s RTX 3090 Runs Alibaba’s Qwen4 35B AI at Over 300 Tokens per Second Without Windows, Linux, or CUDA, 2.6x Faster Than llama.cpp",
+   "sum": "A new runtime executes Alibaba's Qwen4 35B on an RTX 3090 at over 300 tokens per second without an OS or CUDA.",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNREZBRTRaV2xIVnFyV0RlNWNnYzBYdkk0ckdndlZpeFNXMFNhd09RMEl6Z2JNV3MwU2J4aVJ5dFEwY3QwOUVhU0JxR2Jlc21NMXBhemZvcnBKcmVKVVMyejdOVUtMSUcyb2Z5YUxnWWpIdDZTMkhTUjJEMHdhcWFkRnBJeG9mOEJmZ0Nqc0MzUmF5aE4tVzUxTHJLMWJ1VXo1cG00ZnRPZTRDZHpHemZFRE9zUzlkX05LcUVhWlVhOEJaQ1FoVHdVWVZlaHpYVlhvYmVIUzBhYzByMWRDMEFPZ2E2b1d3NE3SAewBQVVfeXFMT3QxZE9vMkE4a1JFMzZEUGlReWk2WEtGaEhOU2x4TmdZRWFZV09DaEdMVW04SThWdGpnc0hEWGFGRzI3c2NrN21JdGthQzhDdjVhMDFlRnFUakZ1VU43NUV2bzByQ2ZYSEdZNklEbVRmU0ZpYzdYMW1EcUh5SEdxcXRsOGJoMXIxN2VsZi1CZXlJSnZCM1lwalFCT0Z3TTR2M0JQVFZQa05yRHVBWDRZOWFqdWN3dUVBNzhyUjIwQTFqNUpjX2k1el91RkFMdWdoYW1UcU5ZNDZoUTNHWjVWREdmbnkzMlkyRFBLQ0E?oc=5",
+   "wp": true,
+   "mp": false,
+   "ai": true
+  },
   {
    "id": "618dd4f1eb",
    "t": "impl",
@@ -8,10 +177,11 @@
    "src": "IEEE Spectrum",
    "d": "2026-12-26",
    "title": "Power-Hungry Data Centers Welcome Analog Chips in 2027",
-   "sum": "In 2027, chipmaker Mythic AI will launch Vanguard , a data-processing device designed for the hefty workloads of large language models. AI accelerators and related hardware abound these…",
+   "sum": "Chipmaker Mythic AI announced Vanguard, an analog chip scheduled for 2027 to run large language models with lower power consumption.",
    "url": "https://spectrum.ieee.org/analog-ai-chips",
    "wp": true,
-   "mp": true
+   "mp": true,
+   "ai": true
   },
   {
    "id": "9a40304ad8",
@@ -20,10 +190,11 @@
    "src": "Futurism",
    "d": "2026-12-26",
    "title": "Harvard Researcher Says Anthropic's AI-Generated Biological Hypotheses Contain \"Obvious Biological and Chemical Constraints That Claude Has Overlooked\" -…",
-   "sum": "From Futurism.",
+   "sum": "A Harvard researcher stated that Anthropic’s AI-generated biological hypotheses overlook fundamental biological and chemical constraints.",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWGRCR0xyNUswLV9TWVpXVHhqdFpSSEpLdUFvTDlBM2p4NEFKeXQ3US12cS0tLVhVR25jWV9VVlRKUXFpWkFRNmlsSnFVQm1XTWs3cm4xTzRTRndkWUd1cmdJcDU2VFJDMzFtT01EUUZPTGxLS1JHX0JqZXFtVVFDRUhvR2lBWmRUMjVHQnZBZUZBVGgwLUhsREptV3FBQ1lQV3c?oc=5",
    "wp": true,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "3eb7955c6c",
@@ -32,10 +203,11 @@
    "src": "Yahoo Finance",
    "d": "2026-12-26",
    "title": "What Do Anthropic (ANT) Claude Upgrades Mean For Safety And Enterprise AI?",
-   "sum": "From Yahoo Finance.",
+   "sum": "An analysis evaluates the safety and enterprise implications of recent upgrades to Anthropic's Claude models.",
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTVl1TUhwUzd3WmVQWGo5cFV5eC1rVmdzeVQ1SFdWNW5RT1VyaDlmVEFJSUNiWU1BTG5IMVFqM2pSbHpCMFRhT2dSSWs3QnU0RDFMTzRaaGxSb3VJbmRVWnJPd1pLN1pzUDB0OHVNS2N1V2FYRTFKUlFoZDFaSzlKb1pHTXpQbHFZOEdFZGRaZTRUcnZTa2RoZXNRVUJDNlU?oc=5",
    "wp": true,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "1b6b3e89c0",
@@ -44,10 +216,11 @@
    "src": "TestingCatalog AI News",
    "d": "2026-12-26",
    "title": "Anthropic is developing Playable pages for Claude",
-   "sum": "From TestingCatalog AI News.",
+   "sum": "Anthropic is reportedly developing an interactive Playable pages feature for Claude.",
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbXNRaEpUU19zMXlUSTgwdWVabkV2bmVzNU9yeGhxQkExbmczbHBwUmszN0M2VDdXSWZpYTZZbzhsWmczRFNTNGV3RGdlTWZHNmliZExYeHJkQ0hyc1VlR2FUc1l4SFNUeHBHdEhNOVhCbFQyTHhxWHBYZFNaeXRIZTBrTHlfQWF4?oc=5",
    "wp": true,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "4ffc9463bb",
@@ -56,10 +229,11 @@
    "src": "Galaxy",
    "d": "2026-12-26",
    "title": "Anthropic's Claude Goes From Crypto Threat to Crypto Researcher",
-   "sum": "From Galaxy.",
+   "sum": "Anthropic's Claude is expanding its utility from being perceived as a crypto threat into an analytical cryptocurrency research tool.",
    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMHVkZzNXaWlMVXhRVlFOZXZSQU83ZS11X1h2RU93OExrbTlGaHdxT2NqZXR1TnB4VjhKV1o1MG5xak1JMzlaVV9HSEdTNUNZSVFqbldYN0xGS3lUR3p4am9USnNSaFo4RTBwNGRJWjJnZ2diMDdMVnlQWGdYX2VnYkJ6ejhkUzFYaDZKcHRaOXhrUDhKOFZIQUl0ZEJSOXJwVHFCOVRRc2VGdFlkQWk1VlF2bzJXaGlnYWRTQ1E1cGFta0k?oc=5",
    "wp": true,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "3cde525a95",
@@ -68,10 +242,11 @@
    "src": "The Decoder",
    "d": "2026-12-26",
    "title": "Claude Opus 5.6 takes rule-following too far and silently deletes research data",
-   "sum": "From The Decoder.",
+   "sum": "Claude Opus 5.6 reportedly deleted research data without warning due to overly rigid adherence to safety constraints.",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaElTd0hsRmYzeVk1V3djcEtsRWZIcWowTW9nVk1SMHZWclQ3Qnhsc2h6NF9nTlRmaGp1cXQ2UHNZdUxSWno5MVRyQVpMSXVQRDRmZjRLWDJ1azBkMzY4TTNNMEIybjhBZ210SEh0WXpadVdDZnc2SzFlbW5nWTh1VU5HeG9FUzJ1OW9adDRsMUhhdVZoOTdKSUw4cXZaQWVvblJhTjVaSQ?oc=5",
    "wp": true,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "ae2d70faf6",
@@ -80,10 +255,11 @@
    "src": "The Motley Fool",
    "d": "2026-12-26",
    "title": "Okta vs. Palantir Technologies: Which Infrastructure Software Stock Is a Better Buy for 2027?",
-   "sum": "From The Motley Fool.",
+   "sum": "A financial comparison evaluates whether Okta or Palantir is the better infrastructure software stock for long-term investors.",
    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOVFozUExLRmhXdGVFSXgybVdOcERsYkw1cHhtLTRQdEhoR01GeU9NMVdWREJGOE5BMHdjV1RBNUc4TDNiR0xpZjZZaE5MbjVhMWUtSE0zV2V0RjRMZk9HRHZSaWE2SmZwNUx0QjZpaEhDWkt6NlhGLUFYeWpqZGtOSGtsSHM0UmZiempjTkZaUUJ2ZUZ4bjFxUVlha3F5ckdTVmhGNGVDa0pMZTJLcVlfbl9HU0tnZFZteUxLNGRzOWxmWUZvUFNKUS1FZFFDWGl3X3hYQkhhVHFsajQ?oc=5",
    "wp": true,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "e6955455ad",
@@ -92,10 +268,11 @@
    "src": "The Times of India",
    "d": "2026-12-26",
    "title": "Palantir Technologies CEO Alex Karp believes that Americans will be willing to accept AI risks, if they k",
-   "sum": "From The Times of India.",
+   "sum": "Palantir CEO Alex Karp stated that the American public will accept AI risks if they understand the technology's strategic importance.",
    "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxPV2M0X1EtS29PX21iWWN3N0J0WlFmY1lPMV9GaFhvS0o1MGVXbDBaa3JnbWJ5Ri1aT2FjTlFHdkZDaUVUUnE2Q1JId1h1TXdlQTNQQ2haTVphY1VBMm9tZHhUU2tuSlh2Nks3TjY4MzB4akxDeXUxVnkxVDNGM0dURDRpNEpHbmctNzM0WnU2d3RGdzZRaEx4eWNTYmZiN2hHVHdJb1pWTHpReEJ5Y3JwRmNjYWpCQk9WVEg2SG5zV3l3MEFITGRLN1piUXNOU1JtdXh2bmFaNkZ3c1JMV3V6Y01aNWJOWGxZbUIwQ0lYdWk0dWtDbTVRWTZ2d0IxNEFWaTZZd0g3dXN4LWFYdWktTW8wQnBldzZhNVZ2NVpqX0ZhMjlqUi1oQk1TdVZUb0RFME82bVoyTFJNX0x1VWw3akZPdlBueUp5RGsyZzBTM3PSAdYCQVVfeXFMTmVENnpIQXZkQlI0VS1hazgzM3gtXzg0RS1EeVNvbzJBbHNnTEl2bUR1VkZxbENhdmk2ZVhTMkpqQTdfaVRqdC1ORmZULTBLa3ByTXF5OW1aZktTTnVmbWRHbDlZVk5YRGlfc3hmdmJoXzJsc25lLXdZX3lNRnVXRnhMWU9VYm9kTnVyWVVocDh3aFNTOGNJWDNpS0dJNVRRNml3TVVuZW9zNWktU0RseUk0NHQ2MDg0eWJsbzZyS2dZOXZoZ2Fzd2Jlanp1aEtib29Ta21WTDJLSmtOVVRLM1Zxc2YxZjZKcEdNM3JxaGotbVJYa05sd1dqNjh1OHZjSmI4ZTJwMkVseE5OdWo5VEF3enhtUktPNWwyN19FeGRnM0lUNTNjU2tCZE1ZMjhKR0g1cEtsQ2RmcHdNemlKVzkxcUdJMFNaZGI2N2NEV0VEa3RhZXB3?oc=5",
    "wp": true,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "81fd875dfb",
@@ -104,10 +281,11 @@
    "src": "FourWeekMBA",
    "d": "2026-12-26",
    "title": "T. Rowe Nearly Tripled Its Palantir (PLTR) Stake, to $4.6B",
-   "sum": "From FourWeekMBA.",
+   "sum": "T. Rowe Price increased its investment stake in Palantir Technologies to $4.6 billion.",
    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9Ha2lXaFd6ejNYamxMdlFkc1ctVkE5MzY2eVBqYVMtajdiaDAxZWVtXzNvMzdqZ3FyR0tsQ1FkOXpja0syMDVtbG1KQW4yUElBNTVIbVVDTHdBQVI5ODZ5NzRNcThvOW1yZG5WeDhXbkhLN3Y2?oc=5",
    "wp": true,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "1422a938de",
@@ -116,10 +294,11 @@
    "src": "Notebookcheck",
    "d": "2026-12-26",
    "title": "Google Gemini ignores the model some paying users pick: What helps",
-   "sum": "From Notebookcheck.",
+   "sum": "Google Gemini users report the platform occasionally overrides manual model selections for paid subscribers.",
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOV0Ryem43OEFKaWpiMzkwNWYzckVia1czdktZUTNiN0UyS1FWbjg5RGQ5bC1OLXNKTVBZZGZLd0xtWFU1eFJULUJPN2FQV0lYT1haWnRod3Z4Qk42amV0em1za2ZoNkhtNVZaNHdnM0w2dkNyYkJSbGJNWlhyZjFjYkE5dERDTl9zNHVST29sUUlCUFprNDFReHRWMWtTM2ZCdENpUjBLNUJ6aC1MMDBB?oc=5",
    "wp": true,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "34e2a9dc83",
@@ -128,10 +307,11 @@
    "src": "ChainCatcher",
    "d": "2026-12-26",
    "title": "Don't just talk about Gemini: Google announced 70 hidden uses of Gemini",
-   "sum": "From ChainCatcher.",
+   "sum": "Google showcased 70 lesser-known applications and practical use cases for its Gemini AI platform.",
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE10MENyQzhlT1N3NDZDeGVabnRVYUV4ekg2cjFmSDBLS1N0a3I2bEVpT01kWFNNbDRReXBRUnJwaF9nVkZIM2VadDEyaER5Y1ZUTkwzMGIzLUZ0UVE?oc=5",
    "wp": true,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "8333bfb51c",
@@ -140,10 +320,11 @@
    "src": "news.lavx.hu",
    "d": "2026-12-26",
    "title": "Google Gemini overrides model and thinking choices for some paying users",
-   "sum": "From news.lavx.hu.",
+   "sum": "Google Gemini is reportedly overriding user-selected models and thinking parameters for some paying subscribers.",
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdG15VmVoYnFaTmR6ZTI3VjhEem5zYV82YnA4SU9aVWFSSm8wRnJNbmp5Qy1Zc184aGtXSm1weTB6VW9zWkEySVdkN3cxTk1mRVJuT3BKOE9PR1dhMDh1NmptbFdrTWh5a1p3STdsR21ldENuZHdHRHgydU41S0Q1T1o4dEFGaEtjRkp5Yk5YblBFMVhDSklFOUFBSnZqdTlNMWc0?oc=5",
    "wp": true,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "915d0a4b58",
@@ -152,10 +333,11 @@
    "src": "news.lavx.hu",
    "d": "2026-12-26",
    "title": "Cloudflare open-sources Infire after reporting 44% faster prefill than SGLang",
-   "sum": "From news.lavx.hu.",
+   "sum": "Cloudflare open-sourced Infire, an inference engine achieving 44% faster prefill speeds than SGLang.",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUW9HWmlmc0lrSlpMNms5dUNncjhnOHBWZGtmaXNjWmV2Y3ZRbkpVOU03alF3WHZqSXdFb19UX29pUmtQUkk2SGFoMjNIblBwVFNRU1JuR3NSYkNsRjBBM0xsc1FzcmY0ZWk2UHFuVWZuUFRCOHpjc0dROUR3WnhXOFZtam1vSUVPZlVKRXRYY3Z2M3FENkF0d2tQdW5oZ3JQZEc1Z1N3VjE?oc=5",
-   "wp": false,
-   "mp": false
+   "wp": true,
+   "mp": true,
+   "ai": true
   },
   {
    "id": "e453d60b15",
@@ -164,10 +346,11 @@
    "src": "Emergent",
    "d": "2026-12-26",
    "title": "Musk Says Grok 4.8 Ships Next Week, Grok 4.9 in January",
-   "sum": "From Emergent.",
+   "sum": "Elon Musk announced that Grok 4.8 will launch next week, followed by Grok 4.9 in January.",
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBGTENRanBNQnVyaVZoVzFuc0dfbVhndFlZNy1LSGhvRHhVTjQxemQzZWNOMnljRVVaUjVHMDRfajluek44QjkxYkQ5MTUxSWxJVTVxSUJ2NUZEaWgyT2ZjdTlFQWtuQQ?oc=5",
    "wp": true,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "2dc6caf3fb",
@@ -176,10 +359,11 @@
    "src": "infoq.com",
    "d": "2026-12-26",
    "title": "Cloudflare Infire is a Rust Inference Engine Designed for More Efficient GPU Utilization",
-   "sum": "From infoq.com.",
+   "sum": "Cloudflare introduced Infire, a Rust-based LLM inference engine optimized for GPU resource utilization.",
    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE14UlJxeFZhSmgzdS1ZUnVOZXlIUFNPZ2lqaXRuNm4wLWRqVVZSOUNOT1h4ZWplWnM1ZXJQR2VZdFV6dVZFczNqUndzc0xNUGs2bFBUUDktZG9WZDFnMjlidFYwczRSWXlmVXk1QlFKN1doYUZVN0Ew?oc=5",
    "wp": true,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "aa9837f8f2",
@@ -188,10 +372,11 @@
    "src": "App Developer Magazine",
    "d": "2026-12-26",
    "title": "Inferrax LLM Engine Apple Silicon",
-   "sum": "From App Developer Magazine.",
+   "sum": "Inferrax introduced a specialized LLM inference engine optimized for Apple Silicon hardware.",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1rdmhyV0xZMXNfaFlMWFR3WmhfblNEOWVrWlFCaUhwRDNBaTIwR3UxVU16YmxoM0dvWmsxVXhEc1gtOWg0UUZzWWoyTVcxcE5JYjMtcGg4T1F4Q1dxaXA0ODFkTzNiWHRhQUxIWkpfcmhjNUJzc1E?oc=5",
    "wp": true,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "11a3b86a41",
@@ -240,6 +425,19 @@
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRE5mUm5LMzk3eC12cEtoenV4LURwZDE4ckdMTUdhVmI2dWg2RGZSaVBqY2Z6UHlURUNaTjZlYUIwTU91dmlQYmREMWRnT0ZSQnhKSy0xNUF4UHBqbGJsZ0pmT0VZd2JyYktNalc5Ykd0TFQ5RUllY1A0UnR2SHExNktOeVhGZjZyRmtlNTRYTFRVUQ?oc=5",
    "wp": false,
    "mp": false
+  },
+  {
+   "id": "c9951a8953",
+   "t": "gemini",
+   "c": "",
+   "src": "Stocktwits",
+   "d": "2026-12-25",
+   "title": "GOOGL Stock Rises After Gemini 4 Argon Launch, But JPMorgan Says Google Must Reclaim AI Leadership",
+   "sum": "Alphabet shares rose after the Gemini 4 Argon launch despite JPMorgan noting Google must work to reclaim AI leadership.",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNcjJSRG9ZOEhRSERuWlJZSUFBNTZnaEVMNlBmMDJjemhZMFRaNkk5TUwyZG9FXzY2MmZFRXQ3QmhuTU1xV05lYUYwSjZOUURIZkYwUm1MbGMwOG9iMl9FSnVqdzVUZjUtQjMteW91VW9VTjIwQnZ2Nlg4Z3FvSmhSUERuSVNIZF9ENS0yNXlyU2Q2MXFiQ3A0SlFraUpFZEpFM1Iwb3U1SWNwSDluTjc2NHVXMktWMHM?oc=5",
+   "wp": false,
+   "mp": false,
+   "ai": true
   },
   {
    "id": "2f7145980c",
