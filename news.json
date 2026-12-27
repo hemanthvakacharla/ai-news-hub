@@ -1,6 +1,162 @@
 {
- "updated": "2026-12-27T16:51:23Z",
+ "updated": "2026-12-27T22:46:43Z",
  "items": [
+  {
+   "id": "9c96e181c4",
+   "t": "eff",
+   "c": "tc",
+   "src": "TechCrunch",
+   "d": "2026-12-27",
+   "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+   "sum": "Donald Trump warned congressional Republicans that a proposed chip export bill could make an attack on Taiwan inevitable, according to reports.",
+   "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+   "wp": true,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "8e170930ce",
+   "t": "gemini",
+   "c": "tc",
+   "src": "TechCrunch",
+   "d": "2026-12-27",
+   "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+   "sum": "Google is implementing guardrails to prevent its Gemini artificial intelligence models from weakening or breaking cryptography.",
+   "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "27efa4f483",
+   "t": "industry",
+   "c": "tc",
+   "src": "TechCrunch",
+   "d": "2026-12-27",
+   "title": "Asia-Pacific ends 2026 on high cyber alert",
+   "sum": "The Asia-Pacific region faced heightened cyber alerts following a suspected AI-assisted attack on China's payment sector and major data breaches.",
+   "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+   "wp": true,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "258956c813",
+   "t": "anthropic",
+   "c": "",
+   "src": "Kotaku",
+   "d": "2026-12-27",
+   "title": "Anthropic Employee Says That Claude ‘Should Be Allowed To Kill In Some Circumstances’",
+   "sum": "An Anthropic employee reportedly stated that Claude should be permitted to kill under certain circumstances.",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPblFmLTRyd3RpbUlYb1AycjNFV0V4TV9paGVLVmk0S01fcGtOeFo0d3pjemE1dXREZDhsSTBvT1NCOEprLUZ6VFZaY2RRek9RYkdXRkxlUkduVDRUN3FzYVZtbWNiVDEtTXJsc0VKUlBuN0tvN3ljcVJZaDRmWHlkcXpwaEZpNzZ3REFiaWROZm5LX2hFa20tbmF1d1BYZUpuaTBGTjFLVnA4OXN1cXpka0x1Zw?oc=5",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "926ab7277a",
+   "t": "anthropic",
+   "c": "",
+   "src": "Barchart.com",
+   "d": "2026-12-27",
+   "title": "Anthropic Stock Gets a New Claude Story to Watch",
+   "sum": "Barchart analyzed market developments and investment outlooks regarding Anthropic's Claude artificial intelligence technology.",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQmx6blRERGg3dkZIdjRkc01UQjM5WkI2UzM5OUhhNEhYUXNnNE1PR2ZhRnF4VzFlV044eUVhVFpkSmk4MGdUVGZoZ3BYM3R4M3dxb0pYdGl5VFhvSXZaNFRfMnJEckNKOG53VHRvSVZqOFVkeWdFbVl5N3FtVHhabldEcXRyQ0poaS1XaFFiM29GMlljajFv?oc=5",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "6ec735af8d",
+   "t": "anthropic",
+   "c": "",
+   "src": "The Indian Express",
+   "d": "2026-12-27",
+   "title": "The de-Claude moment: Is Anthropic seeking to control who gets access to frontier AI?",
+   "sum": "The Indian Express examined debates over whether Anthropic is actively controlling access to frontier artificial intelligence models.",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPb0M1ZXFQUW13amFLd2hISTdsR2VuNVpybUF3Mk1oa3NPM05DWW53b0V3dG5yNlZYRGRoNjFhREVsa1hCMVprM3pnQ3FvMGFqaVN1UWxicUJNTXZDMTJmU09OUjlZbW9MeGtNdjNBaWRpT3BobC0yRGZMX3RFcXpJTVF2ZDEyT2NQRk9xWWstTnRFNWkzVkRVUVRfOFFVYzI0bURhQlhsZWZFa0hpdjFEVWlYLUhXNFNUZXh0aNIBwwFBVV95cUxOT1BTYWMzY3c0b0ZnVlBHQS0yVGJvN3VRdG5iZ095UlFBX0VrUGpCbEZtYzZ5U29lOG1oYnRlWlZrZFl0R1RaVnJMYkUwLW1mV1I4eTBRV0JBTHlCUXZsWmtVelJPRGc3dTY4amllUHl6eDgyWUhjbTQyZ1dDYUZ6d0xidEJpM3F3VE43WWU2S0hpTHNZU0NyVGphMWZ4Zi03aS0wbHVlV01RSWt2SWRMZmRHb2dPOWxwSHZkZTdUalZDMm8?oc=5",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "6827983a34",
+   "t": "palantir",
+   "c": "",
+   "src": "cwibc.co.id",
+   "d": "2026-12-27",
+   "title": "Palantir CEO Warns AI Wealth Gap Could Trigger Public Backlash",
+   "sum": "Palantir's chief executive warned that an expanding AI-driven wealth gap could provoke significant public backlash.",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9VUXRxY3F1cVFHSUlNMGdIMjA2eW45NS1oUFl0VUJrTkR3U0w4b0RISXVfZmFpMjBodVpFMkpuS0dmRnY4cThmX0hEWjBXODBmMWRyeV9Zdy0?oc=5",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "600f5e1277",
+   "t": "palantir",
+   "c": "",
+   "src": "www.techtimes.co.uk",
+   "d": "2026-12-27",
+   "title": "Palantir’s Hospital AI Tool Linked to 6.5% Rise in Nurses Working More Than 80 Hours",
+   "sum": "A study linked Palantir's hospital AI scheduling tool to a 6.5 percent increase in nurses working over 80 hours.",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE94eHZoZ25qSXpKQ1dxNU1JSnEzNkx1VXZZVGx4YWFGQUhTZmRJM20yUVVSVnNlTVhKTHJiSktKWXhpbGRISDE3Z1hDeUM4azRvaWhmcWI4bDV0N0g5UUhYNTVTMWxPSmdDNDlZSEpfMXVHYTduTERDeldSZm5RQQ?oc=5",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "e74b1e6103",
+   "t": "gemini",
+   "c": "",
+   "src": "Google DeepMind",
+   "d": "2026-12-27",
+   "title": "Dedicated cryptanalysis safeguards for Gemini",
+   "sum": "Google DeepMind introduced dedicated safety guardrails to prevent Gemini models from being used for cryptanalysis.",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVG9qZUYtQzluUU43cndfNThqZ3pmQml1ZWpmRWVmMkFRS3FfeGwxb2RtLVV5QmI4bWthLTJIOGVtWTE2UlRhRDRHcFMzMlAzeWZ6eVBlNWxnS1gwMFVsdnpLUkJ1Z1dWVzFhRFF4TnpoZUJ0cEZXbUNLZ0RhamRwUg?oc=5",
+   "wp": true,
+   "mp": true,
+   "ai": true
+  },
+  {
+   "id": "4c8b047d63",
+   "t": "gemini",
+   "c": "",
+   "src": "Yahoo! Finance Canada",
+   "d": "2026-12-27",
+   "title": "Google rolls out Gemini safeguards to curb cryptography risks",
+   "sum": "Google deployed new guardrails for Gemini aimed at preventing the AI system from weakening cryptographic protections.",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdXZpS2FJeHBKY0x6T2VEQVNmOE9OTE01X0JlSk4xdEtRSE5udEtJcVVtMEIxNnd0b0ZpVHM0QncwUW1HWGhqeDNFXzFhR2phVEFwbkNBLWFnQzBTN2Y1SkptUzhmYWdnVUo3U1U4N3BvclFlbVBXSzZfaEhXYUltZVpsbllfM09JUExxbA?oc=5",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "a049af2d40",
+   "t": "gemini",
+   "c": "",
+   "src": "SiliconANGLE",
+   "d": "2026-12-27",
+   "title": "Google rolls out safeguards to stop Gemini from being used to break cryptography",
+   "sum": "Google implemented safeguards to prevent users from deploying Gemini AI models to break encryption and cryptographic algorithms.",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPanJjLV9FUlFhUU9ZU2lSaHFEY3ZEWkVDREU3cjNnaGFvQVhaOS16VzgtUWtFa3dfV1prZkxOY0ZkeWVvelBLMkp2TGx5bS1pRGZ2ZXgxSEFtSHNTemhrc3NHR0p4a0xqRXNYd1d4aW84cngtSFFSS1ZZc1YwbEFHNFlnNXF2WmRIaHMxVWFHUVhOdFFFUFFweXlIdVgxcDBKYnBtVENfeHpsdmdoczhHNmpzMUlvckpu?oc=5",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "9a35daa8c7",
+   "t": "models",
+   "c": "",
+   "src": "Emergent",
+   "d": "2026-12-27",
+   "title": "T3 Code 0.1.18 Adds Native GitHub Copilot and Wrapped 2026",
+   "sum": "T3 Code version 0.1.18 launched with native integration for GitHub Copilot alongside a Wrapped 2026 feature.",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5xUncwMHM1VHpGNXpRYVV4elNtc1lSb2VqYlBxNVBRS3JWWXp2aDFCNkhLR3ZhYzNjWXZ3b0hzZmF0TEhtcUZRaDU5NEhDdHdablczRUdOTjQta3B2MzhOUHJZUmlfU19pZlAtUw?oc=5",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
   {
    "id": "e001d70b53",
    "t": "anthropic",
@@ -8,10 +164,11 @@
    "src": "Business Insider",
    "d": "2026-12-27",
    "title": "How Anthropic CEO Dario Amodei Uses Claude to Make Company Decisions",
-   "sum": "From Business Insider.",
+   "sum": "Business Insider detailed how Anthropic CEO Dario Amodei uses the Claude language model to assist corporate decision-making.",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZXpZSHBoRFdBeVdRTXdjWVhCZ2w1MmhLVFV3endONlpzZ21zSjg4anQ2YUNpRHlmaEcyLVNTdHU4T1JCTmloX3JCOEY1TWR4NUZJZGY4SHd5czVLQ29faldvMk02U184TFlvODhpZTY4WWFBSjc0eGxvYzdSeFJtREVkQ3pvX0d6cjFhNUJEWHFwQ2k0VnVRN1ByZldmMkI2SXRxLTVlcw?oc=5",
    "wp": true,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "4fdf1710c6",
@@ -20,10 +177,11 @@
    "src": "PC Guide",
    "d": "2026-12-27",
    "title": "Is Claude down? Anthropic confirms problems with claude code",
-   "sum": "From PC Guide.",
+   "sum": "Anthropic confirmed that its Claude Code tool experienced operational performance issues and downtime.",
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObHY0bVctSWlDM3V1ZG5qR2dTUUF3SUlhOUZTbkxhSE5VRVJHR2I4eTFSaVl0d2xfT3FqSzFhSlZTMXNyMnNKZkFTSHBsRHRNZ1JHREVqWGZOaXNqcDdEbTN5WS1na3RlVmgyRUlQMmF2azM5V1BZV3cybmRjamcxd1VzMlNMZXR0NnRSY0cyT09GQkE?oc=5",
    "wp": true,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "3648249b0c",
@@ -32,10 +190,11 @@
    "src": "South China Morning Post",
    "d": "2026-12-27",
    "title": "Ant Group AI team joins global backlash to block Anthropic from using its models",
-   "sum": "From South China Morning Post.",
+   "sum": "Ant Group's AI team joined an initiative to prevent Anthropic from accessing and utilizing its AI models.",
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxONDgxQW9XbUk4ZUNuR1BQY1NuRzR2cDl3b1lGMmdVUFR3RFNqOXdGdjFrcEJZSFBHdU5HQU04Zm5IS1c0RjNNOEdpVFY2S2FNVHp5RFlLLUc4OU8zY1NRM0VDVHlSOTVha2dRYW9VQUN1VlZfTHRqaWM3QjRweVFsazVRNXM5d2FHRjhjMW9BNmlZQ0hDNkhSNUFzQk1nZ2tNdjMtVFBJRTFLbWNWWDZJdUp1T0ZfUUQ3emRoaWhBS1NkQ2lpNVHSAcYBQVVfeXFMTTVCYXJBV3loTWpRQmY0VXhHMmVmUXhMVGNkVGdQMElNZU15Z3JEcURWRHZCTVhRdTQwajRDR2Q5WS1qVXVaUHk2ZjZqTjRhTUk5TkpQaUFGTUVmUDlBaEx3UFZPejUtOUtURVlaVm92MzJxeGtmRElQR0NVc3g3ZTlrUmFRNWx2cld5RE92M244akdtckxNYzNXMnd2a19uMWpqZkRvaHNJc3dtTlFMaWNOQ1I3akYxMjVkMmNWSTRwVnZ1aFFR?oc=5",
    "wp": true,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "7dca3bde61",
@@ -44,10 +203,11 @@
    "src": "WIRED",
    "d": "2026-12-27",
    "title": "It’s Official. I’m a Widget Guy Now",
-   "sum": "From WIRED.",
+   "sum": "WIRED published a personal essay detailing the author's adoption of software widgets for everyday workflows.",
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbHY4MTRuTjBMXzh0dTV5NmJJRzJxVl9FYVliX2dqTDNBTVFkQm5JdDFUYmp5QUNFVlpBVXhUQ190OGJBMEt3NlVxRS1kVnZlOF9NcjdpNmh5elhqOXJTQzFKT3NJLUhuOFFaUWZvaG4ycTQ1VU9nLTlncVhSS29HZXJaNFU?oc=5",
    "wp": true,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "a50f84b7a4",
@@ -56,10 +216,11 @@
    "src": "Scientific American",
    "d": "2026-12-27",
    "title": "The AI that uncovered more than 130,000 security flaws",
-   "sum": "From Scientific American.",
+   "sum": "Scientific American reported on an artificial intelligence system that identified more than 130,000 security flaws.",
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcjVyQ2x3d0dXczVxaUdlcHJOV1ZTdlIyMHMyNHBhWU9URXVOSWpidDNTUTlpbTIyRUtTTjd1QXU5Zkt0XzJ1WmtHT196UDNfai1iMDIxcjRxLUFzRHpsZHp4TVpBR2lHeWR4R28yeDB0NEZXZFJnY1dTMEx3UG5qVW1uT1RtZnBGZU9taXE0aUFLb2pKVy1JVlh1NGlXTHVsWjF3QXU3bEdEWU96dVE?oc=5",
    "wp": true,
-   "mp": false
+   "mp": true,
+   "ai": true
   },
   {
    "id": "4fc7a35fe8",
@@ -68,10 +229,11 @@
    "src": "Global Times",
    "d": "2026-12-27",
    "title": "Chinese firms block Anthropic from using their work amid global outcry over book destruction, AI ‘double standard’",
-   "sum": "From Global Times.",
+   "sum": "Chinese technology firms moved to block Anthropic from using their work amid disputes over AI double standards and book destruction.",
    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBjRU1Wd0JFdGVOWnZidlNwNk9MVm5ZdG9ZMHBmRWI5Q1lOZnZyOXUxbjhIb2prRUNGUG9Cb2NhdlgzNklOaUJ4VVpLYXU3djFTTERQaTlFeGluVlA4d3NkYVNn?oc=5",
    "wp": true,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "accf15e040",
@@ -80,10 +242,11 @@
    "src": "Bitcoin Foundation",
    "d": "2026-12-27",
    "title": "Anthropic Puts Up to $100 Million Behind AI Biology Hypotheses",
-   "sum": "From Bitcoin Foundation.",
+   "sum": "Anthropic committed up to $100 million to test and validate biological hypotheses generated by artificial intelligence.",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUTh2dU9Ib0VHelNnN1d6MTNQZDZBTDJ4TmJrZGZPeHIyWENhaW9jNDBGbE9yNGJGa0ViMHZoS3JDLWpSRWdGc3JtUmxBM2YybnNYSlYwRE1oT3c5elJVZWZ2eVdwWjdZbFBSR2w0WG1odDZOeXgwSXlkNWUzNXFENnc2UTNHa2VrRi1FMm5aS1ZYanpnZ29JaVVMYVFaREN6Snc?oc=5",
    "wp": true,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "18fb24883b",
@@ -92,10 +255,11 @@
    "src": "Nasdaq",
    "d": "2026-12-27",
    "title": "Prediction: Palo Alto Networks Will Be Worth More Than Palantir by the End of 2027",
-   "sum": "From Nasdaq.",
+   "sum": "Nasdaq published a forecast predicting Palo Alto Networks could surpass Palantir's market capitalization by the end of 2027.",
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOOHhSS3c0X2VidzloOFgxcUtRUjlEUW1aZWhKZThLZFNfYkxtOTBLd1RKSFUtVXZ4U3RnMTZ2YXBnV3VrSzNNQmZPSlVTSUJDSXNjM3p5T2hzNzl2Q1E0YjIzMzlTa2VmM1dnbG5qMzFmaGpkMWJzRVlfTmdicWtBakd2bjZRN1dTMmJTVGJqYlNuXzlDeWZOb0lnR1BBSm8?oc=5",
    "wp": true,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "03f6146c81",
@@ -104,10 +268,11 @@
    "src": "OrcaRouter",
    "d": "2026-12-27",
    "title": "Palo Alto Networks vs Palantir 2027: No Security Event",
-   "sum": "From OrcaRouter.",
+   "sum": "OrcaRouter published an analysis comparing Palo Alto Networks and Palantir regarding enterprise AI cybersecurity competition toward 2027.",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTlQ5b1F2c05CU0syY3JUVnhpcnZrNGZ0a1RiMGhFT2tyRDNaTzRMT01nWUd4SnBMSGxJZlJBaWswVkpqNDc1aUtoRmRCWXF4VEREYzI4SVlDWFZ6d3AxdmxqRFpLYmNmSzRTdDZkSFo0REJsZzJWa1RXTW11RXU5S29oTWxVNmx5SnYzZjRFSldsWHgtZ0tpbzF4UFF0dW5rMlE?oc=5",
    "wp": true,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "3d9a59dbf5",
@@ -116,10 +281,11 @@
    "src": "Peradaban.id",
    "d": "2026-12-27",
    "title": "Palo Alto Networks Narrows Palantir Gap as AI Security Demand Rises",
-   "sum": "From Peradaban.id.",
+   "sum": "Rising enterprise demand for AI security tools is reportedly helping Palo Alto Networks narrow its market valuation gap with Palantir.",
    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9YakxON0tPSTZVTThoV1pDYzVyLWp2emVpR0Z1TV9URnd6bXdneUZTQ1gtdkZFWDZ5VTNkUklydWFwRW5JVWtwMlN2UVVoWUhsaGxzdWNvY1B5RHpPdEw5c0d1bw?oc=5",
    "wp": true,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "0a0811b173",
@@ -128,10 +294,11 @@
    "src": "AOL.co.uk",
    "d": "2026-12-27",
    "title": "Palantir Just Set an All-Time High. Is It a Buy for 2027?",
-   "sum": "From AOL.co.uk.",
+   "sum": "AOL evaluated whether Palantir remains a viable investment option after reaching a new all-time high valuation.",
    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9jeU9VaGpTanlvYjdueS11d1p3R25YN3NCTVotNVdBUzBZR0JickQ2U0RETE5idkRKT0ZnVE01R3QzWnJMZEc2R1Z6WjZWd1FFTnk2V09QVUt5VzM5ci1GS1FLVy1SSUtWUWV1a1FxZzF0TnBNdWUyNTNtazB1dw?oc=5",
    "wp": true,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "3bb0f0859d",
@@ -140,10 +307,11 @@
    "src": "shattered.io",
    "d": "2026-12-27",
    "title": "Gemini 4 Ships 4 Models in 36 Days, Delay Unproven",
-   "sum": "From shattered.io.",
+   "sum": "Reports indicated that Google delivered four Gemini 4 model releases over a 36-day period.",
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUmxteVBVWTY0bkRoU0VVc2JzT3R4cWQ0cDFVWjRjUjJDTkFiN3I3OWN1NkJENGh2Q0gzMjFXMURXX1YxTmhweDR5Skw5QlVZVHNNNjUzX3NselpudjA0V2JRUllWRGlsbEJBNFBzWV9rUVJxRkRhUXZ2U0pfVW44RWc1eG8?oc=5",
    "wp": true,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "81bc2ad05e",
@@ -152,10 +320,11 @@
    "src": "Startup Fortune",
    "d": "2026-12-27",
    "title": "Google blocks Gemini from helping break widely used cryptography",
-   "sum": "From Startup Fortune.",
+   "sum": "Google implemented restrictions preventing Gemini from assisting users in compromising standard cryptographic protocols.",
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUFNjeklCSWRReXA3QktuOFRxLURlcGVCSkNrc0ItQkJjWXJER0M0czNMcS1qTm55STJUc1ZCeUZheUJCUHE2LWxpV1VpWGNBNlp4SlBUeG9Qamd1Z1F2aUtrX1VLU2JUNHJveHRaU0gwSEdsdXJkR3BoaVlzblV0U0VndjhFYmZNdEYxbUpsWDRoMUptT2xZ?oc=5",
    "wp": true,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "04cbf5392d",
@@ -164,10 +333,11 @@
    "src": "App Developer Magazine",
    "d": "2026-12-27",
    "title": "Retool Gemini Helium",
-   "sum": "From App Developer Magazine.",
+   "sum": "App Developer Magazine covered development updates concerning the Retool Gemini Helium platform integration.",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBGR0R1ekdFZ2ZOVmdMM3MtSHZOUW10Qkg0YjNhT1hLbC1RNlNlWEpHNm5ZdmQ2N3R1WFYwdDhpMElvTnJzS1ZZWEF0aFBpUmYzUy0xTlQ4bUpneDQ2SU9rbUs1cy0?oc=5",
    "wp": true,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "8bae47644b",
@@ -176,10 +346,11 @@
    "src": "OrcaRouter",
    "d": "2026-12-27",
    "title": "Gemini 4 Carbon and Neon Get Cryptanalysis Safeguards: What Changes",
-   "sum": "From OrcaRouter.",
+   "sum": "OrcaRouter outlined new cryptanalysis safeguards introduced across Google's Gemini 4 Carbon and Neon model releases.",
    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUHg4ZTVUV3BEZzN6bFotZkVKTklmSVRRQmJjaU1vMDd2VzIzakFxdEY0Y1hFQkFwMlZHM0MxdTZVSjY3elQycmNhbmFwLUNyQkxQQ1FUaGpmcnNDSHlLZjlyUmFIWThzd0pUZUxMbHhTUm1pZTZTdVlJWXVmWEpyZHFn?oc=5",
    "wp": false,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "a754a108ad",
@@ -188,10 +359,11 @@
    "src": "Unite.AI",
    "d": "2026-12-27",
    "title": "Google DeepMind Starts Limiting Gemini Help for Cryptographic Attacks",
-   "sum": "From Unite.AI.",
+   "sum": "Google DeepMind began restricting Gemini's ability to provide assistance with cryptographic attacks.",
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZUpnTGh3M19uT2pEV3hqaWNjNjdEN0NhaXh1ekZCa0EzNndnWGRPV1JiWGhuZnMyYmhXUlA2NExvbFJtN0hlalpwV1Zjd0xZOWF3aERWWG5DaU50ZzdsN1MxcDd3bUhiMU1pNFk2RVdVVWRkTU5US2FCenFpXzI3TVZMbGZtUkMtaTUwMUF6cGtwM2plWFE?oc=5",
    "wp": true,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "20f9bb1be4",
@@ -200,10 +372,11 @@
    "src": "Crypto Briefing",
    "d": "2026-12-27",
    "title": "Google DeepMind adds safeguards to stop Gemini from being used to break cryptography",
-   "sum": "From Crypto Briefing.",
+   "sum": "Crypto Briefing reported on Google DeepMind's rollout of safety measures preventing Gemini from being used to crack cryptography.",
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVUQ5ZG1PdEdmbmtwVE5Qb0k1czEycWlfVHlISzRhcVVzbXlpcTVqM1hEWFdrdTM5ZzNMbnRFN1NPWkZicWhXZXdQQnplLUR3N1RmeDJBWmQzeGt4UFlLZ3g5b1dzNlBqSnJaNWZRcTRpZXZVOHl2cE94MkdvSFJLNA?oc=5",
    "wp": true,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "f0e7caafa0",
@@ -212,10 +385,11 @@
    "src": "dev.ua",
    "d": "2026-12-27",
    "title": "AI that fits on a computer. Japan releases open model with 8.6 billion parameters that takes up just 5.5 GB",
-   "sum": "From dev.ua.",
+   "sum": "Developers in Japan released an open 8.6-billion-parameter AI model requiring only 5.5 gigabytes of storage to run locally.",
    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5wckwtZFU1VG9tU2tvaW9vdFZoY1VXazhLQW03Mkozd2pfekxpcFhFbTFhRURsajhoN08wTXc2SlFERmpkMEQxWVZ4MXU3ak9vSlByNQ?oc=5",
    "wp": true,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "37f82f959c",
