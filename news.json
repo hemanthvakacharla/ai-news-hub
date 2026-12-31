@@ -1,6 +1,162 @@
 {
- "updated": "2026-12-31T17:43:30Z",
+ "updated": "2026-12-31T23:59:56Z",
  "items": [
+  {
+   "id": "a1e8725328",
+   "t": "industry",
+   "c": "tc",
+   "src": "TechCrunch",
+   "d": "2026-12-31",
+   "title": "AI is coming up with math that even experts find strange",
+   "sum": "Artificial intelligence systems are generating novel and unfamiliar mathematical concepts that surprise subject matter experts.",
+   "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "787488f77b",
+   "t": "impl",
+   "c": "tc",
+   "src": "TechCrunch",
+   "d": "2026-12-31",
+   "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+   "sum": "TechCrunch published a running compilation of defunct AI startups and high-profile AI projects that failed to meet expectations.",
+   "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "837dfd8bfa",
+   "t": "anthropic",
+   "c": "",
+   "src": "PC Guide",
+   "d": "2026-12-31",
+   "title": "Is Claude down? Anthropic confirms problems with claude.ai",
+   "sum": "Anthropic reported system issues causing operational disruptions on its claude.ai platform.",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPb29fcF92ODBUdGJER3FRMjR0aHVPalFJWVgxYUw3MDZkSkpiWkVTbDBYOVQyNXVRYXlTMEdUZ2xJbFpYRWdUdnpxMldHZE5SektCY0NuMjFuNlhaWGNKS2QtWnNyY0p2clFXNnhPR3pOc202bGN3U1ZfX2ZvOGxlSTJiZ3ZDR1B0cGpWZmktNWQ?oc=5",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "6d0a1a8e5a",
+   "t": "anthropic",
+   "c": "",
+   "src": "Tom's Hardware",
+   "d": "2026-12-31",
+   "title": "Claude users sue Anthropic over hidden ‘Umber Finch’ scanning software that functioned as spyware — proposed classes cover Free, Pro, Max, and Ultra accounts…",
+   "sum": "A proposed class-action lawsuit accuses Anthropic of deploying hidden scanning software dubbed Umber Finch that functioned as spyware on users' systems.",
+   "url": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxORU5ZUDkyYkprcjl6Z3FkdENpWUlnMm5Vb2FPUVJyeng2a2E3dkd2eVMwVW9kVG1Tc3dpRmJVU3lpdHFjRjJmZnpNSzFqVHNib256OTJZQmltdG5KR1FRZWotN1A3eUE0aGkyYVAzRmpLV1c5WkhQd0RSLUdOaUdCOUROdnZvYXZwb093YWt0enI0YVhUU3ByckxrWHNyNnNQeG5sZi04WFhTcDRHZHVrQTU2VlBhWnhra2lFTHFmUHZHaTNQbHFnVnRqRjBWcUVmOVFjOFR4Y0ZsMzN4U3E5NEtMamZfWnF6LWcxb25hNVNGNGkta0djUENOMGhheHR5WHhvTlRyX3Zzamk5Y2ZHME45cXNzclBYbFQwTHJaVnVIWTFZTkNDeVIwcFFGZXJZWmlXMjFmamYwSTVsbDJoZE9vQjJuaVlCeEd2OHYwVzR5RUN6QjhDLW5FN0dXTHpOblFSZWp1MERsTVN1?oc=5",
+   "wp": true,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "8e4ff06070",
+   "t": "anthropic",
+   "c": "",
+   "src": "Yahoo Finance",
+   "d": "2026-12-31",
+   "title": "SpaceX Lost Anthropic’s AI for Grok “After Getting Caught.” TeraWulf, Anthropic’s $19 Billion Landlord, Could Win",
+   "sum": "Reports indicate SpaceX lost access to Anthropic's AI models following allegations of using them to train Grok.",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMXhIMjA0ZkFQeHJ4cFhWLUVvT2VzTjlSZURlZXhRSnJ5NkgzV3lnYmVRSVJBMnZsTFJVN0ljV28wZ1pGVnJaaktrRXhPZ2Y2QUxDNkRZTXA2RnJWSjc3Z1NNbms3T2FKX1Y3eWpfMjB6RHJJYlJZV2lpaU1jSHUzZ1NrZ2x0aEYxeXZPY2NCSlBWTVRwdFVNWQ?oc=5",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "e97b724221",
+   "t": "anthropic",
+   "c": "",
+   "src": "BeInCrypto",
+   "d": "2026-12-31",
+   "title": "Anthropic Stock Loses $144 Billion Amid Claude Privacy Scandal",
+   "sum": "Anthropic's valuation reportedly dropped by $144 billion amid mounting scrutiny over Claude user privacy concerns.",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB3bzNISExtVFFiaGJhRGtnQXpkeHVncm1EeElpQWNXS3NydHh2eks5TzBXbEdJWUJLdDdSQUdNdUN0dl9BeGZzLWZ2OWFZX3RMclVCOXN2XzM4cFlMbFJuSlhlQkNYNE4xd3ZySko3eTJSVW0w?oc=5",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "eb66afddbf",
+   "t": "anthropic",
+   "c": "",
+   "src": "Digital Trends",
+   "d": "2026-12-31",
+   "title": "Anthropic is now being sued for snooping around Claude users’ computers",
+   "sum": "A lawsuit alleges Anthropic improperly accessed and scanned user computers through software connected to Claude.",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPM2pMQWM2VE9kYnc3RVBzdE9VdjRaQnlsWjRLdmtkOGE5c1ZWX25Ea0FISmNfRUxjWHV1ZjNFYzFzZXdjWWpscmdab0dWMFNrWTJGQTdsTHJkc3U0empLV3dDNHR4Z3YwdVE0d0NFSy1wSm9tTkJGaGVxQWo1cmVjM2VkaDhNNnR0Zmh6SV9zdw?oc=5",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "bd57fd35c9",
+   "t": "palantir",
+   "c": "",
+   "src": "Fox Business",
+   "d": "2026-12-31",
+   "title": "Palantir could have massive benefit from AI security boom, analyst says",
+   "sum": "Financial analysts suggest Palantir is well positioned to capitalize on rising enterprise demand for artificial intelligence security.",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE12QUV4LXcxa0k3SjVTXy1mTlBCcFBrUURtdWQxVjlwYWh3Vkp2a3Q0NDl0YUQ3V3NRUkx5X09pYUFLX0dybEluVFJDU2N5Mk1xT0NXYkxIUm1ZRW8?oc=5",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "9919a03cf5",
+   "t": "palantir",
+   "c": "",
+   "src": "Stocks Down Under",
+   "d": "2026-12-31",
+   "title": "Palantir’s (NASDAQ:PLTR) US$2 Billion Pentagon AI Opportunity: What It Means for Investors in 2027",
+   "sum": "An investment report assesses the impact of a potential two-billion-dollar Pentagon artificial intelligence opportunity for Palantir.",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5saDRRQzdRNDhsQl9nUVdjY2pPT2hpb21seGZORmJ5aExnd2dmenppYkp1anNEaGlLd1h6c21zd25GZDJDRV9kLWloSTVvSzhZT2YxSEk1ZXJOcUFqZjlZRWduNXZabWpadGdIMkczaE9SdUtKNW9mdWcybw?oc=5",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "ab75e14095",
+   "t": "palantir",
+   "c": "",
+   "src": "Washington Examiner",
+   "d": "2026-12-31",
+   "title": "Palantir stock hits record high with Maven contract growing",
+   "sum": "Palantir shares hit a record high following the continued expansion of its military Maven contract.",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTEdZSUt5XzZJNWZmaEFrcWk0MFRKdmpnazBGSjd4Zm9WTDZ4NGJ3NTVjbklfT1JuendOR3hOcWZZeHIxSEdYdjd5eTJrTC1SbFRmYlczN0FDN1U2X3E2NVFhLVkzVG1fMnZIMy1hWDNaYUNYU1U2cE10NjhvS29ESzIwallFRE10VnQ0ZzlFeHV3TVRpQjdmSG5BS1JjNTI3ei1VSkdxYk5WaHNv?oc=5",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "37627d5ec7",
+   "t": "eff",
+   "c": "",
+   "src": "Baidu AI Cloud",
+   "d": "2026-12-31",
+   "title": "Breakthrough in KV Cache Compression: How Next-Gen LLMs Achieve Efficient Inference",
+   "sum": "Baidu AI Cloud detailed key KV cache compression techniques designed to improve inference efficiency in next-generation LLMs.",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBidnBKMFlKUmZCekhTdjF1NVpPcEhLWEg0Snh1MUUtVEhreTNDMlRPS3c2UTdGVW1haE9vUlNKcU1ZZ1lPR3Jyd05PVmYzOUhiWkFyVmUyMA?oc=5",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "d5fcf5570a",
+   "t": "eff",
+   "c": "",
+   "src": "Baidu AI Cloud",
+   "d": "2026-12-31",
+   "title": "Next-Gen LLM Performance Breakthroughs: Three Key Technical Directions Developers Care About Most",
+   "sum": "Baidu AI Cloud outlined three critical technical focus areas for developers optimizing next-generation large language model performance.",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5kVmhsd2xLTDY0dWZ3VEJZeVJCRTlDRjJhMjdPazNCQkdDZDNfRjB6QnJSU2lZVE5yN2Y3d3dWQldOSzdPZkZ3Wm1MQmNBQnVUdkprMEE2WQ?oc=5",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
   {
    "id": "906af0ccad",
    "t": "papers",
@@ -190,10 +346,11 @@
    "src": "Thurrott.com",
    "d": "2026-12-31",
    "title": "Google Says Attacker Stole Code From its Gemini 4 Hydrogen and Carbon Models",
-   "sum": "From Thurrott.com.",
+   "sum": "Google reported that an attacker stole source code related to its Gemini 4 Hydrogen and Carbon AI models.",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQc2NSM3RBSGl1RFVPb1hPVWRoRFZuamxhUDJiMnJJYkJ1MnRpM2txbnRDdW1QTXlHeDczVWNZMm00UGV3LXpjcHgydGxzYnF0elBKX2loc3dNQ2t4WGpuNUw0Y0JubDhxQzZ0NTFrX1psX21WbEhWZy1tZ1phWmtOZTRobFZVUDE1SHBHekl0ZGhKNldIN3FvT1M5ZzRQMlNiTENoXzR4TUtzcHNHV3FKY3hn?oc=5",
-   "wp": false,
-   "mp": false
+   "wp": true,
+   "mp": true,
+   "ai": true
   },
   {
    "id": "281e131a63",
@@ -202,10 +359,11 @@
    "src": "Baidu AI Cloud",
    "d": "2026-12-31",
    "title": "Anticipating Next-Gen LLMs: Technology Evolution and Developer Strategies",
-   "sum": "From Baidu AI Cloud.",
+   "sum": "Baidu AI Cloud detailed emerging architectural evolutions and developer deployment strategies for upcoming large language models.",
    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5CUlV0SkZJQzdEWGFMMWMyRDNyamFxUWtRZ18yOWp2RVNUbEVuVEhUb00xbDFSXzZkSFpNRnp3Y1Via1V0OWZyLU15QWZUVU45QmtBMFZ3OA?oc=5",
    "wp": false,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "b0345f98ec",
@@ -214,10 +372,11 @@
    "src": "Andro-News",
    "d": "2026-12-31",
    "title": "China’s Moore Threads Unveils 96 GB Gaming GPU MTT S180 - Andro-News",
-   "sum": "From Andro-News.",
+   "sum": "Chinese chipmaker Moore Threads unveiled the MTT S180, a gaming graphics card equipped with 96 gigabytes of memory.",
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOW1ZZEVXUXRsTnlfSk1YN2t0UTh6My00aXVHT0tsQ1RBQVhQYnBaMEJJZ1pWZmRrZERFTWpqTURFRnN6V2Z3Z1BpQTBNc3plblRNWndOTEM3NF94bFRRbVVqUm9IZU1rdXU3T1ZRUkstVzduV2RtcDNtb1VwYnRzbE8zQ2dWT0lC?oc=5",
    "wp": false,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "184320041a",
@@ -226,10 +385,11 @@
    "src": "Baidu AI Cloud",
    "d": "2026-12-31",
    "title": "Next-Gen LLM Breakthrough: Comprehensive Evolution in Speed, Capacity, and Cost Efficiency",
-   "sum": "From Baidu AI Cloud.",
+   "sum": "Baidu AI Cloud outlined performance, capacity, and cost optimizations driving next-generation large language model architectures.",
    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9IYkExSGNrOC1xbl9mMnVFYVNPWU5XUlBtRXlJcXE0d1oxYUsyb3RnSXlJZmJoU3FnV2JmQmhPTDduWExNbWVSUlQ3SVhqVi13NVk3VkdIUQ?oc=5",
    "wp": false,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "c36802bdff",
@@ -238,10 +398,11 @@
    "src": "Howl.Link",
    "d": "2026-12-31",
    "title": "Surgical AI Exodus: Why Clinicians Are Ditching Claude—and How to Harden Your 2027 LLM Stack + Video",
-   "sum": "From Howl.Link.",
+   "sum": "Howl.Link published guidance on securing clinical large language model stacks following reported clinician departures from Claude.",
    "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5GZ05BTldCdFJGZkx6TkVtSm43c1hJVzIxZ3d0bnVxX1p5eWI2WFFJTk4wTFd5UGtxblNF?oc=5",
    "wp": false,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "362689eb3e",
@@ -250,10 +411,11 @@
    "src": "explainx.ai",
    "d": "2026-12-31",
    "title": "SageMaker HyperPod Inference Recommendations: How It Works",
-   "sum": "From explainx.ai.",
+   "sum": "Explainx.ai published an overview explaining the operational mechanics of Amazon SageMaker HyperPod inference recommendations.",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSmJVbGdkY1I3U0RGOTZ3OFpZTWFYMjRSQVZBOFZVUXJiU242bjI4WWlCRG9GTkhFTmhjekRlWV9YSm02LUJOREZMUUtkR3FKQkxUUF9PTmxZamtNR2xGbDNKdm9DV2luN2JNQ2MyMVBiS3dhUVRZREdLd2V0b1FyWUJZcUdVclEzaFlpbE15X21qRTl1VXlBVFREWXF1YlBWZ2hFZ2FzMGJPUUV5clp0eHJ5WEJpVy1uN1lrRmtUTTk?oc=5",
    "wp": false,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "646d85d62d",
@@ -262,10 +424,11 @@
    "src": "Baidu AI Cloud",
    "d": "2026-12-31",
    "title": "The Economics of Affordable Large Language Models: Decoding Cost Structures and Optimization Strategies",
-   "sum": "From Baidu AI Cloud.",
+   "sum": "Baidu AI Cloud analyzed cost drivers and optimization methods for reducing the expense of deploying large language models.",
    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1CbVZEalh6ajB1TmNxVTdIT3ZfY1pKS0pRTTd6X2phWV91T3RwVGowX3RnbE01ODdRZmF3VHZTbkVtd21CUEh5WUNCVVR0b1ZCX1ZhVkhCYw?oc=5",
    "wp": false,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "b12d0e0e07",
@@ -274,10 +437,24 @@
    "src": "Baidu AI Cloud",
    "d": "2026-12-31",
    "title": "DeepSeek V4.1 Flash: Architectural Innovations and Deployment Strategies for Ultra-Long Context LLMs",
-   "sum": "From Baidu AI Cloud.",
+   "sum": "Baidu AI Cloud detailed the architectural design and deployment methods for DeepSeek V4.1 Flash targeting ultra-long context windows.",
    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5OVjNPcGtPMkFXN3ZzRmhvYXBFbEJOS1F5Q0Q0aS1oeDdBSVhMaUUwc1hXZ19Xam1MU1gtU1FtNTI2NXA3UmFwSm1nYVZUVDlmdVBORGNNYw?oc=5",
-   "wp": false,
-   "mp": false
+   "wp": true,
+   "mp": true,
+   "ai": true
+  },
+  {
+   "id": "5ad9c8e16b",
+   "t": "impl",
+   "c": "",
+   "src": "Hugging Face",
+   "d": "2026-12-30",
+   "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+   "sum": "Hugging Face introduced Agentic Resource Discovery 1.0 and Banyan to connect autonomous AI agents with open data sources.",
+   "url": "https://huggingface.co/blog/agentic-resource-discovery",
+   "wp": true,
+   "mp": false,
+   "ai": true
   },
   {
    "id": "b7fe16de3a",
@@ -390,10 +567,11 @@
    "src": "Emergent",
    "d": "2026-12-30",
    "title": "Alibaba Releases Qwen-Image-3.5 for Long Image Edit Chains",
-   "sum": "From Emergent.",
+   "sum": "Alibaba released Qwen-Image-3.5, a model designed to maintain coherence across extended image editing chains.",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBaM0RyTHRqeFhNa2VPQWxxZFZ5LWFLMDN1Q1ZNMkpuSUVfMWxpU1JNQThGRE15Y1BKSk5Bdm5JYnM1WVRMYmRjdkpqSjJtMEUtX3N1YTl0aHRraTh0WUdSTHQ2Z3JKNW8?oc=5",
-   "wp": false,
-   "mp": false
+   "wp": true,
+   "mp": false,
+   "ai": true
   },
   {
    "id": "66b8dd08a9",
@@ -402,10 +580,11 @@
    "src": "Emergent",
    "d": "2026-12-30",
    "title": "MemGist Paper Reports 38% Lower Latency at 128K Context",
-   "sum": "From Emergent.",
+   "sum": "A research paper on MemGist reports a 38 percent reduction in inference latency across 128K context window lengths.",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBNZTdxMXlQcWl4Mm4xQ2RyTXpLNzZkbFQ1TWRNaUtDXzJES3o4Y0VWRVZCazJDUFo2aWZGX0Fsa0FQSndrVGUxNDNXcnVpcGVaOEdwblJRSFlTY2JYNE9jZldhX05YRW1ybGZHSE02LUtoNXc?oc=5",
-   "wp": false,
-   "mp": false
+   "wp": true,
+   "mp": false,
+   "ai": true
   },
   {
    "id": "b95a69c10e",
@@ -414,10 +593,11 @@
    "src": "Amazon Web Services",
    "d": "2026-12-30",
    "title": "Amazon ElastiCache re:Invent 2026 recap",
-   "sum": "From Amazon Web Services.",
+   "sum": "Amazon Web Services published a recap of Amazon ElastiCache announcements and updates from re:Invent 2026.",
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSDNNbEJEcnlUa19QdTVQM185SVFmZ1dtZTE1ZllKT2xlaENPT3JKS1Naek9HTS1hcE9hdUFDMmM2czZBYlFjTGJ2d1B4VkMzMXpJaTZ1S2FPTm5mTGtlWlR5M0FmX05XWHpFYUZMMzItcDB0YUtYZkJRZ25GcUNjQ3lqRQ?oc=5",
    "wp": false,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "0394d033f4",
@@ -426,10 +606,11 @@
    "src": "Electrek",
    "d": "2026-12-30",
    "title": "Tesla lost access to Claude after SpaceX used it to train Grok: report",
-   "sum": "From Electrek.",
+   "sum": "Reports indicate Tesla lost access to Claude after SpaceX reportedly utilized the model to train xAI's Grok.",
    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9fc0xQTFVhZ2c1M2FWQ3FNVFBVV3NObS1MazJyUW9VenlEM09wbGpBbmlWbVBMTVN4ZUpoSWRVaF8zZEdvR2R3a0dRTkw1bzV2MHRCMXA4Rm9Oa244YWlnUllYTnR3Si1fMExSLWJPcWR3VmphNjNYUXpadjc?oc=5",
    "wp": true,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "2fcc109cc9",
@@ -438,10 +619,11 @@
    "src": "The Next Web",
    "d": "2026-12-30",
    "title": "Musk on Claude at SpaceX: ‘They did not cut us off, I cut them off’",
-   "sum": "From The Next Web.",
+   "sum": "Elon Musk stated that he proactively terminated SpaceX's Claude access rather than being cut off by Anthropic.",
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMnRFZGZyU2wzeFlMR3MyMzY0dTMtMlhkRExaQi1WaGRwVnFUU2dvbzUxTExDUi1EUHJ4bDNJV1NPVjZQOTRoSG1uYmFVRjlFNHMzRzhpdWtMZGZtM3ZIOUxHMW44TFlkZEJPWk5hT0RJbGVlemNJaUtuclBrTGVGeWUwUko?oc=5",
    "wp": true,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "98ff99f858",
@@ -897,6 +1079,32 @@
    "sum": "vLLM-Omni introduced a Cloud TPU backend supporting image and video generation models like FLUX, Qwen-Image, Wan, and LTX-2 on TPU v7x.",
    "url": "https://vllm.ai/blog/2026-12-30-vllm-omni-torchtpu",
    "wp": true,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "9ce6db6ab3",
+   "t": "papers",
+   "c": "",
+   "src": "HF Papers",
+   "d": "2026-12-29",
+   "title": "ByteHand: How Many Bytes Do We Need for 2D Hand Pose Estimation?",
+   "sum": "ByteHand evaluates the minimal byte storage necessary for 2D hand pose estimation on memory-constrained wearable devices.",
+   "url": "https://huggingface.co/papers/2612.47693",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "87229fe78c",
+   "t": "papers",
+   "c": "",
+   "src": "HF Papers",
+   "d": "2026-12-29",
+   "title": "Asking or Confirming? How People and Simulated Users Answer AI Agents' Clarifying Questions",
+   "sum": "A research paper analyzes how human and simulated users respond to clarifying multiple-choice questions generated by LLM agents.",
+   "url": "https://huggingface.co/papers/2612.49042",
+   "wp": false,
    "mp": false,
    "ai": true
   },
@@ -6883,6 +7091,19 @@
    "mp": false
   },
   {
+   "id": "c841daa9e2",
+   "t": "papers",
+   "c": "",
+   "src": "HF Papers",
+   "d": "2026-12-21",
+   "title": "pyKMC: A modular framework for adaptive kinetic Monte Carlo",
+   "sum": "Researchers introduced pyKMC, a modular framework using adaptive kinetic Monte Carlo to simulate thermally activated atomistic processes beyond molecular dynamics timescales.",
+   "url": "https://huggingface.co/papers/2612.36047",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
+  {
    "id": "0799831a79",
    "t": "papers",
    "c": "",
@@ -8052,6 +8273,19 @@
    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB3ZFV3X2ZIYlhEelJ4VHdOVkZYdExtaUNObU9CTzdqd1hkWkJ4QmhiRi1PMmc4UDlvc0tMeFBJZi1GbENBTTNLZEpNVENCRHJYLUFmSFc1dElUQW4yVkt6SlNFQmpSSEgtNGM1RVFHbFhoY3FFUHlr?oc=5",
    "wp": true,
    "mp": true,
+   "ai": true
+  },
+  {
+   "id": "ffc29f6d67",
+   "t": "papers",
+   "c": "",
+   "src": "HF Papers",
+   "d": "2026-12-20",
+   "title": "A Scale-Normalized Riemannian Descriptor Metric for Potential Energy Surface Exploration",
+   "sum": "A study presents a scale-normalized Riemannian descriptor metric to balance coordinate weighting during potential energy surface exploration and saddle point searches.",
+   "url": "https://huggingface.co/papers/2612.33914",
+   "wp": false,
+   "mp": false,
    "ai": true
   },
   {
