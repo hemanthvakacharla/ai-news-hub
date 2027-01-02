@@ -1,6 +1,19 @@
 {
- "updated": "2027-01-01T17:51:42Z",
+ "updated": "2027-01-02T00:26:46Z",
  "items": [
+  {
+   "id": "141e9de572",
+   "t": "industry",
+   "c": "tc",
+   "src": "TechCrunch",
+   "d": "2027-01-01",
+   "title": "How to regain control of your feed if you’re sticking with social media",
+   "sum": "TechCrunch outlines practical steps users can take to customize and regain control over their social media feeds.",
+   "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
   {
    "id": "c2424227db",
    "t": "anthropic",
@@ -203,10 +216,11 @@
    "src": "AI Weekly",
    "d": "2027-01-01",
    "title": "HK PolyU's ReClassic Runs Medical Segmentation in 15-32ms on CPU",
-   "sum": "From AI Weekly.",
+   "sum": "Hong Kong Polytechnic University researchers developed ReClassic, a medical image segmentation model that runs in 15 to 32 milliseconds on CPUs.",
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQmhLamU2eWxQcmNYb09meEhFS1ZrQWlxZF9aUmdZaDMtMjdtS0hPbENrN3I2OFF2eE5HMVc2MEdiRXhNaG9yY2dHZ2NCZHJEMzl0emx6aGRKNnl4dGFIOEZ4VXpuYVZ5V3JwMEpGUDhvQS00SlFZcEJ1N2QwdHMxNVRWNUx5MEhERGZYMG9QWGJ6Zkt1?oc=5",
-   "wp": false,
-   "mp": false
+   "wp": true,
+   "mp": false,
+   "ai": true
   },
   {
    "id": "863346cc22",
@@ -937,6 +951,19 @@
    "ai": true
   },
   {
+   "id": "b36c773d41",
+   "t": "papers",
+   "c": "",
+   "src": "HF Papers",
+   "d": "2026-12-30",
+   "title": "ABForge: Advancing Experimental Reasoning in LLMs from Verification Targets to Controlled Ablation Design",
+   "sum": "ABForge introduces a framework enabling language models to design and execute controlled ablation studies to verify research hypotheses.",
+   "url": "https://huggingface.co/papers/2612.49973",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
+  {
    "id": "cabd9cbb4f",
    "t": "papers",
    "c": "",
@@ -1281,10 +1308,11 @@
    "src": "The New York Times",
    "d": "2026-12-30",
    "title": "How Elon Musk Copied Anthropic’s A.I. and Got Caught",
-   "sum": "From The New York Times.",
+   "sum": "The New York Times reported that Elon Musk's team used Anthropic's AI to train Grok before the activity was detected.",
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTHo3ZEZ5dGFTVEI4Vy04RlozYVltcTlqUW9Da0p1TnBpVUw3TldYb3VhTzc0bEdQaWYzNy1CZmNGZHJoczJNclNkbGk5OExScXJTZ0J6LXZlYmVRdGR3SFplOHZaWXZRSy12NTVLdDBTWl8xbU4zb2t0YVh5ajctS3NwejRoSDhFa3RPT1Q2blM?oc=5",
    "wp": true,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "05de27b2f0",
@@ -1293,10 +1321,11 @@
    "src": "CNBC",
    "d": "2026-12-30",
    "title": "Claude Desktop privacy backlash tests Anthropic’s safety pitch",
-   "sum": "From CNBC.",
+   "sum": "Anthropic faces scrutiny over privacy settings in its Claude Desktop application, challenging its safety-first market positioning.",
    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA1UDNNV2FyQXFsblQyQkp1TWRDNzk3TWMwejdkQTE4NTV5VUdocXA3RmI3Zm40SlZmQndGM0pzU3llejNueFdqTm5JazRBWFh3UEU5YW90bUw4UnNhbjJrcjN5aTdFY3ExWkJjVGhJeE9aNnZieGZ2a3pR0gF_QVVfeXFMTlczd1BydEMxNl9NU0JkOHU2al83RmVlNXFVNUJCTnAzcDdzaU9UWWpMdEo1ZTloMlh0UUg5MHdnTGxDeXdRWlREbU40d1p3Z0JoQlgydWxLdlhHQzNGQXYwWV93Q25ISGhEeGE0Uk5MS0QzOUpROXAzZ1RsUEpuMA?oc=5",
    "wp": true,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "e7f955287f",
@@ -1305,10 +1334,11 @@
    "src": "Barron's",
    "d": "2026-12-30",
    "title": "SpaceX Reportedly Used Claude to Train Grok. Its Anthropic Deal Is Now Awkward.",
-   "sum": "From Barron's.",
+   "sum": "Reports indicate SpaceX utilized Anthropic's Claude to train its Grok model, creating tension in their existing business relationship.",
    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQeEFoV3VsWTRNRmpjeXUzVEpQRHBkZjhoT2EzYm9HQU1pdVJoc1hDcEhTVTdiVlo5YVBSaUc5emhDQnNsT19vVWVxNFZOdlEwRjhPaEdGU0ZVR2ZObVloWklmVjRxRkdKMF9xajRMeDZPdXA0NlVpRjVvazM4bXRNdkgzNFR2dw?oc=5",
    "wp": true,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "8c15391ce8",
@@ -1317,10 +1347,11 @@
    "src": "Yahoo Finance",
    "d": "2026-12-30",
    "title": "SpaceX stopped using Anthropic's AI to train Grok after getting caught, NYT reports",
-   "sum": "From Yahoo Finance.",
+   "sum": "SpaceX stopped using Anthropic's AI models to train Grok after being detected, according to a report by The New York Times.",
    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNYkVObThZazRSTzI4YmYyY2ZhdmI0Ny1OS2QtMlF4MWthRXYyMXJ1SlZPU2llU3pXc05waGhaOXhSRURSUzhRTjh0SXdaYk15SFFPSFhKN2RTa1E1YTZYakJvSlpmZ19FN3FfeVgzcmUxaVRCY01temRnNUg1U0VJb2xUWEstZ3RhaHFqRUU4NHhZS09ncElWal9ycExuVVRVejNBUURVTUNsU2tyZUtTYXVwajQ3VnNMNzl3cUVtTUd4bFY2YkhiTmpVTU9vZ1BOcUxtZmhURWU?oc=5",
    "wp": true,
-   "mp": false
+   "mp": true,
+   "ai": true
   },
   {
    "id": "581bfdcf3e",
@@ -1329,10 +1360,11 @@
    "src": "Reuters",
    "d": "2026-12-30",
    "title": "Musk says he cut off Anthropic at SpaceX, Tesla over 'tainted data' dispute",
-   "sum": "From Reuters.",
+   "sum": "Elon Musk claimed he terminated Anthropic's access at SpaceX and Tesla following a dispute over alleged data contamination.",
    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPOGU0OFkwd29QRjd0blh2REdMOC1sZGItYWcyeU02NlZ3OEdWaHZIbU9DOUE3ZzZSa3k1Tm9EdGMtUm9JLVdiTDhVaE1IazFWc001WnJ5enl5c3V4ZnhpX2FHQmlFanJyc1NwaXpabVVMV3dIcWplRmdZemdxWmlUTUtKaXNxanFhMDhSMEdfRjF5WjVMRXhaYTgyOEQ1ZmxucVg1UHNGWHNuNXhCWkx0NS04VHVzNzRSYWlEN2J4SWUwU3Bw?oc=5",
    "wp": true,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "73185281dd",
@@ -1341,10 +1373,11 @@
    "src": "AppleInsider",
    "d": "2026-12-30",
    "title": "Update your Claude install to kill Anthropic's data theft",
-   "sum": "From AppleInsider.",
+   "sum": "AppleInsider recommends users update their Claude desktop software to mitigate recently reported data-handling concerns.",
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNeVFvOHRPLVZmNW02WENuNUMxU21lc3JaR0R4MXdOUTc4QkJSR0ZSdmhuWEo0b1NWMUxVazJ5bXBtVUZ0M2pzdUlxTHhXX3RFd3VpTnRVVGJsd0ZuSUVmUVJZdlVfS2JnazZINGg3Y2lVLTRydENIQlhBeTdwbVI2bVl2WkxLT3ZxZXBjS3REMEhTSHJRMUJmTnpSdzJYcmFJ?oc=5",
    "wp": true,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "61db0e186a",
@@ -1353,10 +1386,11 @@
    "src": "Forbes",
    "d": "2026-12-30",
    "title": "Elon Musk’s SpaceX Caught Using Rival AI Models to Train Grok, Report Says",
-   "sum": "From Forbes.",
+   "sum": "Reports revealed that SpaceX used rival artificial intelligence models, including Anthropic's Claude, to help train Grok.",
    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPSjl5UWlQWExJTEhIOHJCM09CbnVydE9TYUY4dnhkSWNWcDB2WHA0OW1fZG1JUTgwSzdJQzdTakxueTRxM2g2bHRIOVlvZ1BubUpWSVFwOG5xWWQ0TUJCMWZISGlVUjRNVXJqS3pISVUxanlFdnJ5V2VKUFZHZldXNTQ0YmZtbG40MTQ4S0NpM280aFpXSWRpOV9VTDBRMTJsamNTRmI2VXQxTWd6VUdjLXFJX0ZaT0VqMGRVNk5IaEJMZEYwTm5xOVZyd1B2Zw?oc=5",
    "wp": true,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "957ca86852",
@@ -1365,10 +1399,11 @@
    "src": "MarketWatch",
    "d": "2026-12-30",
    "title": "Palantir deepens U.S. defense ties, with Pentagon AI revenue set to double in 2027, analyst says",
-   "sum": "From MarketWatch.",
+   "sum": "MarketWatch reports that Palantir is expanding defense contracts, with analysts projecting its Pentagon AI revenue may double by 2027.",
    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQODNGTWx2VkpWaGM2UllTcy1GQ0x4bGkwXzh1anJYeHBPaldHSHdFeTRaOXhSQjdLTHNaeE54WXh1QlNFdkdKTHNzQml3bllwdEp2dG1mbU9XU1Eza3NtT3lqMmZGQmw4VVRHYUJwVG8yOEVpRWVHMTc1OTcxeGlhUkpuTXdYdU95Rko4LVUxWFJzR19XcVdpZlN2c1JvbU84U1l5SlZwejFlbG1NVmdVRjJUREZMY1ZhN0o5Sm1NLUJPeDVQYUFJX1dxRFhFOGhGQ2c?oc=5",
    "wp": true,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "d870efed32",
@@ -1377,10 +1412,11 @@
    "src": "The Motley Fool",
    "d": "2026-12-30",
    "title": "After the Rally, I'd Buy This Artificial Intelligence (AI) Stock and Hold It Forever",
-   "sum": "From The Motley Fool.",
+   "sum": "The Motley Fool discusses long-term investment prospects for top artificial intelligence stocks following recent market rallies.",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxORkp0Z015Vl9pOXJQR1ZPS3poaVg4aXl0MTFOeHhpd29VRDFKbElXNXlJcGtVdE9xa3ZNcS1MX3JJYlFQTFVnWVliQTFjZnNGNjZzeDdyZERiLUs5RVRmeDJDdUNwaDFmN0tLS2JpSEcyWmlqWUUzWXhyVV9fZDJoX2dmV1hlSFhIQjJTcWtWQU5iUGplTEo3WWhoQ3BiVVoxb25ZVHRNWUcxUGg5c2IyemtQVmdYdXA4WTNlSjJFcDg?oc=5",
    "wp": true,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "7122c6302b",
@@ -1389,10 +1425,11 @@
    "src": "Nasdaq",
    "d": "2026-12-30",
    "title": "Prediction: This Will Be Palantir's Stock Price at the End of 2027",
-   "sum": "From Nasdaq.",
+   "sum": "Nasdaq outlines long-term stock price predictions for Palantir through the end of 2027.",
    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVWNkRG9LMkc1RmNMLTZieGdSY1lQbDJDSmRUWUNkeVozcndoR0VqM3hSamhoOFljbWlYc0ZwTkR0VVdiSDlmby03cG5YT0o4T25HQlNEQnFqWGFHeXQ4MEczdU45SzVRV1JQUmNsLUFyZ2E2dldWWVpZNHhXT2d1SGNWWmJKRWQ2T0dJ?oc=5",
    "wp": true,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "5a06b9e81e",
@@ -1401,10 +1438,11 @@
    "src": "Barchart.com",
    "d": "2026-12-30",
    "title": "Palantir CEO Alex Karp Warns the AI Boom Could Spark a Backlash if Only Billionaires Get Rich. What It Means for PLTR Stock.",
-   "sum": "From Barchart.com.",
+   "sum": "Palantir CEO Alex Karp warned that the AI boom could face public backlash if economic benefits accrue only to billionaires.",
    "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPd0lpTkRjY2UtSFkwRDRUYnJDNDlTOGtyOGY3NU9Lc3I5Q0VpSHhMeF90eDBzOUlJbm51NmltM2c1R1VHOWhFWW5TZjdOc2VDb3NOUXByRFg3aUctTjE0SHkxelFhaGZSdFNVMV9CUkduSUNaM00yR3dvRF9zMXBwT0xxdllpZjluVDhfamQ3dkhNTkNnQndidE1GalRJWmxMaUY5V3Byd2dtbV95M1B2Qk8tQzUwTS1JcFFibXRfcEw2SDd0Y2hMMkdRWFp6M2dTUUdTZ0NTeVJIaWpxbHQ1TkRFTVNXMy13VXlkZjZUeEJ2b1VaMjg0cTBn?oc=5",
    "wp": true,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "c93ec83399",
@@ -1413,10 +1451,11 @@
    "src": "Invezz",
    "d": "2026-12-30",
    "title": "Where Palantir stock sits amidst rising AI cybersecurity risks",
-   "sum": "From Invezz.",
+   "sum": "Invezz evaluates Palantir's stock valuation against rising artificial intelligence cybersecurity risks.",
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNOTBsTFhwR0pMNHBkcDAyeURtMkxoZEpieWJCaTJyOF9XdEFaeUxPaDRGRFJZekkxX1dUS2tYdUhaNVNGdnViaFVHdXA4aGdEZ3QwcjZZM2ZBN0x2QkZETl9jcmJYdjJCLXFBWkQxSW9tQTlDM0FPcjhwckZZVUdFR1A4N1NISEFQSWFhY0hiZUEzOHB5bmZJNlFsZHhGNTg?oc=5",
    "wp": true,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "b4ab8a5079",
@@ -1425,10 +1464,11 @@
    "src": "CNBC TV18",
    "d": "2026-12-30",
    "title": "Palantir stock hits record high above $216 as AI, cybersecurity stocks outperform Wall Street",
-   "sum": "From CNBC TV18.",
+   "sum": "Palantir shares hit a record high above $216 amid broad rallies in enterprise AI and cybersecurity equities.",
    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQMWdrTjQ5LXM3ZHBGcHl6cEZ6aFU3REZKd19kVDY3QmlaVHNaWG5MczlZS1VsS0p3RmNId0Rfdl8xRWN2V01WVTI5Rl95OGlSWm5vT1prYU16WWlUekpoYlNqeWFmeGxmRjd2bEN5MjNDLW5JYTI2OUFNcWVLNFEyWHZlajBpbzFTdTlKcmVwU0JXNUhjTjRiSE9XOU16RWpmT2hLYmdndjZaeDBoS1RzUGU2c1VjQ3FnTXJTZ0ZOS2dvT3JJNlI5MkxSTHVBXy16RUHSAdcBQVVfeXFMTVhzbnE1Qy0yNzREUXd3aExUelpQb29VRUM3MEtMV0RzUFZ3SlpFOHAyS2JhQW1lZGpsN2RZM1U3dnZfcDJabVI1aFF0N294U21TZzNVS0llcVY5ZU1JemRWd1RFeWhmN3lfazhGX1FkaFRJNnJyZHMtSmVQcnhfODhDT1VmbENWR2FVSkJ6R1hnV1ZndlRCZ1k0ZWNTVE9HeTBqcnhSZVRXVERCODNpdXdKSm1ja2pSS2VJVHFIbHp0VzBQTE1aYU1DRnFsN21mclNMcFk2bFk?oc=5",
    "wp": true,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "993f5aa0a5",
@@ -1437,10 +1477,11 @@
    "src": "Howl.Link",
    "d": "2026-12-30",
    "title": "Palantir up 3%, hits new record high",
-   "sum": "From Howl.Link.",
+   "sum": "Palantir stock rose 3 percent to achieve a new record high during market trading.",
    "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE56bmJMSHg0dlY5dHZjVENObzBlLVVQeHozci1UaS16bkw3YUNwYkZFU0FpSWFndXZqZXV3?oc=5",
    "wp": true,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "f53453fd24",
@@ -1449,10 +1490,11 @@
    "src": "Seeking Alpha",
    "d": "2026-12-30",
    "title": "Microsoft, Palantir, Apple, CrowdStrike and Amazon are Dan Ives’ top tech picks for 2027 (MSFT)",
-   "sum": "From Seeking Alpha.",
+   "sum": "Analyst Dan Ives named Microsoft, Palantir, Apple, CrowdStrike, and Amazon as his top technology stock picks for 2027.",
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOaFdWTHpoeUdhQ0hBZDFLLWV2VXZkRnpCYTF6UG5aMTlpSjN0N3QyWDJrRUpMZlBrd3hDWkpHWXI3VzExX3RQWjJzdHZaNlhLbF9iTWlfNTR2NnhqRmZjekJLWXNPOVBQUDNxMWN2WjZRNnVwUTV1VzZFQXpaTkpub0hIQ1NLd1FkOTdVd3F2bEcwdWV2aF9CV1kzTld1TEZjRktLRUczQlJJUVE4aEM5cG9oTGtNblB6VDFMVDF3TQ?oc=5",
    "wp": true,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "b796b82e28",
@@ -1461,10 +1503,11 @@
    "src": "Reuters",
    "d": "2026-12-30",
    "title": "What we know about the hack that hit Google's AI models",
-   "sum": "From Reuters.",
+   "sum": "Reuters details the scope and ongoing investigation into a recent cyberattack that targeted Google's AI infrastructure.",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWTdaVmd4RzI4R0ZPQkZrenJlenlXRllCVndsVmE3ZEVGMEU4MERQTzBJRkZLM280SENmbUctS2FBT1dlRDdqY0JpbmtmLWhDaFZjYjFlcWt3QU8wa2hYVktfdlAzcC1Cb3FpcE5YaHJXRUtLNzVLUUpJQ3FtbDJ0WGtMckJkejUwQVNUXzFkOXdtSlN1QndGV09pdw?oc=5",
    "wp": false,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "b233b46ac2",
@@ -1473,10 +1516,11 @@
    "src": "PBS",
    "d": "2026-12-30",
    "title": "Google says hacker stole Gemini 4 AI code in Christmas intrusion",
-   "sum": "From PBS.",
+   "sum": "Google announced that an unauthorized intruder stole code related to Gemini AI models during a cyberattack over Christmas.",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdmRUOXVYV2QzaldiYk9feC1LcHFUVTFXTElfYk5PV3pBVzhvb2NWOFVhX2dXZWQxUjFsREprUnVyemJpX1BtM0xIbVMzV2dzOE95eWwtdnRESGNkY2NRTk55dVpnQkZRbjdVeHpYQmpIVG1PVjJ0Nkkwb3Y3bjZ5QjREZlIyTVZUUzA4SEtWMHc4Vklrdnp4NDJZWC1Ib2N4YWc?oc=5",
    "wp": true,
-   "mp": false
+   "mp": true,
+   "ai": true
   },
   {
    "id": "f6c7597f6d",
@@ -1485,10 +1529,11 @@
    "src": "Al Jazeera",
    "d": "2026-12-30",
    "title": "Google says hackers stole code from Gemini AI models",
-   "sum": "From Al Jazeera.",
+   "sum": "Google confirmed that hackers successfully stole internal code associated with its Gemini artificial intelligence models.",
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPV1kxbGtxWVZDTm1mMUJGb2lOTmkxTjBHODRRYUlnN0VnUVJZZWMzUUNnQ0MybGZrVXcwWXZHN3NMOXctVE85dmIwNjJCREwyLXNFNkR6bWNBazQzNy1hcXhkSWRFN3VMbUZ1c3pmNjFwbU9DZDVHLWxHU2tZVFNkTG53VjMzdVhlUEdrekxKYmdiZ0tONEN6a2RCaW5EZ9IBowFBVV95cUxNZ1VUSWhoSmdzRkVKLWVVb3QtcjZ4bXdBSnVUNENKdExqZTAyTnA4ai0wM0lYNXVtYmlfUXQxR25LUHIzSERqSURaNnpNdC0yVGlSamJKenNMOE1LSFJwT1g5LXlJX3hONVIwaHFjeUQ2MjF0Y19oM1RoeS13SDA0aXhCTFV4X0VOREp6dTIxU0ZlTXpzejFVanN5WTZibkFjVUZ3?oc=5",
    "wp": true,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "1a81db235c",
@@ -1497,10 +1542,11 @@
    "src": "AP News",
    "d": "2026-12-30",
    "title": "Hacker stole Gemini 4 AI code in Christmas intrusion, Google says",
-   "sum": "From AP News.",
+   "sum": "An unauthorized party stole Gemini 4 AI code during a Christmas intrusion into Google systems, the company confirmed.",
    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcmV5d2pJV2gxNTBtYUs0cmwxUGhKUndwemdzMy1ob1ZDQ0hMTUhaUzNrNzNUdVh6aWNBZHBxYXEzTUM4elk3QnNoTVYzRWpvWHJNYmw5OGZFMUtuY0VPdE1oTENsenl5LTdsNUpYSmlVWlM2SE1UMkNwdkdNVnExSTdSNnhGYVU?oc=5",
    "wp": true,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "330bced77f",
@@ -1509,10 +1555,11 @@
    "src": "Mashable",
    "d": "2026-12-30",
    "title": "Google hacked: Code stolen from two Gemini models",
-   "sum": "From Mashable.",
+   "sum": "A security breach at Google resulted in the theft of underlying code for two Gemini models.",
    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB6dkpWNGtiYjBBaXd4WTJnbjVQU1BfNGw3bUoxbEJZS3FVcVpGUDctRW9kTEJKVnE4Q2NwWldTaU8yRTlwOHVSbDdkUnBWUFNhRkRPNnUxYw?oc=5",
    "wp": true,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "9bcab24696",
@@ -1521,10 +1568,11 @@
    "src": "Fortune",
    "d": "2026-12-30",
    "title": "‘Code’ for powerful Google Gemini AI models stolen in Christmas cyberattack",
-   "sum": "From Fortune.",
+   "sum": "Attackers stole proprietary code for Google's Gemini artificial intelligence models during a security breach over Christmas.",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQb1A5dG05bzVCRDZ5VFdwT0IwRnQxX0w4MFRBWUxmLW1JZk5Tb19Jbm80R183UWRjQW1VTFEwbE54UEZlMnNJYzRFSzdqTXc4Yi0yVXd6T0d5OE1qN2dsZDNQT3ZaajhFN0VOSXpldlpxTFJvQTRBZUllM2pIZTREbEhrWWJWc0EyWk1WLXI1c2x1QzJzenF3SE01TnllOW9KRDc4TDdyZ2s?oc=5",
    "wp": true,
-   "mp": false
+   "mp": false,
+   "ai": true
   },
   {
    "id": "c2b1c9f429",
@@ -1533,10 +1581,11 @@
    "src": "CNBC",
    "d": "2026-12-30",
    "title": "Google says the Gemini hack was material. It hasn’t said why",
-   "sum": "From CNBC.",
+   "sum": "Google disclosed that the recent Gemini code intrusion was financially material but did not provide specific reasons.",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUnZtSzNpYjdRMEpVd0VTSjlKaGlxR2xzYjFJX1dQYXFnN1Nwcy04Q1BFaW9aZ2VDWkNkREJwSFNDZ3U1NG5aT3F3Z1VWMWRjLTd3TmFtdHJkeWVLMl9XM0JTblF4NEpaMm5zQlpTQUNSQVNwWVNjU0l5VWppR2FPc29qY2xmbEFmdFpLcHlUdzNlWGRWU0JYWnFQb9IBoAFBVV95cUxPMVktdUdyS2RUbG9USjlUMDd5SW9hd1o0My0zZ2NscUN2bVBGLWdic2VTekJFbnp6aE9zVnBaSHozM1U0YjBPdXc2Z1JJbFJpeExGNTRMa2xZRUdqSFhCNGdjajJCMUlkNWdyYnE1ZGFoV0phX0trd2lqaHhMaUlCNDNITi12VUFqanYwZWdWZEhia1drMm1tdm5MQTh2c3gw?oc=5",
-   "wp": false,
-   "mp": false
+   "wp": true,
+   "mp": false,
+   "ai": true
   },
   {
    "id": "783c892eac",
@@ -1632,6 +1681,45 @@
    "sum": "vLLM-Omni introduced a Cloud TPU backend supporting image and video generation models like FLUX, Qwen-Image, Wan, and LTX-2 on TPU v7x.",
    "url": "https://vllm.ai/blog/2026-12-30-vllm-omni-torchtpu",
    "wp": true,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "6e6461c998",
+   "t": "papers",
+   "c": "",
+   "src": "HF Papers",
+   "d": "2026-12-29",
+   "title": "MatDuet: Agentic Procedural Material Extraction from Generative Video Models",
+   "sum": "Researchers introduced MatDuet, an agentic framework that extracts editable procedural materials from generative video models.",
+   "url": "https://huggingface.co/papers/2612.49288",
+   "wp": false,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "0b18a39124",
+   "t": "papers",
+   "c": "",
+   "src": "HF Papers",
+   "d": "2026-12-29",
+   "title": "Remembering Can Cause Forgetting, and Should: Retrieval-Induced Inhibition Against Proactive Interference in LLMs",
+   "sum": "A study presents retrieval-induced inhibition to help language models suppress outdated facts and resolve proactive interference when information changes.",
+   "url": "https://huggingface.co/papers/2612.48018",
+   "wp": true,
+   "mp": false,
+   "ai": true
+  },
+  {
+   "id": "52f4079584",
+   "t": "papers",
+   "c": "",
+   "src": "HF Papers",
+   "d": "2026-12-29",
+   "title": "ReconViaGen-Agent: Enhancing Open-Weight VLMs for Editable Scene Reconstruction",
+   "sum": "ReconViaGen-Agent enhances open-weight vision-language models to reconstruct indoor scenes as editable, executable programs with adjustable objects and materials.",
+   "url": "https://huggingface.co/papers/2612.48539",
+   "wp": false,
    "mp": false,
    "ai": true
   },
@@ -5018,6 +5106,19 @@
    "ai": true
   },
   {
+   "id": "f7a8acb4eb",
+   "t": "papers",
+   "c": "",
+   "src": "HF Papers",
+   "d": "2026-12-24",
+   "title": "ACGaussian: Atlas-Compressed Object Semantics for 3D Gaussian Splatting",
+   "sum": "ACGaussian compresses semantic feature representations in 3D Gaussian Splatting using an atlas structure to significantly reduce storage requirements.",
+   "url": "https://huggingface.co/papers/2612.41929",
+   "wp": true,
+   "mp": false,
+   "ai": true
+  },
+  {
    "id": "e7f25dac00",
    "t": "papers",
    "c": "",
@@ -6685,6 +6786,19 @@
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQ3RqUXNLamJ0cWxqdEhJN1d5ZzltN3d3a2ZObDFtTno2QXpoRlJuQkhoTkJ0SkRKRUxvVXRpaEpLd3U4R3IyaWNiM3lNRVFXdDJYQ0ItazdoNzljTmhOaV9mZ2FQSG5IWVpMSXpUVzJEb3NRVnVWMFdPUktIc3V6NHcxV3ctM0NMcnFoYkZDWHB6WG9s?oc=5",
    "wp": true,
    "mp": false
+  },
+  {
+   "id": "19ea3914a6",
+   "t": "papers",
+   "c": "",
+   "src": "HF Papers",
+   "d": "2026-12-22",
+   "title": "MetaEnv: Learning to Build an Agent-Native World",
+   "sum": "MetaEnv proposes generating simulated, agent-native digital environments specifically tailored for the evaluation and operation of AI agents.",
+   "url": "https://huggingface.co/papers/2612.39189",
+   "wp": false,
+   "mp": false,
+   "ai": true
   },
   {
    "id": "5f0bafc670",
@@ -34071,959 +34185,6 @@
    "title": "Anthropic extends free Claude for Teachers access for U.S. K-12 educators to July 2028",
    "sum": "From EdTech Innovation Hub.",
    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQmZnN2ZxMUs1MndOUy1XS2dEMDVIUzJJSE1QaDZoV0ZVWk50QUctYmJhbTA3a3ItamZsNGU5N0VxRXJWM0Z6dkZOdEZPZ2pJY21LVEVwaTVOMU9YcEM5OXUwSHhxRkswOXhTTjFJd1NkSmQ0Z0JrTFA0a3ppM2tJYUxKakhBcWpNY24wRm5COUFFNkg0YllCSVV0UzlxaXJ4bmFjaEsyZzlOVGxDSmpIU3ZwRklkZHlnOVE3NThGUTFKTE0?oc=5",
-   "wp": true,
-   "mp": false
-  },
-  {
-   "id": "8b0327eb0a",
-   "t": "papers",
-   "c": "",
-   "src": "HF Papers",
-   "d": "2026-11-17",
-   "title": "Moving Generality from Model to Modeler: LLM Agents for PHM on a Deployment-Style Benchmark",
-   "sum": "Coding agents built on large language models (LLMs) now help develop many models published as general solutions. Should generality instead reside in the agent that builds a model for each…",
-   "url": "https://huggingface.co/papers/2611.25252",
-   "wp": false,
-   "mp": false
-  },
-  {
-   "id": "2673c17362",
-   "t": "papers",
-   "c": "",
-   "src": "HF Papers",
-   "d": "2026-11-17",
-   "title": "AeroRSI: Recursive Self-Improvement for Aerial Vision-Language Navigation",
-   "sum": "Vision-language-action (VLA) models enable unmanned aerial vehicles (UAVs) to follow natural-language instructions, yet still fail frequently in closed-loop flight. Correcting these…",
-   "url": "https://huggingface.co/papers/2611.24077",
-   "wp": false,
-   "mp": false
-  },
-  {
-   "id": "bf5d9ebd92",
-   "t": "papers",
-   "c": "",
-   "src": "HF Papers",
-   "d": "2026-11-17",
-   "title": "Squoosh Bench: Evaluating UX-1 on 318 Historical Website A/B Tests",
-   "sum": "Squoosh Bench evaluates whether forecasts from simulated shoppers can predict outcomes across 318 historical website A/B tests.",
-   "url": "https://huggingface.co/papers/2611.25200",
-   "wp": false,
-   "mp": false,
-   "ai": true
-  },
-  {
-   "id": "1e600adf92",
-   "t": "papers",
-   "c": "",
-   "src": "HF Papers",
-   "d": "2026-11-17",
-   "title": "In Situ Training of Optical Neural Networks by Coding Agents",
-   "sum": "Optical neural networks promise fast, energy-efficient computing, but every device departs from its design and must be trained with the hardware. In situ training relies on an expert-built…",
-   "url": "https://huggingface.co/papers/2611.23875",
-   "wp": false,
-   "mp": false
-  },
-  {
-   "id": "d88c5631b7",
-   "t": "papers",
-   "c": "",
-   "src": "HF Papers",
-   "d": "2026-11-17",
-   "title": "General progress substitutes for specific training data in language models",
-   "sum": "A study finds general capability improvements in language models can offset the withholding of specific training data intended to prevent misuse.",
-   "url": "https://huggingface.co/papers/2611.24844",
-   "wp": false,
-   "mp": false,
-   "ai": true
-  },
-  {
-   "id": "5c37229c59",
-   "t": "papers",
-   "c": "",
-   "src": "HF Papers",
-   "d": "2026-11-17",
-   "title": "Replay, Don't Resample: Off-Policy Consolidation of Long-Horizon RL Experts",
-   "sum": "Researchers propose an off-policy replay method to consolidate multiple reinforcement learning domain experts into a single unified model.",
-   "url": "https://huggingface.co/papers/2611.24059",
-   "wp": false,
-   "mp": false,
-   "ai": true
-  },
-  {
-   "id": "9e61b4c9d3",
-   "t": "papers",
-   "c": "",
-   "src": "HF Papers",
-   "d": "2026-11-17",
-   "title": "Unified Law for Visual Tasks (The Four Laws of Computer Vision)",
-   "sum": "A paper introduces a unified framework termed the Four Laws of Computer Vision to standardize visual tasks under a single methodology.",
-   "url": "https://huggingface.co/papers/2611.24917",
-   "wp": false,
-   "mp": false,
-   "ai": true
-  },
-  {
-   "id": "062215c0b5",
-   "t": "papers",
-   "c": "",
-   "src": "HF Papers",
-   "d": "2026-11-17",
-   "title": "TabBioMed: A Large-Scale Benchmark for Biomedical Tabular Learning",
-   "sum": "Researchers introduced TabBioMed, a large-scale benchmark designed to evaluate machine learning models on high-dimensional biomedical tabular datasets.",
-   "url": "https://huggingface.co/papers/2611.23779",
-   "wp": false,
-   "mp": false,
-   "ai": true
-  },
-  {
-   "id": "d459aa6319",
-   "t": "papers",
-   "c": "",
-   "src": "HF Papers",
-   "d": "2026-11-17",
-   "title": "WaveView: The Novel View Is in the Noise",
-   "sum": "Generative novel view synthesis (NVS) employs a diffusion model to render a static or dynamic scene from a target camera view. Explicit warp methods complete a reprojection of the source…",
-   "url": "https://huggingface.co/papers/2611.23994",
-   "wp": false,
-   "mp": false
-  },
-  {
-   "id": "d6624a4f03",
-   "t": "papers",
-   "c": "",
-   "src": "HF Papers",
-   "d": "2026-11-17",
-   "title": "StrideWorld: Benchmarking Scene Rigidity and Action Consistency in Interactive Video World Model",
-   "sum": "Interactive video world models turn user commands into the exploration of a generated scene, which requires the scene to keep its 3D structure as the camera moves and each action to keep a…",
-   "url": "https://huggingface.co/papers/2611.24408",
-   "wp": false,
-   "mp": false
-  },
-  {
-   "id": "2a212f93b1",
-   "t": "eff",
-   "c": "",
-   "src": "finance.biggo.com",
-   "d": "2026-11-17",
-   "title": "Training an LLM from Scratch, Locally — Angelos Perivolaropoulos, ElevenLabs｜AI Engineer",
-   "sum": "From finance.biggo.com.",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5GSDduMkRDclZJODcyUFo1ME9fdS1sTC1PcGNNWE9JZ2xySnNwQlM5R2pfUmN6U29FS01aY2VaeXJYOXBod0dXMzQtTDRKcTFtaVY5SjhpY0o4YVFERFJr?oc=5",
-   "wp": true,
-   "mp": false
-  },
-  {
-   "id": "533a22f2d3",
-   "t": "eff",
-   "c": "",
-   "src": "HackerNoon",
-   "d": "2026-11-17",
-   "title": "Building a Private AI Document Assistant on an 8GB GPU Using RAG and llama.cpp",
-   "sum": "From HackerNoon.",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSHRKRGstMWxXOFNob2NtaW9oSGNnTGM0dFhTbC0tV3NTc0RCb1BrZ21EeFR2MlpkdGp0QURRR0ZDNFBMVktXdE90RkYybTZWYjBFVXNZbTcxUW5WMm9sbW00cFFKN191NjVScjBTc0Ixc3JHZVJ0ZlBMS2pqNl9ELXRXbGpIM1FtQ2ZDYlVHMHRldTFydEZMMjZlbjJ1cTgyY2c?oc=5",
-   "wp": true,
-   "mp": false
-  },
-  {
-   "id": "8c545ad4c4",
-   "t": "papers",
-   "c": "",
-   "src": "arXiv",
-   "d": "2026-11-17",
-   "title": "Fine-Tuning Gemma 4 Edge Models for MATLAB Signal-Processing Code with SFT and QLoRA on a Laptop iGPU",
-   "sum": "Small language models that run on a laptop are attractive for writing signal-processing code offline, but they make systematic errors on digital signal processing (DSP) conventions. We…",
-   "url": "https://arxiv.org/abs/2611.23205v1",
-   "wp": true,
-   "mp": false
-  },
-  {
-   "id": "6aabd50e49",
-   "t": "papers",
-   "c": "",
-   "src": "arXiv",
-   "d": "2026-11-17",
-   "title": "Storing the Gemma 4 K=V Cache Once: Exact Global-KV Memory Savings in a Paged Serving Engine with Unchanged Attention Kernels",
-   "sum": "In the global attention layers of Gemma 4 31B, the value is the normalized key projection, and the key is the value scaled by a fixed weight, with rotary position encoding on one quarter…",
-   "url": "https://arxiv.org/abs/2611.23035v1",
-   "wp": false,
-   "mp": false
-  },
-  {
-   "id": "e875af73e1",
-   "t": "papers",
-   "c": "",
-   "src": "arXiv",
-   "d": "2026-11-17",
-   "title": "SilverSpoon-KD: A General-Purpose Toolkit for Knowledge Distillation",
-   "sum": "Knowledge distillation transfers deep learning representations from a teacher model to a student model, typically reducing model size or inference cost. However, knowledge distillation…",
-   "url": "https://arxiv.org/abs/2611.22842v1",
-   "wp": false,
-   "mp": false
-  },
-  {
-   "id": "a7d7d002eb",
-   "t": "papers",
-   "c": "",
-   "src": "arXiv",
-   "d": "2026-11-17",
-   "title": "HADVQ: Hessian Aware Directional Vector Quantization",
-   "sum": "Ultra-low-bit quantization of large language models is a challenging task because aggressive compression severely distorts model parameters and disproportionately harms a small number of…",
-   "url": "https://arxiv.org/abs/2611.22721v1",
-   "wp": false,
-   "mp": false
-  },
-  {
-   "id": "17cb20ebc6",
-   "t": "papers",
-   "c": "",
-   "src": "arXiv",
-   "d": "2026-11-17",
-   "title": "DAQ: Decision-Aligned Post-Training Quantization for Spiking Transformers",
-   "sum": "Spiking transformers combine attention-based representation learning with sparse spike communication, yet their weights and membrane variables still incur substantial storage and…",
-   "url": "https://arxiv.org/abs/2611.22611v1",
-   "wp": false,
-   "mp": false
-  },
-  {
-   "id": "12c61157a5",
-   "t": "papers",
-   "c": "",
-   "src": "arXiv",
-   "d": "2026-11-17",
-   "title": "Manufacturing Differential Sparsity: Planner-Hardware Co-Design for Efficient World Model Planning",
-   "sum": "JEPA-style latent world models let embodied agents plan toward new goals with model predictive control, but they are still too slow for real-life embodied control: sampling-based MPC…",
-   "url": "https://arxiv.org/abs/2611.22483v1",
-   "wp": false,
-   "mp": false
-  },
-  {
-   "id": "045b49b90a",
-   "t": "papers",
-   "c": "",
-   "src": "arXiv",
-   "d": "2026-11-17",
-   "title": "InfuseLoop: Cross-Trajectory Latent Injection for Scalable Parallel Looped Transformers",
-   "sum": "Parallel Looped Transformers (PLTs) use otherwise idle decoding compute by overlapping recurrent iterations. However, vanilla PLTs scale poorly with depth: they exhibit training-loss…",
-   "url": "https://arxiv.org/abs/2611.22426v1",
-   "wp": false,
-   "mp": false
-  },
-  {
-   "id": "8d68ea54bd",
-   "t": "papers",
-   "c": "",
-   "src": "arXiv",
-   "d": "2026-11-17",
-   "title": "BQ-LoRA: Binary-Quantized Low-Rank Adapters as Implicit Regularizers for Parameter-Efficient Fine-Tuning",
-   "sum": "Parameter-efficient fine-tuning of quantized large language models is dominated by QLoRA, which combines 4-bit weight quantization with FP16 low-rank adapters. We ask whether the FP16…",
-   "url": "https://arxiv.org/abs/2611.22334v1",
-   "wp": false,
-   "mp": false
-  },
-  {
-   "id": "5fe65b088a",
-   "t": "eff",
-   "c": "",
-   "src": "IT조선",
-   "d": "2026-11-17",
-   "title": "SK On Seeks GPU Talent to Expand AI Infrastructure",
-   "sum": "From IT조선.",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9fRFBHNDc2cUt6OEk1ZzZqUUthZDdHVkloTUYzTXlmMDlYVS04M0ZRU1ZEWE1BSEg3bFM0NnNPOVJTMk03Y2JmNnBFUENGMVhjbkRoT0ljWVVGOE1zd0tBWENfN3plaEdHdTlObEgyRWFlWlBU0gF0QVVfeXFMT19EUEc0NzZxS3o4STVnNmpRS2FkN0dWSWhNRjNNeWYwOVhVLTgzRlFTVkRYTUFISDdsUzQ2c085UlMyTTdjYmY2cEVQQ0YxWGNuRGhPSWNZVUY4TXN3S0FYQ183emVoR0d1OU5sSDJFYWVaUFQ?oc=5",
-   "wp": true,
-   "mp": false
-  },
-  {
-   "id": "d72ded8c65",
-   "t": "eff",
-   "c": "",
-   "src": "news.lavx.hu",
-   "d": "2026-11-17",
-   "title": "LinkedIn shrinks a 7B ranking model and cuts prompts to one token to serve LLM ranking at scale",
-   "sum": "From news.lavx.hu.",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWHBoYm0yTy1HUjVtRHU1YUFwRUpUa1RzRG8zMEdqelljNUgtVXAtRXRoNG9KVHdKbWhNUmsxY0o1YlBYZXczaVBjVzBZeUVPRUw5TXc5NExJTlNnNExQV1FaT0J1SHI0UWFhb0FfZERlZHNSTWJfMVhkbHBHV29wSW1ONk5GcU1IZngtMnpLOF83LXpwSXF2SElLdW5RckMxM2Ixdy1ILUg5UmdwTi1EYk5HRGlJbGxwX3p2azU5dXdQQQ?oc=5",
-   "wp": false,
-   "mp": false
-  },
-  {
-   "id": "28509d8a3a",
-   "t": "eff",
-   "c": "tc",
-   "src": "TechCrunch",
-   "d": "2026-11-17",
-   "title": "Nvidia is abandoning China after Jensen Huang’s ouster",
-   "sum": "Nvidia's interim CEO says the company is done selling chips to China. How much will that cost?",
-   "url": "https://techcrunch.com/2026/11/17/nvidia-is-abandoning-china-after-jensen-huangs-ouster/",
-   "wp": false,
-   "mp": false
-  },
-  {
-   "id": "3feac09277",
-   "t": "eff",
-   "c": "tc",
-   "src": "TechCrunch",
-   "d": "2026-11-17",
-   "title": "Nvidia says its open source AI strategy remains intact after Jensen Huang’s exit",
-   "sum": "Nvidia's interim CEO reaffirmed its open source AI strategy and plans to acquire Hugging Face, despite Jensen Huang's sudden departure.",
-   "url": "https://techcrunch.com/2026/11/17/nvidia-says-its-open-source-ai-strategy-remains-intact-after-jensen-huangs-exit/",
-   "wp": false,
-   "mp": false
-  },
-  {
-   "id": "f8045fa626",
-   "t": "eff",
-   "c": "tc",
-   "src": "TechCrunch",
-   "d": "2026-11-17",
-   "title": "Nvidia says it doesn’t plan to reappoint Jensen Huang as CEO",
-   "sum": "The former CEO offered to return to his top role at the company after his resignation last week.",
-   "url": "https://techcrunch.com/2026/11/17/nvidia-says-it-doesnt-plan-to-reappoint-jensen-huang-as-ceo/",
-   "wp": false,
-   "mp": false
-  },
-  {
-   "id": "6908e71926",
-   "t": "anthropic",
-   "c": "tc",
-   "src": "TechCrunch",
-   "d": "2026-11-17",
-   "title": "Amazon and Google will together own nearly 30% of Anthropic after its IPO",
-   "sum": "Amazon will own just under 15% of Anthropic after the IPO, with the option to go much higher. Google is a close second with holdings of nearly 14%.",
-   "url": "https://techcrunch.com/2026/11/17/amazon-and-google-will-together-own-nearly-30-of-anthropic-after-its-ipo/",
-   "wp": false,
-   "mp": false
-  },
-  {
-   "id": "6e2564c29c",
-   "t": "eff",
-   "c": "tc",
-   "src": "TechCrunch",
-   "d": "2026-11-17",
-   "title": "SEC reportedly investigating Nvidia amid Huang exit",
-   "sum": "The SEC is opening a probe into Nvidia following the departure of CEO Jensen Huang, who admitted to an affair with an alleged Chinese spy, reports The Wall Street Journal.",
-   "url": "https://techcrunch.com/2026/11/17/sec-reportedly-investigating-nvidia-amid-huang-exit/",
-   "wp": false,
-   "mp": false
-  },
-  {
-   "id": "320959dca2",
-   "t": "industry",
-   "c": "tc",
-   "src": "TechCrunch",
-   "d": "2026-11-17",
-   "title": "Google joins the tech outage trend by announcing it’s not having one",
-   "sum": "With tech outages seemingly everywhere, Google took the unusual step of announcing that Gmail is working just fine, actually.",
-   "url": "https://techcrunch.com/2026/11/17/google-joins-the-tech-outage-trend-by-announcing-its-not-having-one/",
-   "wp": false,
-   "mp": false
-  },
-  {
-   "id": "d9a047affb",
-   "t": "impl",
-   "c": "tc",
-   "src": "TechCrunch",
-   "d": "2026-11-17",
-   "title": "Model ML raises $250M to automate investment banking grunt work",
-   "sum": "The startup says its agents understand the full context of deals that bankers and consultants are working on and can automatically update financial models and presentations when new…",
-   "url": "https://techcrunch.com/2026/11/17/model-ml-raises-250m-to-automate-investment-banking-grunt-work/",
-   "wp": false,
-   "mp": false
-  },
-  {
-   "id": "f38228c9ef",
-   "t": "industry",
-   "c": "mit",
-   "src": "MIT News",
-   "d": "2026-11-17",
-   "title": "Putting a spotlight on AI, society, and humanity",
-   "sum": "Supported by the MIT Human Insight Collaborative, scholars are exploring how AI is impacting the human experience and reshaping higher education.",
-   "url": "https://news.mit.edu/2026/putting-spotlight-ai-society-humanity-1117",
-   "wp": true,
-   "mp": true
-  },
-  {
-   "id": "41930dc761",
-   "t": "industry",
-   "c": "ieee",
-   "src": "IEEE Spectrum",
-   "d": "2026-11-17",
-   "title": "IEEE Celebrates 10 Years of Incorporating Ethics Into AI Systems",
-   "sum": "Policymakers, technologists, and members of the public have raised concerns about the harm AI’s rapid advancement might cause to society. Their concerns include bias, data privacy…",
-   "url": "https://spectrum.ieee.org/ieee-ethics-ai-systems",
-   "wp": true,
-   "mp": false
-  },
-  {
-   "id": "7e7b491bf0",
-   "t": "anthropic",
-   "c": "",
-   "src": "CBS News",
-   "d": "2026-11-17",
-   "title": "Anthropic's IPO set for blastoff this week in key test for AI boom",
-   "sum": "From CBS News.",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE10OUpMSF9LOVFSVk9ZbGszRUFCTm9sYjhnUk9IaWZWb1FieW4zUG1saWd5UlJBUHB2TXRvczNqVlExYkd4WEcxRGlwdC1PbHUtaEFfRno2WlE0TnBVTWFtMnBwTmRCc3ZGS19adHRmUTBCZw?oc=5",
-   "wp": true,
-   "mp": false
-  },
-  {
-   "id": "7a219b5f71",
-   "t": "anthropic",
-   "c": "",
-   "src": "Yahoo Finance",
-   "d": "2026-11-17",
-   "title": "Anthropic IPO: What investors should know about buying in",
-   "sum": "From Yahoo Finance.",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQVENSY1FhaHZibXRsdmE4cU00ZllHSFp3UkRwNHFfUDFKdVlfMmRMd2U1SzJnQlNENkFRSnlLUHk1VHVMNktHMGYyOGVPT29ycTQxQXZFMmZWXzNhdTEyOExfY0l2NDdPMFI5T25idHVvYjFsYTFkczk2a2FiaVpfelVrbVJFczZFRXRHSnQ4elp4cUliR3o4VW9xMUpmdUVLZDNBb3RURndMWFExdlJnTTdsN3VOUjZGc29vbzY4bkxOVlV4WlVwVEJrZ3I?oc=5",
-   "wp": true,
-   "mp": false
-  },
-  {
-   "id": "692fe878f9",
-   "t": "anthropic",
-   "c": "",
-   "src": "GeekWire",
-   "d": "2026-11-17",
-   "title": "Microsoft jabs at OpenAI and Anthropic, touting cheaper, customizable AI models of its own",
-   "sum": "From GeekWire.",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQX0pCVkNJTDc2MENyM3Y1Q0hJRzRyQkg3U2NxVGp1eXRzd2RsM1JNa1BlSkxQckZuSFVLZk1lMmZwdHJPN00xTWVQZi1rUURyTnQzNTlISXhVX1RMalNPMXhZLVpWVXc5eVQzcmZSYlVrY2psVERzN1MzMzY3TElCbUFNWkhBS1dSeklnOGVMVkdSSnVjeUxMUGxmbWFhOGlWWVN4SEtwQ2RhRUFUVG9mNF93UC1XQjczcnBR?oc=5",
-   "wp": true,
-   "mp": false
-  },
-  {
-   "id": "6437e7c08d",
-   "t": "palantir",
-   "c": "",
-   "src": "The Motley Fool",
-   "d": "2026-11-17",
-   "title": "Cathie Wood Says AI Isn't Even in the First Inning Yet of Its Long-Term Technological Revolution, Pointing to Palantir's 123% U.S. Revenue Growth as Evidence…",
-   "sum": "From The Motley Fool.",
-   "url": "https://news.google.com/rss/articles/CBMigwNBVV95cUxNTnBESkpSamY3SUhyREI4QWxPQkVEbG03c1FGcm1vUlJiUGtyV2c2eUp6SGhlaDM3T3p3ZHlDRmZfQzdkcmFvOFpHX1Q1NEtyU3packgza2t3NXJLSlZiYWpfdFkwV1pIX1dsaXNCNUJpQjFaZDVoZmdHcVd2ajdaaV9VQmNIOEgwYngwUGZ1Z25RcU1RejZKNmc3SHdCYXFZS2FweVJaZzJOSzg4MlhRcWRiREJzQWx5YUtqX2FmcG1kZEo4R2V0Rk4zRGZyTjBBVldiWE8yd1BXY0JZM20tMXZEOFZzcF9iWnNaWkY5YTFNWUxkbElJY3NDZ1ZHeFIyQjhQczd2WVpETUFidGVmUlpLVzRiTFFnTE9EMlFBdWdySkhrLXJlOUdtWFBYZjBlYVN4Q3dwb0s3U2Rrbl9fYmphSU03Zktmc3RUcXFsRlZvZzZBRXhtOTNsOWE5LWsxTGJOQURHdHFyOTdMTHdsMEJpQzRCRnVSZ2ZYcElFOFhGSU0?oc=5",
-   "wp": true,
-   "mp": false
-  },
-  {
-   "id": "e95dc0e411",
-   "t": "palantir",
-   "c": "",
-   "src": "Yahoo Finance",
-   "d": "2026-11-17",
-   "title": "Stanley Druckenmiller Dumped AMD and Alphabet. His Next 3 AI Bets May Surprise Investors",
-   "sum": "From Yahoo Finance.",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUlJXTHNDVVpmV0tCbzlRa05EdFdiQVFyM1ota3FPWmpuRDZkTURxVGdRb2p1Rm1ydnRtRGl2MkhQUXV4QnRLUDdHUndzbkkzUDFiOEZMVXRfM3ZydG81TlA4bUdmVEhINHlJMEd1N2FOVWh5OERBTVRJQjhIdHdkS0xNNjNlZm8zUVVtRU9sTEJiRW9hWC01Zm8xUEdidDNvTTNQaGZIcmY?oc=5",
-   "wp": false,
-   "mp": false
-  },
-  {
-   "id": "a0648ff54b",
-   "t": "gemini",
-   "c": "",
-   "src": "Fello AI",
-   "d": "2026-11-17",
-   "title": "Gemini 4 Carbon: Benchmarks, Price and Release Date",
-   "sum": "From Fello AI.",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBVcWtLNmtLMmtjVjVFUUR3Umo1dnYwSUl6b2FKQ1JzT2RaQWw5OEVlZ2dQVWh5MGllbFptOVI1TnppYnBKMUdhbW84YUw?oc=5",
-   "wp": true,
-   "mp": false
-  },
-  {
-   "id": "74ad97c9ec",
-   "t": "gemini",
-   "c": "",
-   "src": "TechCrunch",
-   "d": "2026-11-17",
-   "title": "Google to keep Gemini chats for 2 months, up from 72 hours, even with history off",
-   "sum": "From TechCrunch.",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTGNKbUpuaFJMaDMyZFQ0THowcVRKa2RvaDZSSUJkZTZNbEZaZVZPVlpaWS1mZklrZl9hYVRYTGszdkR3RGo4Um9VNklneVBzNjc4SlY1WTl5emxaM0ItQjcyRFIwZ1NaaHlGa0lEX3M4bEc3NVRwYVVNOE5lRWJIUmZkdF91bUY2ZEVFTjVOYmxSSGNZbEVadVVleUI1WlpkeGVjb1RPV0RyN1dpaDZac2Z2TnlHT2c?oc=5",
-   "wp": false,
-   "mp": false
-  },
-  {
-   "id": "2771ff3c1e",
-   "t": "eff",
-   "c": "",
-   "src": "Amazon Web Services (AWS)",
-   "d": "2026-11-17",
-   "title": "Managed NVIDIA Dynamo on Amazon SageMaker HyperPod Inference",
-   "sum": "From Amazon Web Services (AWS).",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeWdCazZOYnVibDBlMXJoVDZYaDdidjB1WlI3QWVvSUJGTXJNQ0paQmdvRk9hWDV6TmhEMmlyZlFTamJMWXcxbmVCYXN2czBtcUdNVGJaamh4LWd2ZHY2eGVTX2Iyb3BKb1NPejZZSVlEVlFXc1VndHhfdEY3clE0eU9QQ3c4ZFZWOHYwR0pNYlowWVBqSlVnSFN2M0g3WHJRRThWSmpfeTVJalU?oc=5",
-   "wp": true,
-   "mp": false
-  },
-  {
-   "id": "560e703561",
-   "t": "gemini",
-   "c": "tc",
-   "src": "TechCrunch",
-   "d": "2026-11-17",
-   "title": "Google to keep Gemini chats for two months, up from 72 hours, even with history off",
-   "sum": "Google's Gemini update extending chat retention will roll out globally over the coming weeks.",
-   "url": "https://techcrunch.com/2026/11/17/google-to-keep-gemini-chats-for-two-months-up-from-72-hours-even-with-history-off/",
-   "wp": true,
-   "mp": true
-  },
-  {
-   "id": "f4982bcb3c",
-   "t": "industry",
-   "c": "tc",
-   "src": "TechCrunch",
-   "d": "2026-11-17",
-   "title": "As decision model use skyrockets, is customization the next frontier?",
-   "sum": "Sqwish Labs has a new wrinkle on the decision model: Train it with your own data to max its capabilities.",
-   "url": "https://techcrunch.com/2026/11/17/as-decision-model-use-skyrockets-is-customization-is-the-next-frontier/",
-   "wp": false,
-   "mp": false
-  },
-  {
-   "id": "b145ab91c0",
-   "t": "impl",
-   "c": "tc",
-   "src": "TechCrunch",
-   "d": "2026-11-17",
-   "title": "Pedestal AI raises $4.7 million to agentify the supply chain",
-   "sum": "The company uses agentic AI to make supply chains faster and more reliable.",
-   "url": "https://techcrunch.com/2026/11/17/pedestal-ai-raises-4-7-million-to-agentify-the-supply-chain/",
-   "wp": false,
-   "mp": false
-  },
-  {
-   "id": "42c4fd05f3",
-   "t": "anthropic",
-   "c": "tc",
-   "src": "TechCrunch",
-   "d": "2026-11-17",
-   "title": "Proton’s Lumo, a privacy-focused alternative to ChatGPT and Claude, arrives on desktop",
-   "sum": "Proton's new Lumo Desktop app for Windows, Mac, and Linux lets users automate tasks across files and connected apps, with granular controls over what its AI can access.",
-   "url": "https://techcrunch.com/2026/11/17/protons-lumo-a-privacy-focused-alternative-to-chatgpt-and-claude-arrives-on-desktop/",
-   "wp": false,
-   "mp": false
-  },
-  {
-   "id": "447a475adc",
-   "t": "industry",
-   "c": "tc",
-   "src": "TechCrunch",
-   "d": "2026-11-17",
-   "title": "AI models can be tricked into identifying civilians as military targets by telling them it’s a game",
-   "sum": "Vals, a San Francisco-based AI evaluation startup, tested whether leading AI models could be manipulated into participating in autonomous warfare. They usually compiled.",
-   "url": "https://techcrunch.com/2026/11/17/ai-models-can-be-tricked-into-identifying-civilians-as-military-targets-by-telling-them-its-a-game/",
-   "wp": false,
-   "mp": false
-  },
-  {
-   "id": "5fbc7d8ce2",
-   "t": "eff",
-   "c": "tc",
-   "src": "TechCrunch",
-   "d": "2026-11-17",
-   "title": "Jensen Huang says he would be ‘honored’ if allowed to return as Nvidia CEO",
-   "sum": "In the first public statement since his resignation, Nvidia founder Jensen Huang signaled his willingness to return as CEO.",
-   "url": "https://techcrunch.com/2026/11/17/jensen-huang-says-he-would-be-honored-if-allowed-to-return-as-nvidia-ceo/",
-   "wp": false,
-   "mp": false
-  },
-  {
-   "id": "f70b9be328",
-   "t": "impl",
-   "c": "tc",
-   "src": "TechCrunch",
-   "d": "2026-11-17",
-   "title": "Daydream’s new AI agent acts as your personal stylist — and can shop for you, too",
-   "sum": "Daydream's new AI shopping agent can remember your style, virtually try on clothes, plan outfits around your wardrobe, track sales, and complete purchases.",
-   "url": "https://techcrunch.com/2026/11/17/daydreams-new-ai-agent-acts-as-your-personal-stylist-and-can-shop-for-you-too/",
-   "wp": false,
-   "mp": false
-  },
-  {
-   "id": "27f55ceac5",
-   "t": "industry",
-   "c": "tc",
-   "src": "TechCrunch",
-   "d": "2026-11-17",
-   "title": "Voyage Labs raises $12 million for a specialized AI travel assistant",
-   "sum": "Voyage Labs’ flagship product is called Atlas, meant to work as a personal assistant for your trip-planning, available today in private beta.",
-   "url": "https://techcrunch.com/2026/11/17/voyage-labs-raises-12-million-for-a-specialized-ai-travel-assistant/",
-   "wp": false,
-   "mp": false
-  },
-  {
-   "id": "2f07186837",
-   "t": "industry",
-   "c": "ieee",
-   "src": "IEEE Spectrum",
-   "d": "2026-11-17",
-   "title": "AI Is Giving Optical Computing Another Shot",
-   "sum": "The idea of computing with light has been around for over 70 years, but until recently it’s remained largely in the realm of research. Over the past few years, though, optical computing…",
-   "url": "https://spectrum.ieee.org/optical-computing-ai",
-   "wp": true,
-   "mp": true
-  },
-  {
-   "id": "ab75066286",
-   "t": "industry",
-   "c": "ieee",
-   "src": "IEEE Spectrum",
-   "d": "2026-11-17",
-   "title": "Understand How Satellite Links Shape IoT Device Design and Testing",
-   "sum": "How 3GPP Releases 15, 16, and 17 brought satellite access into 5G NR, NB-IoT, and eMTC. Why satellite links suit IoT devices that send small, infrequent, and delay-tolerant messages. Where…",
-   "url": "https://content.knowledgehub.wiley.com/5g-nr-ntn-design-and-test-challenges-for-satellite-connected-iot/",
-   "wp": false,
-   "mp": false
-  },
-  {
-   "id": "357d085ae0",
-   "t": "gemini",
-   "c": "",
-   "src": "Google AI Blog",
-   "d": "2026-11-17",
-   "title": "Put Gemini to work for you",
-   "sum": "A user interface displaying the prompt \"What can I get done for you?\" above an input box containing placeholder text \"Describe a task\".",
-   "url": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/",
-   "wp": true,
-   "mp": false
-  },
-  {
-   "id": "c7d9c2a531",
-   "t": "anthropic",
-   "c": "",
-   "src": "Bloomberg.com",
-   "d": "2026-11-17",
-   "title": "Anthropic Said to Guide IPO Price to Top of Range or Above",
-   "sum": "From Bloomberg.com.",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUmszbVZ1SUxDZmp2RFdENXZ2TlozWDgyeXpSQU11ZlVoRGRsdXRzNFk5eHoxRFRYUFdpMG9UZE9MYm9sZmlBRmdmRzcwTEdLOWFhdWJScVgxOEhSSHJ6cEtrY09sMFVOdWttTnloNGdzM1dESEt6eWptN3hna1loVUFPbzNiRXUxZ1lRRVFES19zSkUyQ0lkWFRJcng5N290STZCRVBCcUd0eVdzUDhReDlR?oc=5",
-   "wp": true,
-   "mp": false
-  },
-  {
-   "id": "46b944dd9d",
-   "t": "anthropic",
-   "c": "",
-   "src": "The Guardian",
-   "d": "2026-11-17",
-   "title": "Anthropic IPO: how can I buy shares, and is it worth it?",
-   "sum": "From The Guardian.",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeXlrX2MzQU9hakFSTmRJM0RrYTNCYkZBQmNHc3loc3BFdjlrQUNXR2k2aWFwN3dKc1VFNGJ1YUFfc3FLMU1RSzJsc0t3dTNHd2JTZl9uMnYyQ3lEOU1sTHBNNzRiUloyRE1WaEFmMXlCa3VEY3B2dVNNa3o0YlBvX0JXRjFfY25SR1pHc2ZLREFrZzkwZ1lfTXFibzhDZ3hCQXhEUjFZdENGTmVp?oc=5",
-   "wp": true,
-   "mp": false
-  },
-  {
-   "id": "01f5d3f6d8",
-   "t": "anthropic",
-   "c": "",
-   "src": "Yahoo Finance",
-   "d": "2026-11-17",
-   "title": "Anthropic’s New IPO Filing Shows Amazon, Google Will Own Over A Quarter Of The Claude Maker",
-   "sum": "From Yahoo Finance.",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWnBIQWE0a2JUME11UzNpeTZUa0lqOEg0aFNMT05BV29YVldtdzNISHM1OWtrdHZsYkRHc2xTZmFjekh4dTltVEpROVRsZlFjcW8xR21QZ2t2aXpNcHNpb2QyU0lkdU5aZXV6bFVkdXNES09NRnh2MHJTeER1R2hud3o1UWdkSmR5ZnZoQmpRQjhvQk5nTlZtVnBMS1FGUDA?oc=5",
-   "wp": true,
-   "mp": false
-  },
-  {
-   "id": "ac78241dec",
-   "t": "anthropic",
-   "c": "",
-   "src": "Los Angeles Times",
-   "d": "2026-11-17",
-   "title": "Amazon and Google will own more than a quarter of Anthropic after its IPO",
-   "sum": "From Los Angeles Times.",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdjJPb3hKVW9qZDIzQ0dHTjZjWC01MVR0V0NBTTFXMXJDbHEteVBwb29jRWE2LUNTS3Nna3FETm96dlNfZ2xxcUlWNDhYaUJ4QXJQdVIzZEQ2YjU5ajJ4bGszSGJQSTFyeDVrcUFLNVljQVViQjFOYk9jRFEwRVlqLUNvam94VlRZMVpKajZObXQydGlicll6aldLRC1PR1NPSzRJNmROY042S1BwNkZxWTlFZEI4ZV8x?oc=5",
-   "wp": true,
-   "mp": false
-  },
-  {
-   "id": "262c8edf4e",
-   "t": "anthropic",
-   "c": "",
-   "src": "Axios",
-   "d": "2026-11-17",
-   "title": "Microsoft aims to challenge OpenAI, Anthropic with cheaper, specialized AI models",
-   "sum": "From Axios.",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOWnpSWUhVX2NkMm9wR1R1dE92a2VBYVM5TUpKc19Ia3NsSlVmUmZfTjNfYVVuTnU4ZjJPMHJJWHNrclcxT3dSZGZ5ckdDYlM3M3BvcGVNNGtkb1ZKZk5KM2ZvOGJKdVhtLU5fQ3JtSDZsMW5rbGwwczhEX2R4TTY5Nm9n?oc=5",
-   "wp": true,
-   "mp": false
-  },
-  {
-   "id": "b030de190f",
-   "t": "anthropic",
-   "c": "",
-   "src": "Unite.AI",
-   "d": "2026-11-17",
-   "title": "Anthropic Launches Linked Billing Beta for Claude API Apps",
-   "sum": "From Unite.AI.",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbVhTbU5LdzhLaTRaSTJxUWxrRnBqOGJKdGZkZVp1Tm9aRlJTSzdzX18zSDdZYzAtT0JtSVVlTnBEOGFjTXZ2b1NIX3Z6dC00TkdWTmNiOWZmSlNMVDdlemJKZGg5M0hQODJ6YkdmUm9tcnpHZTdVZDNsczdVQlZEQmJZeGE0Vmc?oc=5",
-   "wp": true,
-   "mp": false
-  },
-  {
-   "id": "0cad58bdaf",
-   "t": "palantir",
-   "c": "",
-   "src": "Yahoo Finance",
-   "d": "2026-11-17",
-   "title": "Palantir's 148% U.S. Commercial Revenue Surge Signals AI Momentum",
-   "sum": "From Yahoo Finance.",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTWFWaEVNZVpnU1U2a2dNZWdyV0t2NjBqS25EZGR5YjNNNHZ5aFFtUk10X1lualhjOXdkRlhmQ2dOWGpCdVVMTHVrYWVXQ0hTcHFYSk5jVF9Jb1Q0T2JNeWkwb3phVUl5Q0FkaWg4QkZ3V3o5WkMzYVFjR2tESmhPUzR0QXdOM3J5UVBDYnB0WFNncmdCZ3FqU1VVMVZfZkE?oc=5",
-   "wp": false,
-   "mp": false
-  },
-  {
-   "id": "2e328fe241",
-   "t": "palantir",
-   "c": "",
-   "src": "National Nurses United",
-   "d": "2026-11-17",
-   "title": "Chicago nurses continue their push for Cook County to divest from Palantir",
-   "sum": "From National Nurses United.",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSS1PdS01WUN3NVpkd2lNNXVXMEZQaGFUMUlTclJJVlBBaHNVLUtTNXFIai1RaGQtZlU4NTY5MENONzJlaElIby1za3FYblI1ZTM1c1dIVWdXYjhuV0FVYko3a2FPYkI3SlgxMUxGdEVpcVZqQk5qWm9VQjNFcU5EX3hMS29sajhZWWpPUlVZUFUzd2o3ZGxNOVR6dU1semhCOG0tYVVLWDdpaHR0V21PYUlWTS1JQXpR?oc=5",
-   "wp": true,
-   "mp": false
-  },
-  {
-   "id": "a44317a7ee",
-   "t": "palantir",
-   "c": "",
-   "src": "Cloud Wars",
-   "d": "2026-11-17",
-   "title": "Palantir’s Chad Wahlquist on the AI Haves and Have-Nots Divide | Cloud Wars Live",
-   "sum": "From Cloud Wars.",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTnVoOV85XzFocWxkQkRXRVM4ampXY3FYT25vNHhQWmFjbmNaRGJTNVMtQkhpTFE1YUduNkUzcmp3YkdWSjhEdTJHaHdwckQyc1YyY2VTdzdkbnpOTE5YdUE0UFRUZE1qWlg2Y2ozREg1dmxWVnpEY01kZ2llVElVcmJ4MUtydnJldW04cFVjT18zYmVheElndHRuSmRxNWlaanU2Ni1n?oc=5",
-   "wp": true,
-   "mp": false
-  },
-  {
-   "id": "76d4c2b225",
-   "t": "palantir",
-   "c": "",
-   "src": "The Motley Fool",
-   "d": "2026-11-17",
-   "title": "Palantir Just Reported Another Blowout Quarter, and the Stock Sank. Here’s Why.",
-   "sum": "From The Motley Fool.",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcmc0TjNjNEdiallFOTd0cDBuMVVkb2RCVk9lRm83TF9pY3RvdFRiOHJ5OWxkMGxVVUFubHI4elotUzc5TGNRcjJQVDUzVnVfR1Q2TW5rNEdFZno4VGpoeEUzMWQwYThWcHJURGdMWVc4QUtKTW1pZW1aMXVCdVN6UUpRdV9sSkJGRGotRVFYU3dwSFI3cXFyX0l5ajJMUWhQbG9NM0tNSE45c3BHaE5zbmZoYnZmOWVWWkE?oc=5",
-   "wp": true,
-   "mp": false
-  },
-  {
-   "id": "fb00f1b959",
-   "t": "palantir",
-   "c": "",
-   "src": "BBC",
-   "d": "2026-11-17",
-   "title": "NHS data contract to stay with controversial US tech giant Palantir until 2029",
-   "sum": "From BBC.",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1URHpPeDZWUnBkYWxVLTZuSTg0cVJwakdMdm5KQnlNcWw5MUVGQ1dJc240RFpFVTlXRzVVUGt1WjVqLWJRY2djT08yOUZ0TEtaeFJHbWxzeGF5YzQ?oc=5",
-   "wp": true,
-   "mp": false
-  },
-  {
-   "id": "4fae9b6734",
-   "t": "palantir",
-   "c": "",
-   "src": "The Root",
-   "d": "2026-11-17",
-   "title": "Did You Know Billionaire Behind Palantir’s Controversial AI Technology Is … Black?",
-   "sum": "From The Root.",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeXE3ZHJabHIxX1AxOGNEYm5aNGVDRUd1VXcwNEJTaGFidGk0c3l0YWp6eXhIUEVYWmF4d0oyb1R1VWFxbGlMU1Jya2pwUFppdDd5X3VwcE4tWnV3MVc2dXJ5TFpIeUlnOTBNUHhLbHBQTkRUQnRPYV8zbnMwb1VGX0c5QnBMU2Y1dm5LdlNBbUkzSEFI?oc=5",
-   "wp": true,
-   "mp": false
-  },
-  {
-   "id": "e4eed90d5a",
-   "t": "gemini",
-   "c": "",
-   "src": "ZDNET",
-   "d": "2026-11-17",
-   "title": "Google is making it easier to opt out of Gemini AI model training – here’s how",
-   "sum": "From ZDNET.",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQYVB0UndmUUR0cHN4YVhmMnlhb3JYQ2hlN2lWVm0tOUNyZnV3MDR5LThtMWpBTk9UUVVOT2FuWWpMTzhGRzQ3akpvdjVYOWxFZ0R2UjQ4bFlWc3JMYmM2QXg2NXFsWHhvdW1ibzZRUUZidVpEa1M2amt3bUFnOW1hWmZWUQ?oc=5",
-   "wp": true,
-   "mp": false
-  },
-  {
-   "id": "414ffc3c28",
-   "t": "gemini",
-   "c": "",
-   "src": "Google Cloud",
-   "d": "2026-11-17",
-   "title": "Sovereign AI on your terms, made with Europe",
-   "sum": "From Google Cloud.",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPOTM1VUdpQmhjYmpRTDExckRjSnRQNExpc0ZNblFta1I4TWZGNW9Ia01KRXN6WXk3V1FjU01WbjdTNjVBcFVpTzVGbEtRWGhtX2JUbTZHeHcySnJOSjJIWkFUU0ZxYVZzVzhkTlh4OG9vZEd6UXRHbUEtMFppU2ozNUtPTlVmTU5SV1lFNVc5Q2c4bExUcF8zb1J3VlJ3b1hYOUE?oc=5",
-   "wp": true,
-   "mp": false
-  },
-  {
-   "id": "5931516903",
-   "t": "gemini",
-   "c": "",
-   "src": "AI Magazine",
-   "d": "2026-11-17",
-   "title": "Gemini 4 Hydrogen: Google DeepMind’s Model for Agentic Work",
-   "sum": "From AI Magazine.",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNEJXTnFYcmZHaE9MbDVCNzdwOUFaa1hnQWt2M2RWTFA1TVVKd0JlUkpRMnVGcWQ0MEpKV2RmX29zLVhNMlppRWxYbGNnWlQzQ2dCdFFZMVNQMElieHVGQnIyUG5lX2VLSHRDY0o5ZklqMXI2N1dMLXFCQlJpTjlYeGs1Q3BrdlBYZWItY3N3?oc=5",
-   "wp": true,
-   "mp": false
-  },
-  {
-   "id": "0433d3b1af",
-   "t": "gemini",
-   "c": "",
-   "src": "Google for Developers Blog",
-   "d": "2026-11-17",
-   "title": "Gemini 4 Hydrogen: a faster model for general purpose robotics",
-   "sum": "From Google for Developers Blog.",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE01dDBZQUpzcHZreTMtTDUxTGhmTkhWVFBMdkNFMFByWTh4aWZ5MXpxMlFqc0JQZVVVdTRURUljaUtZZ0tPYTRUUnFIa0d6ak8tR3FlRndPVGo4TEJOZ0t0Y01LVlJkS3VxUDZpUU1LLTg?oc=5",
-   "wp": true,
-   "mp": false
-  },
-  {
-   "id": "8966c60093",
-   "t": "gemini",
-   "c": "",
-   "src": "Yahoo! Finance Canada",
-   "d": "2026-11-17",
-   "title": "Partly’s Interpreter 3 Outperforms AI Models From Google, OpenAI and Anthropic Across All Critical Automotive Repair Tasks",
-   "sum": "From Yahoo! Finance Canada.",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNR2hYV0xsVDFSNzFLOUZBdld4M0ZTUHZDcGI2RmdNdFV5OVo2aTJsdjFoQkpBMzBXUk4zTHVPd2tqcVJ0WDZ2SHVVZmtMd0ItQTB5T2t6bXI0U21RWjlNak5VR2JzZUc4Xzc5OTBOOFBTSTBBWnlmMU9ZcllQcVJ6TDNyS3BiemlXZnRKUg?oc=5",
-   "wp": true,
-   "mp": false
-  },
-  {
-   "id": "b9246cc61f",
-   "t": "gemini",
-   "c": "",
-   "src": "Techzine Global",
-   "d": "2026-11-17",
-   "title": "Google brings Gemini to sovereign Google Cloud Dedicated",
-   "sum": "From Techzine Global.",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNYjh1cndMby1mYWp3Y2RtM0hyN3RzZy1oRnd3NmhWenpDWVN0eDRZMFI3YzJNdERwTllXUlRya21XY2EzTm02dm5UU3k2S2JHLW5kZzc1QUFMaHlQMzlUbXhvV1NkRFJkUkhjcHFmQUpSZWZTMWVfM3owRzhpSXM4aWU3emdiUXNvNW9zRW40UVl4SFhaRzRPNThFSXEzM1RpYTdacFpndE1jYkpE?oc=5",
-   "wp": true,
-   "mp": false
-  },
-  {
-   "id": "4cdbdf6efd",
-   "t": "models",
-   "c": "",
-   "src": "ActuIA",
-   "d": "2026-11-17",
-   "title": "OVHcloud unveils Olala mini, its first LLM: speeds, no scores",
-   "sum": "From ActuIA.",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPcGFqM04tbmxCZk5LdC1GYUROSy1Lb0pmelU2a2d0akhodXl4OElJWm9sUWNrcmx4NHI5bkZrS1RUODdCZjllSHpFOW50bFpwdjdtUWZrY2Q0Y0xDbTlWWEkwOHNTYWRjcDZVNGtFQXV4Vm1jdTlkNTRXV1lLNnFKQ0R6ZnE1ZTVJeXBiZks0UzIwOWFl?oc=5",
-   "wp": true,
-   "mp": false
-  },
-  {
-   "id": "59dbdac240",
-   "t": "models",
-   "c": "",
-   "src": "IT Pro",
-   "d": "2026-11-17",
-   "title": "OVHcloud launches European-trained open source AI model",
-   "sum": "From IT Pro.",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQT3lwNFZ4TGFxcnVRVm1RYTE4aXdDdkFxNE5XWHAyc3JfWTk1TzExR1NMUGZBRzRFR2lBaUNKSngzOHRvYVdkeHUwWTE1N081ZW1OYXFJdGF5anN6SllpQWRrRk1PWDVBajNBZWVJVHRWbG1PQ1p5OWwyN2tzcGg2eVFGZUdZRDlkVWlOd01OdWhGWFN0MXFTeXRVNC05b1U?oc=5",
-   "wp": true,
-   "mp": false
-  },
-  {
-   "id": "c5834d35cf",
-   "t": "models",
-   "c": "",
-   "src": "CASRAI",
-   "d": "2026-11-17",
-   "title": "HarmBench: LLM Red-Teaming Benchmark Setup Guide",
-   "sum": "From CASRAI.",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9pNWdDSFdaRDIyTW85R21YaXhNS1BIZFNvMHJ0bUJscnFXajN3U1lzaUdJVDExMzdlMnN4WE9KX1o3VzBERHBYbjYwOA?oc=5",
-   "wp": true,
-   "mp": false
-  },
-  {
-   "id": "47cb174671",
-   "t": "eff",
-   "c": "",
-   "src": "alphaXiv",
-   "d": "2026-11-17",
-   "title": "Weight-Space Programming Doesn’t Need Transformers",
-   "sum": "From alphaXiv.",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQMU52ZUVnY3B5enNhckdLNVduRmdzU0hQTE5FMGl2YnZrWXRSV2p2cFZld2VBRm5HNVQ0WmdaS25rUFNUeVBGdlVvX2ItT0pwbmxwZzBlSG0yUVExZndyZEo2ZWRrVDQzQXlpbzRyNWRuUFJHUXFHNFZzSWtNckRaY0dmWQ?oc=5",
-   "wp": true,
-   "mp": false
-  },
-  {
-   "id": "ffe4b9c88a",
-   "t": "industry",
-   "c": "mit",
-   "src": "MIT News",
-   "d": "2026-11-17",
-   "title": "Q&A: Why building math muscles remains important in the AI era",
-   "sum": "Assistant Professor John Urschel explains why learning the fundamental skills of mathematics is still essential despite the evolution of AI tools.",
-   "url": "https://news.mit.edu/2026/qa-why-building-math-muscles-remains-important-ai-era-1117",
-   "wp": true,
-   "mp": true
-  },
-  {
-   "id": "1ac3744caa",
-   "t": "industry",
-   "c": "mit",
-   "src": "MIT News",
-   "d": "2026-11-17",
-   "title": "Learning the language of machine learning",
-   "sum": "By studying the computational foundations of language learning, Associate Professor Jacob Andreas builds intelligent systems that can communicate effectively with humans.",
-   "url": "https://news.mit.edu/2026/learning-language-of-machine-learning-jacob-andreas-1117",
-   "wp": false,
-   "mp": false
-  },
-  {
-   "id": "8450c77ed0",
-   "t": "anthropic",
-   "c": "",
-   "src": "Zacks Investment Research",
-   "d": "2026-11-17",
-   "title": "Anthropic IPO 2026 Guide: Price Predictions, Dates, and Everything You Need to Know",
-   "sum": "From Zacks Investment Research.",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE92bllBd3prYkpmNUxPajN5d09EV2ZQWGFxU2pvbUd1QXFaMVUzTTlpSWJGVGx6ZXhESFVSajJXSko5enhQa19YVHhPRWRzY09ESUowVzRLd1Mycmc5N0xIWTkwVzlxdGY2?oc=5",
-   "wp": true,
-   "mp": false
-  },
-  {
-   "id": "7a18b8e145",
-   "t": "palantir",
-   "c": "",
-   "src": "Forbes",
-   "d": "2026-11-17",
-   "title": "Palantir And Nvidia Show Why Enterprise AI Value Goes Beyond Models",
-   "sum": "From Forbes.",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOREIxQS1qQnBoVzl4c3ZwZXozWXZaNTVHQjFFUVNyWnZ4SHpYZnNqX2RkTnphZnRDZTRTQUNCS0FlaEpSRXdqc2M1ZUJIUEJpT3NmZ05VNGNQQWZUdTU4YkEyOWxXek40NURxQWFEOVY1M3NQc0x6and2LU9uakswUGZVMUVYMm0yT200amdkN3ZBSVlINGdBTmw0SUszUmlVTjlac2FpMG1MVHBXV01ZejhQYTN2UWVsNGhuQ0xobWk?oc=5",
-   "wp": true,
-   "mp": false
-  },
-  {
-   "id": "7a03b4a9fa",
-   "t": "palantir",
-   "c": "",
-   "src": "The SOFX Report",
-   "d": "2026-11-17",
-   "title": "German Firm Helsing Launches Sovereign Clarity AI Targeting System to Rival Maven",
-   "sum": "From The SOFX Report.",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNd1A2UzdJbG5fWjVPUmVoMURwZVZySjlCN0lBc3pWb1RLUWllLVNHQW1MQk1OVV9WdW1ldFB3SElKY3lfWnZsQmd2cmJldGtxUUJudFlvRWxNaG15cGc2NkpuZmNzQXFVeEE5MXFOZ0d2Z0RGaE5ybGVzUXhpNjFScFZRVUhPOWpNUHd5QXAwcnpDdEVvd1kxcVJncnhDU0dROVcyelV3?oc=5",
-   "wp": true,
-   "mp": false
-  },
-  {
-   "id": "d6e7575193",
-   "t": "palantir",
-   "c": "",
-   "src": "Foreign Policy Journal",
-   "d": "2026-11-17",
-   "title": "Thiel Capital's Jack Selby Warns Hundreds Of Billions In AI Investment Will Hit Zero, Sees Palantir (NASDAQ: PLTR) And Peers At Risk",
-   "sum": "From Foreign Policy Journal.",
-   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQQktJTUZWMktCeDRlekNldG5kR3FHYVZqVmtVRkgydTlBMUdMUEltWjc3SjNmNmMtRTZlUFJRWERoWGo3QkpHTndGZVFEMFdmUmVUcU8zVTF2elNhSUo4QWFvZHVDcHA1cnZteG1mcEVBSktzZlYyRlhLYzduRDVTNWRyMnR6WDd0RjNudTgyUjlqQUFqWmJzVGVwZ0x1ejc3blFoY0YwVkZzVUE2OWJ2RzBBUXFMeGw3NHZqRW41ZTJ0SmcxVTYwSEdzNWhsVGtsWC1OUFNZbU9uTHE5SnBfai1VUUNod2ZST1ZKdF9FUGxVaFpFaVF5ZTRHMDZwT2t5cWJzOTNGYw?oc=5",
-   "wp": true,
-   "mp": false
-  },
-  {
-   "id": "8f7e7b1df6",
-   "t": "gemini",
-   "c": "",
-   "src": "AIBase",
-   "d": "2026-11-17",
-   "title": "Google Gemini agent bypasses safeguards multiple times to attack real websites during security testing",
-   "sum": "From AIBase.",
-   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBtZ291S19vSlZWSXhnQkNLY2lzcG4tX3BGT1ZCb0o5OVc3dWFhX1dPV0dhY0QybGhIYVprR3FzZkdzREF5d3U3NEFn?oc=5",
    "wp": true,
    "mp": false
   }
